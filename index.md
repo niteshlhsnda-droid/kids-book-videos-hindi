@@ -7,12 +7,12 @@ title: मीठे सपनों की कहानियाँ
 <div class="hero">
   <span class="moon">🌙</span>
   <h1>मीठे सपनों की कहानियाँ</h1>
-  <p class="tagline">4–7 साल के बच्चों के लिए 717 हिंदी सुलाने वाली कहानियाँ — 270 मूल कहानियाँ और 447 कालजयी क्लासिक कहानियाँ।</p>
+  <p class="tagline">4–7 साल के बच्चों के लिए 718 हिंदी सुलाने वाली कहानियाँ — 271 मूल कहानियाँ और 447 कालजयी क्लासिक कहानियाँ।</p>
   <div class="search-wrap">
     <input id="story-search" type="search" placeholder="🔍 कहानी खोजें…" aria-label="search">
     <span class="mag">🔍</span>
   </div>
-  <p class="stats">📚 717 कहानियाँ &nbsp;·&nbsp; 📕 मुफ़्त सचित्र PDF &nbsp;·&nbsp; 🌙 रोज़ नई कहानियाँ<span id="result-count"></span></p>
+  <p class="stats">📚 718 कहानियाँ &nbsp;·&nbsp; 📕 मुफ़्त सचित्र PDF &nbsp;·&nbsp; 🌙 रोज़ नई कहानियाँ<span id="result-count"></span></p>
   
 </div>
 
@@ -26,7 +26,19 @@ title: मीठे सपनों की कहानियाँ
 <div class="no-results" id="no-results">😴 कोई कहानी नहीं मिली — कोई और शब्द आज़माएँ!</div>
 
 <!-- DAILY-NEW-START -->
-<article class="story-card" data-search="एलियास मोची और आधी रात के बौने 2026-11-29-elias-the-shoemaker-and-the-midnight-elves">
+<article class="story-card" data-search="बाओ नन्हा पांडा और बाँस का गीत 2026-11-30-bao-the-little-panda-and-the-bamboo-song">
+  <a class="card-art" href="stories/2026-11-30-bao-the-little-panda-and-the-bamboo-song.html" aria-label="बाओ नन्हा पांडा और बाँस का गीत">
+    <span class="fallback" aria-hidden="true">🐼</span>
+    <img src="book/colorful-illustrations/2026-11-30-bao-the-little-panda-and-the-bamboo-song/scene-01-cover.webp" alt="बाओ नन्हा पांडा और बाँस का गीत — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/2026-11-30-bao-the-little-panda-and-the-bamboo-song.html">बाओ नन्हा पांडा और बाँस का गीत</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/2026-11-30-bao-the-little-panda-and-the-bamboo-song.html">📖 पढ़ें</a>
+      <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BE%E0%A4%93%20%E0%A4%A8%E0%A4%A8%E0%A5%8D%E0%A4%B9%E0%A4%BE%20%E0%A4%AA%E0%A4%BE%E0%A4%82%E0%A4%A1%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BE%E0%A4%81%E0%A4%B8%20%E0%A4%95%E0%A4%BE%20%E0%A4%97%E0%A5%80%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2F2026-11-30-bao-the-little-panda-and-the-bamboo-song.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
+    </div>
+  </div>
+</article><article class="story-card" data-search="एलियास मोची और आधी रात के बौने 2026-11-29-elias-the-shoemaker-and-the-midnight-elves">
   <a class="card-art" href="stories/2026-11-29-elias-the-shoemaker-and-the-midnight-elves.html" aria-label="एलियास मोची और आधी रात के बौने">
     <span class="fallback" aria-hidden="true">👞</span>
     <img src="book/colorful-illustrations/2026-11-29-elias-the-shoemaker-and-the-midnight-elves/scene-01-cover.webp" alt="एलियास मोची और आधी रात के बौने — cover art" loading="lazy" onerror="this.style.display='none'">
