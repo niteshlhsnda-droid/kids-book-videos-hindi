@@ -7,12 +7,12 @@ title: मीठे सपनों की कहानियाँ
 <div class="hero">
   <span class="moon">🌙</span>
   <h1>मीठे सपनों की कहानियाँ</h1>
-  <p class="tagline">4–7 साल के बच्चों के लिए 772 हिंदी सुलाने वाली कहानियाँ — 287 मूल कहानियाँ और 485 कालजयी क्लासिक कहानियाँ।</p>
+  <p class="tagline">4–7 साल के बच्चों के लिए 773 हिंदी सुलाने वाली कहानियाँ — 287 मूल कहानियाँ और 486 कालजयी क्लासिक कहानियाँ।</p>
   <div class="search-wrap">
     <input id="story-search" type="search" placeholder="🔍 कहानी खोजें…" aria-label="search">
     <span class="mag">🔍</span>
   </div>
-  <p class="stats">📚 772 कहानियाँ &nbsp;·&nbsp; 📕 मुफ़्त सचित्र PDF &nbsp;·&nbsp; 🌙 रोज़ नई कहानियाँ<span id="result-count"></span></p>
+  <p class="stats">📚 773 कहानियाँ &nbsp;·&nbsp; 📕 मुफ़्त सचित्र PDF &nbsp;·&nbsp; 🌙 रोज़ नई कहानियाँ<span id="result-count"></span></p>
   
 </div>
 
@@ -26,7 +26,19 @@ title: मीठे सपनों की कहानियाँ
 <div class="no-results" id="no-results">😴 कोई कहानी नहीं मिली — कोई और शब्द आज़माएँ!</div>
 
 <!-- DAILY-NEW-START -->
-<article class="story-card" data-search="वॉली वॉम्बैट और बरसाती रात का मेहमान 2026-12-04-wally-the-wombat-and-the-rainy-night-guest">
+<article class="story-card" data-search="यूसुफ़ और भाग्यशाली शार्क का दाँत 2026-12-05-yusuf-and-the-lucky-shark-tooth">
+  <a class="card-art" href="stories/2026-12-05-yusuf-and-the-lucky-shark-tooth.html" aria-label="यूसुफ़ और भाग्यशाली शार्क का दाँत">
+    <span class="fallback" aria-hidden="true">🦈</span>
+    <img src="book/colorful-illustrations/2026-12-05-yusuf-and-the-lucky-shark-tooth/scene-01-cover.webp" alt="यूसुफ़ और भाग्यशाली शार्क का दाँत — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/2026-12-05-yusuf-and-the-lucky-shark-tooth.html">यूसुफ़ और भाग्यशाली शार्क का दाँत</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/2026-12-05-yusuf-and-the-lucky-shark-tooth.html">📖 पढ़ें</a>
+      <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AF%E0%A5%82%E0%A4%B8%E0%A5%81%E0%A4%AB%E0%A4%BC%20%E0%A4%94%E0%A4%B0%20%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A5%8D%E0%A4%AF%E0%A4%B6%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B6%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%20%E0%A4%95%E0%A4%BE%20%E0%A4%A6%E0%A4%BE%E0%A4%81%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2F2026-12-05-yusuf-and-the-lucky-shark-tooth.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
+    </div>
+  </div>
+</article><article class="story-card" data-search="वॉली वॉम्बैट और बरसाती रात का मेहमान 2026-12-04-wally-the-wombat-and-the-rainy-night-guest">
   <a class="card-art" href="stories/2026-12-04-wally-the-wombat-and-the-rainy-night-guest.html" aria-label="वॉली वॉम्बैट और बरसाती रात का मेहमान">
     <span class="fallback" aria-hidden="true">🌧️</span>
     <img src="book/colorful-illustrations/2026-12-04-wally-the-wombat-and-the-rainy-night-guest/scene-01-cover.webp" alt="वॉली वॉम्बैट और बरसाती रात का मेहमान — cover art" loading="lazy" onerror="this.style.display='none'">
