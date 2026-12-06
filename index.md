@@ -7,12 +7,12 @@ title: मीठे सपनों की कहानियाँ
 <div class="hero">
   <span class="moon">🌙</span>
   <h1>मीठे सपनों की कहानियाँ</h1>
-  <p class="tagline">4–7 साल के बच्चों के लिए 773 हिंदी सुलाने वाली कहानियाँ — 287 मूल कहानियाँ और 486 कालजयी क्लासिक कहानियाँ।</p>
+  <p class="tagline">4–7 साल के बच्चों के लिए 774 हिंदी सुलाने वाली कहानियाँ — 288 मूल कहानियाँ और 486 कालजयी क्लासिक कहानियाँ।</p>
   <div class="search-wrap">
     <input id="story-search" type="search" placeholder="🔍 कहानी खोजें…" aria-label="search">
     <span class="mag">🔍</span>
   </div>
-  <p class="stats">📚 773 कहानियाँ &nbsp;·&nbsp; 📕 मुफ़्त सचित्र PDF &nbsp;·&nbsp; 🌙 रोज़ नई कहानियाँ<span id="result-count"></span></p>
+  <p class="stats">📚 774 कहानियाँ &nbsp;·&nbsp; 📕 मुफ़्त सचित्र PDF &nbsp;·&nbsp; 🌙 रोज़ नई कहानियाँ<span id="result-count"></span></p>
   
 </div>
 
@@ -973,6 +973,19 @@ title: मीठे सपनों की कहानियाँ
   <h2>🆕 नई कहानियाँ</h2>
   <p class="desc">हर दिन ताज़ा — सबसे नई कहानी सबसे पहले।</p>
   <div class="cards">
+<article class="story-card" data-search="छोटी जेलीफ़िश जूनो और हल्की-सी चमक 2026-12-06-juno-the-little-jellyfish-and-the-soft-glow">
+  <a class="card-art" href="stories/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.html" aria-label="छोटी जेलीफ़िश जूनो और हल्की-सी चमक">
+    <span class="fallback" aria-hidden="true">🪼</span>
+    <img src="book/colorful-illustrations/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow/scene-01-cover.webp" alt="छोटी जेलीफ़िश जूनो और हल्की-सी चमक — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.html">छोटी जेलीफ़िश जूनो और हल्की-सी चमक</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.html">📖 पढ़ें</a>
+      <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%9C%E0%A5%87%E0%A4%B2%E0%A5%80%E0%A4%AB%E0%A4%BC%E0%A4%BF%E0%A4%B6%20%E0%A4%9C%E0%A5%82%E0%A4%A8%E0%A5%8B%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%B2%E0%A5%8D%E0%A4%95%E0%A5%80-%E0%A4%B8%E0%A5%80%20%E0%A4%9A%E0%A4%AE%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2F2026-12-06-juno-the-little-jellyfish-and-the-soft-glow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
+    </div>
+  </div>
+</article>
 <article class="story-card" data-search="विली विंकी और ऊँघता शहर 2026-09-29-willie-winkie-and-the-sleepy-town">
   <a class="card-art" href="stories/2026-09-29-willie-winkie-and-the-sleepy-town.html" aria-label="विली विंकी और ऊँघता शहर">
     <span class="fallback" aria-hidden="true">🌙</span>
