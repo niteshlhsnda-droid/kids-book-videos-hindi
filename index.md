@@ -7,12 +7,12 @@ title: मीठे सपनों की कहानियाँ
 <div class="hero">
   <span class="moon">🌙</span>
   <h1>मीठे सपनों की कहानियाँ</h1>
-  <p class="tagline">4–7 साल के बच्चों के लिए 958 हिंदी सुलाने वाली कहानियाँ — 327 मूल कहानियाँ और 631 कालजयी क्लासिक कहानियाँ।</p>
+  <p class="tagline">4–7 साल के बच्चों के लिए 959 हिंदी सुलाने वाली कहानियाँ — 328 मूल कहानियाँ और 631 कालजयी क्लासिक कहानियाँ।</p>
   <div class="search-wrap">
     <input id="story-search" type="search" placeholder="🔍 कहानी खोजें…" aria-label="search">
     <span class="mag">🔍</span>
   </div>
-  <p class="stats">📚 958 कहानियाँ &nbsp;·&nbsp; 📕 मुफ़्त सचित्र PDF &nbsp;·&nbsp; 🌙 रोज़ नई कहानियाँ<span id="result-count"></span></p>
+  <p class="stats">📚 959 कहानियाँ &nbsp;·&nbsp; 📕 मुफ़्त सचित्र PDF &nbsp;·&nbsp; 🌙 रोज़ नई कहानियाँ<span id="result-count"></span></p>
   
 </div>
 
@@ -26,7 +26,19 @@ title: मीठे सपनों की कहानियाँ
 <div class="no-results" id="no-results">😴 कोई कहानी नहीं मिली — कोई और शब्द आज़माएँ!</div>
 
 <!-- DAILY-NEW-START -->
-<article class="story-card" data-search="हिम-सफेद, गुलाब-लाल और प्यारा भालू 2026-12-21-snow-white-rose-red-and-the-friendly-bear">
+<article class="story-card" data-search="नन्हा रेनडियर हॉलिस और सबसे धीमी घंटी 2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell">
+  <a class="card-art" href="stories/2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell.html" aria-label="नन्हा रेनडियर हॉलिस और सबसे धीमी घंटी">
+    <span class="fallback" aria-hidden="true">🦌</span>
+    <img src="book/colorful-illustrations/2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell/scene-01-cover.webp" alt="नन्हा रेनडियर हॉलिस और सबसे धीमी घंटी — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell.html">नन्हा रेनडियर हॉलिस और सबसे धीमी घंटी</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell.html">📖 पढ़ें</a>
+      <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%A8%E0%A5%8D%E0%A4%B9%E0%A4%BE%20%E0%A4%B0%E0%A5%87%E0%A4%A8%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%B0%20%E0%A4%B9%E0%A5%89%E0%A4%B2%E0%A4%BF%E0%A4%B8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%AC%E0%A4%B8%E0%A5%87%20%E0%A4%A7%E0%A5%80%E0%A4%AE%E0%A5%80%20%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2F2026-12-22-hollis-the-little-reindeer-and-the-quietest-bell.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
+    </div>
+  </div>
+</article><article class="story-card" data-search="हिम-सफेद, गुलाब-लाल और प्यारा भालू 2026-12-21-snow-white-rose-red-and-the-friendly-bear">
   <a class="card-art" href="stories/2026-12-21-snow-white-rose-red-and-the-friendly-bear.html" aria-label="हिम-सफेद, गुलाब-लाल और प्यारा भालू">
     <span class="fallback" aria-hidden="true">🐻</span>
     <img src="book/colorful-illustrations/2026-12-21-snow-white-rose-red-and-the-friendly-bear/scene-01-cover.webp" alt="हिम-सफेद, गुलाब-लाल और प्यारा भालू — cover art" loading="lazy" onerror="this.style.display='none'">
