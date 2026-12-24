@@ -5465,7 +5465,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%95%E0%A4%AC%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%3A%20%E0%A4%86%E0%A4%AE%20%E0%A4%95%E0%A5%87%20%E0%A4%A8%E0%A4%A8%E0%A5%8D%E0%A4%B9%E0%A5%87%20%E0%A4%AA%E0%A5%8C%E0%A4%A7%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-akbar-and-birbal-the-mango-saplings.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अकबर और बीरबल: चार बेवकूफ़ classic-akbar-and-birbal-the-four-fools">
+</article>
+<article class="story-card" data-search="अकबर और बीरबल: चार बेवकूफ़ classic-akbar-and-birbal-the-four-fools">
   <a class="card-art" href="stories/classic-akbar-and-birbal-the-four-fools.html" aria-label="अकबर और बीरबल: चार बेवकूफ़">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-akbar-and-birbal-the-four-fools/scene-01-cover.webp" alt="अकबर और बीरबल: चार बेवकूफ़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5477,7 +5478,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%95%E0%A4%AC%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%3A%20%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AC%E0%A5%87%E0%A4%B5%E0%A4%95%E0%A5%82%E0%A4%AB%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-akbar-and-birbal-the-four-fools.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अकबर और बीरबल: तीन सवाल classic-akbar-and-birbal-the-three-questions">
+</article>
+<article class="story-card" data-search="अकबर और बीरबल: तीन सवाल classic-akbar-and-birbal-the-three-questions">
   <a class="card-art" href="stories/classic-akbar-and-birbal-the-three-questions.html" aria-label="अकबर और बीरबल: तीन सवाल">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-akbar-and-birbal-the-three-questions/scene-01-cover.webp" alt="अकबर और बीरबल: तीन सवाल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5489,7 +5491,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%95%E0%A4%AC%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%3A%20%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-akbar-and-birbal-the-three-questions.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अकबर और बीरबल: बीरबल ने हाथी कैसे तोला classic-akbar-and-birbal-how-birbal-weighed-the-elephant">
+</article>
+<article class="story-card" data-search="अकबर और बीरबल: बीरबल ने हाथी कैसे तोला classic-akbar-and-birbal-how-birbal-weighed-the-elephant">
   <a class="card-art" href="stories/classic-akbar-and-birbal-how-birbal-weighed-the-elephant.html" aria-label="अकबर और बीरबल: बीरबल ने हाथी कैसे तोला">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-akbar-and-birbal-how-birbal-weighed-the-elephant/scene-01-cover.webp" alt="अकबर और बीरबल: बीरबल ने हाथी कैसे तोला — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5501,7 +5504,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%95%E0%A4%AC%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%3A%20%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%A8%E0%A5%87%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%A4%E0%A5%8B%E0%A4%B2%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-akbar-and-birbal-how-birbal-weighed-the-elephant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अकबर और बीरबल: माली का तोहफ़ा classic-akbar-and-birbal-the-gardeners-gift">
+</article>
+<article class="story-card" data-search="अकबर और बीरबल: माली का तोहफ़ा classic-akbar-and-birbal-the-gardeners-gift">
   <a class="card-art" href="stories/classic-akbar-and-birbal-the-gardeners-gift.html" aria-label="अकबर और बीरबल: माली का तोहफ़ा">
     <span class="fallback" aria-hidden="true">🌸</span>
     <img src="book/colorful-illustrations/classic-akbar-and-birbal-the-gardeners-gift/scene-01-cover.webp" alt="अकबर और बीरबल: माली का तोहफ़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5513,7 +5517,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%95%E0%A4%AC%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%3A%20%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%A4%E0%A5%8B%E0%A4%B9%E0%A4%AB%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-akbar-and-birbal-the-gardeners-gift.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अकबर और बीरबल: राज्य के कौवे classic-akbar-and-birbal-the-crows-in-the-kingdom">
+</article>
+<article class="story-card" data-search="अकबर और बीरबल: राज्य के कौवे classic-akbar-and-birbal-the-crows-in-the-kingdom">
   <a class="card-art" href="stories/classic-akbar-and-birbal-the-crows-in-the-kingdom.html" aria-label="अकबर और बीरबल: राज्य के कौवे">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-akbar-and-birbal-the-crows-in-the-kingdom/scene-01-cover.webp" alt="अकबर और बीरबल: राज्य के कौवे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5525,7 +5530,21 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%95%E0%A4%AC%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%3A%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF%20%E0%A4%95%E0%A5%87%20%E0%A4%95%E0%A5%8C%E0%A4%B5%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-akbar-and-birbal-the-crows-in-the-kingdom.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अग्नि पक्षी classic-the-firebird">
+</article>
+<article class="story-card" data-search="अखरोट का पेड़ classic-the-walnut-tree">
+  <a class="card-art" href="stories/classic-the-walnut-tree.html" aria-label="अखरोट का पेड़">
+    <span class="fallback" aria-hidden="true">🌰</span>
+    <img src="book/colorful-illustrations/classic-the-walnut-tree/scene-01-cover.webp" alt="अखरोट का पेड़ — cover art" loading="lazy" onerror="this.style.display='none'">
+  </a>
+  <div class="card-body">
+    <h3><a href="stories/classic-the-walnut-tree.html">अखरोट का पेड़</a></h3>
+    <div class="card-actions">
+      <a class="btn btn-read" href="stories/classic-the-walnut-tree.html">📖 पढ़ें</a>
+      <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%96%E0%A4%B0%E0%A5%8B%E0%A4%9F%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-walnut-tree.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
+    </div>
+  </div>
+</article>
+<article class="story-card" data-search="अग्नि पक्षी classic-the-firebird">
   <a class="card-art" href="stories/classic-the-firebird.html" aria-label="अग्नि पक्षी">
     <span class="fallback" aria-hidden="true">🔥</span>
     <img src="book/colorful-illustrations/classic-the-firebird/scene-01-cover.webp" alt="अग्नि पक्षी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5537,7 +5556,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%97%E0%A5%8D%E0%A4%A8%E0%A4%BF%20%E0%A4%AA%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-firebird.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अनांसी और कहानियाँ classic-anansi-and-the-stories">
+</article>
+<article class="story-card" data-search="अनांसी और कहानियाँ classic-anansi-and-the-stories">
   <a class="card-art" href="stories/classic-anansi-and-the-stories.html" aria-label="अनांसी और कहानियाँ">
     <span class="fallback" aria-hidden="true">🕷️</span>
     <img src="book/colorful-illustrations/classic-anansi-and-the-stories/scene-01-cover.webp" alt="अनांसी और कहानियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5549,7 +5569,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%A8%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-anansi-and-the-stories.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अनांसी और काई वाली चट्टान classic-anansi-and-the-moss-covered-rock">
+</article>
+<article class="story-card" data-search="अनांसी और काई वाली चट्टान classic-anansi-and-the-moss-covered-rock">
   <a class="card-art" href="stories/classic-anansi-and-the-moss-covered-rock.html" aria-label="अनांसी और काई वाली चट्टान">
     <span class="fallback" aria-hidden="true">🕷</span>
     <img src="book/colorful-illustrations/classic-anansi-and-the-moss-covered-rock/scene-01-cover.webp" alt="अनांसी और काई वाली चट्टान — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5561,7 +5582,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%A8%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%BE%E0%A4%88%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%9A%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-anansi-and-the-moss-covered-rock.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अनांसी और ज्ञान का घड़ा classic-anansi-and-the-pot-of-wisdom">
+</article>
+<article class="story-card" data-search="अनांसी और ज्ञान का घड़ा classic-anansi-and-the-pot-of-wisdom">
   <a class="card-art" href="stories/classic-anansi-and-the-pot-of-wisdom.html" aria-label="अनांसी और ज्ञान का घड़ा">
     <span class="fallback" aria-hidden="true">🕷</span>
     <img src="book/colorful-illustrations/classic-anansi-and-the-pot-of-wisdom/scene-01-cover.webp" alt="अनांसी और ज्ञान का घड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5573,7 +5595,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%A8%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%BE%20%E0%A4%98%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-anansi-and-the-pot-of-wisdom.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अनांसी और बोलने वाला खरबूज़ा classic-anansi-and-the-talking-melon">
+</article>
+<article class="story-card" data-search="अनांसी और बोलने वाला खरबूज़ा classic-anansi-and-the-talking-melon">
   <a class="card-art" href="stories/classic-anansi-and-the-talking-melon.html" aria-label="अनांसी और बोलने वाला खरबूज़ा">
     <span class="fallback" aria-hidden="true">🕷️</span>
     <img src="book/colorful-illustrations/classic-anansi-and-the-talking-melon/scene-01-cover.webp" alt="अनांसी और बोलने वाला खरबूज़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5585,7 +5608,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%A8%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%8B%E0%A4%B2%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%96%E0%A4%B0%E0%A4%AC%E0%A5%82%E0%A4%9C%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-anansi-and-the-talking-melon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अनांसी और रस्साकशी classic-anansi-and-the-tug-of-war">
+</article>
+<article class="story-card" data-search="अनांसी और रस्साकशी classic-anansi-and-the-tug-of-war">
   <a class="card-art" href="stories/classic-anansi-and-the-tug-of-war.html" aria-label="अनांसी और रस्साकशी">
     <span class="fallback" aria-hidden="true">🕷</span>
     <img src="book/colorful-illustrations/classic-anansi-and-the-tug-of-war/scene-01-cover.webp" alt="अनांसी और रस्साकशी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5597,7 +5621,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%A8%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%B8%E0%A4%BE%E0%A4%95%E0%A4%B6%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-anansi-and-the-tug-of-war.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अबाबील और कौआ classic-the-swallow-and-the-crow">
+</article>
+<article class="story-card" data-search="अबाबील और कौआ classic-the-swallow-and-the-crow">
   <a class="card-art" href="stories/classic-the-swallow-and-the-crow.html" aria-label="अबाबील और कौआ">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-swallow-and-the-crow/scene-01-cover.webp" alt="अबाबील और कौआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5609,7 +5634,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%AC%E0%A4%BE%E0%A4%AC%E0%A5%80%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8C%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-swallow-and-the-crow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अमृत classic-the-water-of-life">
+</article>
+<article class="story-card" data-search="अमृत classic-the-water-of-life">
   <a class="card-art" href="stories/classic-the-water-of-life.html" aria-label="अमृत">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-water-of-life/scene-01-cover.webp" alt="अमृत — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5621,7 +5647,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%AE%E0%A5%83%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-water-of-life.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="अरुण और जंगली बकरियाँ classic-the-goatherd-and-the-wild-goats">
+</article>
+<article class="story-card" data-search="अरुण और जंगली बकरियाँ classic-the-goatherd-and-the-wild-goats">
   <a class="card-art" href="stories/classic-the-goatherd-and-the-wild-goats.html" aria-label="अरुण और जंगली बकरियाँ">
     <span class="fallback" aria-hidden="true">🐐</span>
     <img src="book/colorful-illustrations/classic-the-goatherd-and-the-wild-goats/scene-01-cover.webp" alt="अरुण और जंगली बकरियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5633,7 +5660,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%85%E0%A4%B0%E0%A5%81%E0%A4%A3%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A4%82%E0%A4%97%E0%A4%B2%E0%A5%80%20%E0%A4%AC%E0%A4%95%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-goatherd-and-the-wild-goats.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="आदमी और वनदेवता classic-the-man-and-the-satyr">
+</article>
+<article class="story-card" data-search="आदमी और वनदेवता classic-the-man-and-the-satyr">
   <a class="card-art" href="stories/classic-the-man-and-the-satyr.html" aria-label="आदमी और वनदेवता">
     <span class="fallback" aria-hidden="true">🧙</span>
     <img src="book/colorful-illustrations/classic-the-man-and-the-satyr/scene-01-cover.webp" alt="आदमी और वनदेवता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5645,7 +5673,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%86%E0%A4%A6%E0%A4%AE%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B5%E0%A4%A8%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-man-and-the-satyr.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="आभारी सारस classic-the-grateful-crane">
+</article>
+<article class="story-card" data-search="आभारी सारस classic-the-grateful-crane">
   <a class="card-art" href="stories/classic-the-grateful-crane.html" aria-label="आभारी सारस">
     <span class="fallback" aria-hidden="true">🕊️</span>
     <img src="book/colorful-illustrations/classic-the-grateful-crane/scene-01-cover.webp" alt="आभारी सारस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5657,7 +5686,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%86%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-grateful-crane.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="आभारी हाथी classic-the-grateful-elephant">
+</article>
+<article class="story-card" data-search="आभारी हाथी classic-the-grateful-elephant">
   <a class="card-art" href="stories/classic-the-grateful-elephant.html" aria-label="आभारी हाथी">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-grateful-elephant/scene-01-cover.webp" alt="आभारी हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5669,7 +5699,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%86%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-grateful-elephant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="इच्छाओं वाली मेज़ classic-the-wishing-table">
+</article>
+<article class="story-card" data-search="इच्छाओं वाली मेज़ classic-the-wishing-table">
   <a class="card-art" href="stories/classic-the-wishing-table.html" aria-label="इच्छाओं वाली मेज़">
     <span class="fallback" aria-hidden="true">🍽️</span>
     <img src="book/colorful-illustrations/classic-the-wishing-table/scene-01-cover.webp" alt="इच्छाओं वाली मेज़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5681,7 +5712,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%87%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%BE%E0%A4%93%E0%A4%82%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%AE%E0%A5%87%E0%A4%9C%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wishing-table.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="इस्सुन-बोशी, एक इंच का लड़का classic-issun-boshi">
+</article>
+<article class="story-card" data-search="इस्सुन-बोशी, एक इंच का लड़का classic-issun-boshi">
   <a class="card-art" href="stories/classic-issun-boshi.html" aria-label="इस्सुन-बोशी, एक इंच का लड़का">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-issun-boshi/scene-01-cover.webp" alt="इस्सुन-बोशी, एक इंच का लड़का — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5693,7 +5725,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%87%E0%A4%B8%E0%A5%8D%E0%A4%B8%E0%A5%81%E0%A4%A8-%E0%A4%AC%E0%A5%8B%E0%A4%B6%E0%A5%80%2C%20%E0%A4%8F%E0%A4%95%20%E0%A4%87%E0%A4%82%E0%A4%9A%20%E0%A4%95%E0%A4%BE%20%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-issun-boshi.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="उकाब और कौआ classic-the-eagle-and-the-jackdaw">
+</article>
+<article class="story-card" data-search="उकाब और कौआ classic-the-eagle-and-the-jackdaw">
   <a class="card-art" href="stories/classic-the-eagle-and-the-jackdaw.html" aria-label="उकाब और कौआ">
     <span class="fallback" aria-hidden="true">🦅</span>
     <img src="book/colorful-illustrations/classic-the-eagle-and-the-jackdaw/scene-01-cover.webp" alt="उकाब और कौआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5705,7 +5738,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%89%E0%A4%95%E0%A4%BE%E0%A4%AC%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8C%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-eagle-and-the-jackdaw.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="उड़ने वाला संदूक classic-the-flying-trunk">
+</article>
+<article class="story-card" data-search="उड़ने वाला संदूक classic-the-flying-trunk">
   <a class="card-art" href="stories/classic-the-flying-trunk.html" aria-label="उड़ने वाला संदूक">
     <span class="fallback" aria-hidden="true">🧳</span>
     <img src="book/colorful-illustrations/classic-the-flying-trunk/scene-01-cover.webp" alt="उड़ने वाला संदूक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5717,7 +5751,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%89%E0%A4%A1%E0%A4%BC%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%B8%E0%A4%82%E0%A4%A6%E0%A5%82%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-flying-trunk.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="उराशिमा तारो classic-urashima-taro">
+</article>
+<article class="story-card" data-search="उराशिमा तारो classic-urashima-taro">
   <a class="card-art" href="stories/classic-urashima-taro.html" aria-label="उराशिमा तारो">
     <span class="fallback" aria-hidden="true">🐢</span>
     <img src="book/colorful-illustrations/classic-urashima-taro/scene-01-cover.webp" alt="उराशिमा तारो — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5729,7 +5764,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%89%E0%A4%B0%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%AE%E0%A4%BE%20%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8B%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-urashima-taro.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="उल्लू और कौवे classic-the-owl-and-the-crows">
+</article>
+<article class="story-card" data-search="उल्लू और कौवे classic-the-owl-and-the-crows">
   <a class="card-art" href="stories/classic-the-owl-and-the-crows.html" aria-label="उल्लू और कौवे">
     <span class="fallback" aria-hidden="true">🦉</span>
     <img src="book/colorful-illustrations/classic-the-owl-and-the-crows/scene-01-cover.webp" alt="उल्लू और कौवे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5741,7 +5777,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%89%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%82%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8C%E0%A4%B5%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-owl-and-the-crows.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="उल्लू और चिड़ियाँ classic-the-owl-and-the-birds">
+</article>
+<article class="story-card" data-search="उल्लू और चिड़ियाँ classic-the-owl-and-the-birds">
   <a class="card-art" href="stories/classic-the-owl-and-the-birds.html" aria-label="उल्लू और चिड़ियाँ">
     <span class="fallback" aria-hidden="true">🦉</span>
     <img src="book/colorful-illustrations/classic-the-owl-and-the-birds/scene-01-cover.webp" alt="उल्लू और चिड़ियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5753,7 +5790,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%89%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%82%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BF%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-owl-and-the-birds.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="उल्लू और टिड्डा classic-the-owl-and-the-grasshopper">
+</article>
+<article class="story-card" data-search="उल्लू और टिड्डा classic-the-owl-and-the-grasshopper">
   <a class="card-art" href="stories/classic-the-owl-and-the-grasshopper.html" aria-label="उल्लू और टिड्डा">
     <span class="fallback" aria-hidden="true">🦉</span>
     <img src="book/colorful-illustrations/classic-the-owl-and-the-grasshopper/scene-01-cover.webp" alt="उल्लू और टिड्डा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5765,7 +5803,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%89%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%82%20%E0%A4%94%E0%A4%B0%20%E0%A4%9F%E0%A4%BF%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-owl-and-the-grasshopper.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ऊँचा देवदार और छोटी झाड़ी classic-the-fir-tree-and-the-bramble">
+</article>
+<article class="story-card" data-search="ऊँचा देवदार और छोटी झाड़ी classic-the-fir-tree-and-the-bramble">
   <a class="card-art" href="stories/classic-the-fir-tree-and-the-bramble.html" aria-label="ऊँचा देवदार और छोटी झाड़ी">
     <span class="fallback" aria-hidden="true">🌲</span>
     <img src="book/colorful-illustrations/classic-the-fir-tree-and-the-bramble/scene-01-cover.webp" alt="ऊँचा देवदार और छोटी झाड़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5777,7 +5816,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%8A%E0%A4%81%E0%A4%9A%E0%A4%BE%20%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%9D%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fir-tree-and-the-bramble.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ऊँट और गीदड़ classic-the-camel-and-the-jackal">
+</article>
+<article class="story-card" data-search="ऊँट और गीदड़ classic-the-camel-and-the-jackal">
   <a class="card-art" href="stories/classic-the-camel-and-the-jackal.html" aria-label="ऊँट और गीदड़">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-camel-and-the-jackal/scene-01-cover.webp" alt="ऊँट और गीदड़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5789,7 +5829,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%8A%E0%A4%81%E0%A4%9F%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A5%80%E0%A4%A6%E0%A4%A1%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-camel-and-the-jackal.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ऊँट को कूबड़ कैसे मिला classic-how-the-camel-got-his-hump">
+</article>
+<article class="story-card" data-search="ऊँट को कूबड़ कैसे मिला classic-how-the-camel-got-his-hump">
   <a class="card-art" href="stories/classic-how-the-camel-got-his-hump.html" aria-label="ऊँट को कूबड़ कैसे मिला">
     <span class="fallback" aria-hidden="true">🐫</span>
     <img src="book/colorful-illustrations/classic-how-the-camel-got-his-hump/scene-01-cover.webp" alt="ऊँट को कूबड़ कैसे मिला — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5801,7 +5842,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%8A%E0%A4%81%E0%A4%9F%20%E0%A4%95%E0%A5%8B%20%E0%A4%95%E0%A5%82%E0%A4%AC%E0%A4%A1%E0%A4%BC%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-how-the-camel-got-his-hump.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="एक इंच का लड़का classic-the-one-inch-boy">
+</article>
+<article class="story-card" data-search="एक इंच का लड़का classic-the-one-inch-boy">
   <a class="card-art" href="stories/classic-the-one-inch-boy.html" aria-label="एक इंच का लड़का">
     <span class="fallback" aria-hidden="true">👦</span>
     <img src="book/colorful-illustrations/classic-the-one-inch-boy/scene-01-cover.webp" alt="एक इंच का लड़का — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5813,7 +5855,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%8F%E0%A4%95%20%E0%A4%87%E0%A4%82%E0%A4%9A%20%E0%A4%95%E0%A4%BE%20%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-one-inch-boy.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="एल्डर पेड़ की माँ classic-the-elder-tree-mother">
+</article>
+<article class="story-card" data-search="एल्डर पेड़ की माँ classic-the-elder-tree-mother">
   <a class="card-art" href="stories/classic-the-elder-tree-mother.html" aria-label="एल्डर पेड़ की माँ">
     <span class="fallback" aria-hidden="true">🌳</span>
     <img src="book/colorful-illustrations/classic-the-elder-tree-mother/scene-01-cover.webp" alt="एल्डर पेड़ की माँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5825,7 +5868,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%8F%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A4%B0%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E0%A4%95%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elder-tree-mother.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ओले लुकोए, नींद वाला classic-ole-lukoe-the-sandman">
+</article>
+<article class="story-card" data-search="ओले लुकोए, नींद वाला classic-ole-lukoe-the-sandman">
   <a class="card-art" href="stories/classic-ole-lukoe-the-sandman.html" aria-label="ओले लुकोए, नींद वाला">
     <span class="fallback" aria-hidden="true">☂️</span>
     <img src="book/colorful-illustrations/classic-ole-lukoe-the-sandman/scene-01-cover.webp" alt="ओले लुकोए, नींद वाला — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5837,7 +5881,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%93%E0%A4%B2%E0%A5%87%20%E0%A4%B2%E0%A5%81%E0%A4%95%E0%A5%8B%E0%A4%8F%2C%20%E0%A4%A8%E0%A5%80%E0%A4%82%E0%A4%A6%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-ole-lukoe-the-sandman.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कंजूस और उसका सोना classic-the-miser-and-his-gold">
+</article>
+<article class="story-card" data-search="कंजूस और उसका सोना classic-the-miser-and-his-gold">
   <a class="card-art" href="stories/classic-the-miser-and-his-gold.html" aria-label="कंजूस और उसका सोना">
     <span class="fallback" aria-hidden="true">🪙</span>
     <img src="book/colorful-illustrations/classic-the-miser-and-his-gold/scene-01-cover.webp" alt="कंजूस और उसका सोना — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5849,7 +5894,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%82%E0%A4%9C%E0%A5%82%E0%A4%B8%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A4%BE%20%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-miser-and-his-gold.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कछुआ और दो हंस classic-the-tortoise-and-the-two-geese">
+</article>
+<article class="story-card" data-search="कछुआ और दो हंस classic-the-tortoise-and-the-two-geese">
   <a class="card-art" href="stories/classic-the-tortoise-and-the-two-geese.html" aria-label="कछुआ और दो हंस">
     <span class="fallback" aria-hidden="true">🐢</span>
     <img src="book/colorful-illustrations/classic-the-tortoise-and-the-two-geese/scene-01-cover.webp" alt="कछुआ और दो हंस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5861,7 +5907,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%9B%E0%A5%81%E0%A4%86%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%8B%20%E0%A4%B9%E0%A4%82%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-tortoise-and-the-two-geese.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कछुआ और हंस classic-the-tortoise-and-the-geese">
+</article>
+<article class="story-card" data-search="कछुआ और हंस classic-the-tortoise-and-the-geese">
   <a class="card-art" href="stories/classic-the-tortoise-and-the-geese.html" aria-label="कछुआ और हंस">
     <span class="fallback" aria-hidden="true">🐢</span>
     <img src="book/colorful-illustrations/classic-the-tortoise-and-the-geese/scene-01-cover.webp" alt="कछुआ और हंस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5873,7 +5920,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%9B%E0%A5%81%E0%A4%86%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%82%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-tortoise-and-the-geese.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कछुई और बंदर classic-the-turtle-and-the-monkey">
+</article>
+<article class="story-card" data-search="कछुई और बंदर classic-the-turtle-and-the-monkey">
   <a class="card-art" href="stories/classic-the-turtle-and-the-monkey.html" aria-label="कछुई और बंदर">
     <span class="fallback" aria-hidden="true">🐢</span>
     <img src="book/colorful-illustrations/classic-the-turtle-and-the-monkey/scene-01-cover.webp" alt="कछुई और बंदर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5885,7 +5933,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%9B%E0%A5%81%E0%A4%88%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-turtle-and-the-monkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कठफोड़वा और शेर classic-the-woodpecker-and-the-lion">
+</article>
+<article class="story-card" data-search="कठफोड़वा और शेर classic-the-woodpecker-and-the-lion">
   <a class="card-art" href="stories/classic-the-woodpecker-and-the-lion.html" aria-label="कठफोड़वा और शेर">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-woodpecker-and-the-lion/scene-01-cover.webp" alt="कठफोड़वा और शेर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5897,7 +5946,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%A0%E0%A4%AB%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%B5%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-woodpecker-and-the-lion.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कठफोड़वा, कछुआ और हिरण classic-the-woodpecker-the-turtle-and-the-deer">
+</article>
+<article class="story-card" data-search="कठफोड़वा, कछुआ और हिरण classic-the-woodpecker-the-turtle-and-the-deer">
   <a class="card-art" href="stories/classic-the-woodpecker-the-turtle-and-the-deer.html" aria-label="कठफोड़वा, कछुआ और हिरण">
     <span class="fallback" aria-hidden="true">🐢</span>
     <img src="book/colorful-illustrations/classic-the-woodpecker-the-turtle-and-the-deer/scene-01-cover.webp" alt="कठफोड़वा, कछुआ और हिरण — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5909,7 +5959,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%A0%E0%A4%AB%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%B5%E0%A4%BE%2C%20%E0%A4%95%E0%A4%9B%E0%A5%81%E0%A4%86%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A3%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-woodpecker-the-turtle-and-the-deer.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कबूतर और कौआ classic-the-dove-and-the-crow">
+</article>
+<article class="story-card" data-search="कबूतर और कौआ classic-the-dove-and-the-crow">
   <a class="card-art" href="stories/classic-the-dove-and-the-crow.html" aria-label="कबूतर और कौआ">
     <span class="fallback" aria-hidden="true">🕊</span>
     <img src="book/colorful-illustrations/classic-the-dove-and-the-crow/scene-01-cover.webp" alt="कबूतर और कौआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5921,7 +5972,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%AC%E0%A5%82%E0%A4%A4%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8C%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dove-and-the-crow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कबूतर और कौआ classic-the-pigeon-and-the-crow">
+</article>
+<article class="story-card" data-search="कबूतर और कौआ classic-the-pigeon-and-the-crow">
   <a class="card-art" href="stories/classic-the-pigeon-and-the-crow.html" aria-label="कबूतर और कौआ">
     <span class="fallback" aria-hidden="true">🕊️</span>
     <img src="book/colorful-illustrations/classic-the-pigeon-and-the-crow/scene-01-cover.webp" alt="कबूतर और कौआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5933,7 +5985,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%AC%E0%A5%82%E0%A4%A4%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8C%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-pigeon-and-the-crow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कबूतर और चींटी classic-the-dove-and-the-ant">
+</article>
+<article class="story-card" data-search="कबूतर और चींटी classic-the-dove-and-the-ant">
   <a class="card-art" href="stories/classic-the-dove-and-the-ant.html" aria-label="कबूतर और चींटी">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-dove-and-the-ant/scene-01-cover.webp" alt="कबूतर और चींटी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5945,7 +5998,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%AC%E0%A5%82%E0%A4%A4%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%80%E0%A4%82%E0%A4%9F%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dove-and-the-ant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कबूतर और चींटी classic-the-pigeon-and-the-ant">
+</article>
+<article class="story-card" data-search="कबूतर और चींटी classic-the-pigeon-and-the-ant">
   <a class="card-art" href="stories/classic-the-pigeon-and-the-ant.html" aria-label="कबूतर और चींटी">
     <span class="fallback" aria-hidden="true">🕊️</span>
     <img src="book/colorful-illustrations/classic-the-pigeon-and-the-ant/scene-01-cover.webp" alt="कबूतर और चींटी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5957,7 +6011,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%AC%E0%A5%82%E0%A4%A4%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%80%E0%A4%82%E0%A4%9F%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-pigeon-and-the-ant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कबूतर और शिकारी का जाल classic-the-doves-and-the-hunters-net">
+</article>
+<article class="story-card" data-search="कबूतर और शिकारी का जाल classic-the-doves-and-the-hunters-net">
   <a class="card-art" href="stories/classic-the-doves-and-the-hunters-net.html" aria-label="कबूतर और शिकारी का जाल">
     <span class="fallback" aria-hidden="true">🕊️</span>
     <img src="book/colorful-illustrations/classic-the-doves-and-the-hunters-net/scene-01-cover.webp" alt="कबूतर और शिकारी का जाल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5969,7 +6024,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%AC%E0%A5%82%E0%A4%A4%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%9C%E0%A4%BE%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-doves-and-the-hunters-net.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कबूतर राजा और शिकारी classic-the-dove-king-and-the-hunter">
+</article>
+<article class="story-card" data-search="कबूतर राजा और शिकारी classic-the-dove-king-and-the-hunter">
   <a class="card-art" href="stories/classic-the-dove-king-and-the-hunter.html" aria-label="कबूतर राजा और शिकारी">
     <span class="fallback" aria-hidden="true">🕊</span>
     <img src="book/colorful-illustrations/classic-the-dove-king-and-the-hunter/scene-01-cover.webp" alt="कबूतर राजा और शिकारी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5981,7 +6037,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%AC%E0%A5%82%E0%A4%A4%E0%A4%B0%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dove-king-and-the-hunter.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कबूतरी और मधुमक्खी classic-the-dove-and-the-bee">
+</article>
+<article class="story-card" data-search="कबूतरी और मधुमक्खी classic-the-dove-and-the-bee">
   <a class="card-art" href="stories/classic-the-dove-and-the-bee.html" aria-label="कबूतरी और मधुमक्खी">
     <span class="fallback" aria-hidden="true">🕊️</span>
     <img src="book/colorful-illustrations/classic-the-dove-and-the-bee/scene-01-cover.webp" alt="कबूतरी और मधुमक्खी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -5993,7 +6050,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%AC%E0%A5%82%E0%A4%A4%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A4%A7%E0%A5%81%E0%A4%AE%E0%A4%95%E0%A5%8D%E0%A4%96%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dove-and-the-bee.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="काँच की पहाड़ी वाली राजकुमारी classic-the-princess-on-the-glass-hill">
+</article>
+<article class="story-card" data-search="काँच की पहाड़ी वाली राजकुमारी classic-the-princess-on-the-glass-hill">
   <a class="card-art" href="stories/classic-the-princess-on-the-glass-hill.html" aria-label="काँच की पहाड़ी वाली राजकुमारी">
     <span class="fallback" aria-hidden="true">👸</span>
     <img src="book/colorful-illustrations/classic-the-princess-on-the-glass-hill/scene-01-cover.webp" alt="काँच की पहाड़ी वाली राजकुमारी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6005,7 +6063,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%BE%E0%A4%81%E0%A4%9A%20%E0%A4%95%E0%A5%80%20%E0%A4%AA%E0%A4%B9%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-princess-on-the-glass-hill.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="किसान और उसके बेटे classic-the-farmer-and-his-sons">
+</article>
+<article class="story-card" data-search="किसान और उसके बेटे classic-the-farmer-and-his-sons">
   <a class="card-art" href="stories/classic-the-farmer-and-his-sons.html" aria-label="किसान और उसके बेटे">
     <span class="fallback" aria-hidden="true">🌾</span>
     <img src="book/colorful-illustrations/classic-the-farmer-and-his-sons/scene-01-cover.webp" alt="किसान और उसके बेटे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6017,7 +6076,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%BF%E0%A4%B8%E0%A4%BE%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-farmer-and-his-sons.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="किसान और लगलग classic-the-farmer-and-the-stork">
+</article>
+<article class="story-card" data-search="किसान और लगलग classic-the-farmer-and-the-stork">
   <a class="card-art" href="stories/classic-the-farmer-and-the-stork.html" aria-label="किसान और लगलग">
     <span class="fallback" aria-hidden="true">🦩</span>
     <img src="book/colorful-illustrations/classic-the-farmer-and-the-stork/scene-01-cover.webp" alt="किसान और लगलग — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6029,7 +6089,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%BF%E0%A4%B8%E0%A4%BE%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A4%97%E0%A4%B2%E0%A4%97%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-farmer-and-the-stork.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="किसान की समझदार बेटी classic-the-peasants-wise-daughter">
+</article>
+<article class="story-card" data-search="किसान की समझदार बेटी classic-the-peasants-wise-daughter">
   <a class="card-art" href="stories/classic-the-peasants-wise-daughter.html" aria-label="किसान की समझदार बेटी">
     <span class="fallback" aria-hidden="true">👧</span>
     <img src="book/colorful-illustrations/classic-the-peasants-wise-daughter/scene-01-cover.webp" alt="किसान की समझदार बेटी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6041,7 +6102,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%BF%E0%A4%B8%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A5%80%20%E0%A4%B8%E0%A4%AE%E0%A4%9D%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-peasants-wise-daughter.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="किस्मत वाला हंस classic-hans-in-luck">
+</article>
+<article class="story-card" data-search="किस्मत वाला हंस classic-hans-in-luck">
   <a class="card-art" href="stories/classic-hans-in-luck.html" aria-label="किस्मत वाला हंस">
     <span class="fallback" aria-hidden="true">🍀</span>
     <img src="book/colorful-illustrations/classic-hans-in-luck/scene-01-cover.webp" alt="किस्मत वाला हंस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6053,7 +6115,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%A4%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%B9%E0%A4%82%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-hans-in-luck.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कुत्ता और उसकी परछाईं classic-the-dog-and-his-reflection">
+</article>
+<article class="story-card" data-search="कुत्ता और उसकी परछाईं classic-the-dog-and-his-reflection">
   <a class="card-art" href="stories/classic-the-dog-and-his-reflection.html" aria-label="कुत्ता और उसकी परछाईं">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-dog-and-his-reflection/scene-01-cover.webp" alt="कुत्ता और उसकी परछाईं — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6065,7 +6128,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%80%20%E0%A4%AA%E0%A4%B0%E0%A4%9B%E0%A4%BE%E0%A4%88%E0%A4%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dog-and-his-reflection.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कुत्ता और उसकी परछाईं classic-the-dog-and-his-shadow">
+</article>
+<article class="story-card" data-search="कुत्ता और उसकी परछाईं classic-the-dog-and-his-shadow">
   <a class="card-art" href="stories/classic-the-dog-and-his-shadow.html" aria-label="कुत्ता और उसकी परछाईं">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-dog-and-his-shadow/scene-01-cover.webp" alt="कुत्ता और उसकी परछाईं — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6077,7 +6141,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%80%20%E0%A4%AA%E0%A4%B0%E0%A4%9B%E0%A4%BE%E0%A4%88%E0%A4%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dog-and-his-shadow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कुत्ता और खरगोश classic-the-dog-and-the-hare">
+</article>
+<article class="story-card" data-search="कुत्ता और खरगोश classic-the-dog-and-the-hare">
   <a class="card-art" href="stories/classic-the-dog-and-the-hare.html" aria-label="कुत्ता और खरगोश">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-dog-and-the-hare/scene-01-cover.webp" alt="कुत्ता और खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6089,7 +6154,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dog-and-the-hare.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कुत्ता और परछाईं classic-the-dog-and-the-shadow">
+</article>
+<article class="story-card" data-search="कुत्ता और परछाईं classic-the-dog-and-the-shadow">
   <a class="card-art" href="stories/classic-the-dog-and-the-shadow.html" aria-label="कुत्ता और परछाईं">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-dog-and-the-shadow/scene-01-cover.webp" alt="कुत्ता और परछाईं — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6101,7 +6167,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AA%E0%A4%B0%E0%A4%9B%E0%A4%BE%E0%A4%88%E0%A4%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dog-and-the-shadow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कुत्ता और भेड़िया classic-the-dog-and-the-wolf">
+</article>
+<article class="story-card" data-search="कुत्ता और भेड़िया classic-the-dog-and-the-wolf">
   <a class="card-art" href="stories/classic-the-dog-and-the-wolf.html" aria-label="कुत्ता और भेड़िया">
     <span class="fallback" aria-hidden="true">🐺</span>
     <img src="book/colorful-illustrations/classic-the-dog-and-the-wolf/scene-01-cover.webp" alt="कुत्ता और भेड़िया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6113,7 +6180,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AD%E0%A5%87%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dog-and-the-wolf.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कुत्ता और हड्डी classic-the-dog-and-the-bone">
+</article>
+<article class="story-card" data-search="कुत्ता और हड्डी classic-the-dog-and-the-bone">
   <a class="card-art" href="stories/classic-the-dog-and-the-bone.html" aria-label="कुत्ता और हड्डी">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-dog-and-the-bone/scene-01-cover.webp" alt="कुत्ता और हड्डी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6125,7 +6193,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dog-and-the-bone.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कुत्ता बिल्ली का पीछा क्यों करता है classic-why-dogs-chase-cats">
+</article>
+<article class="story-card" data-search="कुत्ता बिल्ली का पीछा क्यों करता है classic-why-dogs-chase-cats">
   <a class="card-art" href="stories/classic-why-dogs-chase-cats.html" aria-label="कुत्ता बिल्ली का पीछा क्यों करता है">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-why-dogs-chase-cats/scene-01-cover.webp" alt="कुत्ता बिल्ली का पीछा क्यों करता है — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6137,7 +6206,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%80%E0%A4%9B%E0%A4%BE%20%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-why-dogs-chase-cats.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कुत्ता, मुर्गा और लोमड़ी classic-the-dog-the-cock-and-the-fox">
+</article>
+<article class="story-card" data-search="कुत्ता, मुर्गा और लोमड़ी classic-the-dog-the-cock-and-the-fox">
   <a class="card-art" href="stories/classic-the-dog-the-cock-and-the-fox.html" aria-label="कुत्ता, मुर्गा और लोमड़ी">
     <span class="fallback" aria-hidden="true">🐓</span>
     <img src="book/colorful-illustrations/classic-the-dog-the-cock-and-the-fox/scene-01-cover.webp" alt="कुत्ता, मुर्गा और लोमड़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6149,7 +6219,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%2C%20%E0%A4%AE%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dog-the-cock-and-the-fox.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कुम्हार और राजा classic-the-potter-and-the-king">
+</article>
+<article class="story-card" data-search="कुम्हार और राजा classic-the-potter-and-the-king">
   <a class="card-art" href="stories/classic-the-potter-and-the-king.html" aria-label="कुम्हार और राजा">
     <span class="fallback" aria-hidden="true">🏺</span>
     <img src="book/colorful-illustrations/classic-the-potter-and-the-king/scene-01-cover.webp" alt="कुम्हार और राजा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6161,7 +6232,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A5%8D%E0%A4%B9%E0%A4%BE%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-potter-and-the-king.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="केकड़ा और उसकी माँ classic-the-crab-and-its-mother">
+</article>
+<article class="story-card" data-search="केकड़ा और उसकी माँ classic-the-crab-and-its-mother">
   <a class="card-art" href="stories/classic-the-crab-and-its-mother.html" aria-label="केकड़ा और उसकी माँ">
     <span class="fallback" aria-hidden="true">🦀</span>
     <img src="book/colorful-illustrations/classic-the-crab-and-its-mother/scene-01-cover.webp" alt="केकड़ा और उसकी माँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6173,7 +6245,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%87%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-crab-and-its-mother.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="केकड़ा और सारस classic-the-crab-and-the-crane">
+</article>
+<article class="story-card" data-search="केकड़ा और सारस classic-the-crab-and-the-crane">
   <a class="card-art" href="stories/classic-the-crab-and-the-crane.html" aria-label="केकड़ा और सारस">
     <span class="fallback" aria-hidden="true">🦀</span>
     <img src="book/colorful-illustrations/classic-the-crab-and-the-crane/scene-01-cover.webp" alt="केकड़ा और सारस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6185,7 +6258,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%87%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-crab-and-the-crane.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कोआला की पूँछ कैसे छोटी हुई classic-how-the-koala-lost-its-tail">
+</article>
+<article class="story-card" data-search="कोआला की पूँछ कैसे छोटी हुई classic-how-the-koala-lost-its-tail">
   <a class="card-art" href="stories/classic-how-the-koala-lost-its-tail.html" aria-label="कोआला की पूँछ कैसे छोटी हुई">
     <span class="fallback" aria-hidden="true">🐨</span>
     <img src="book/colorful-illustrations/classic-how-the-koala-lost-its-tail/scene-01-cover.webp" alt="कोआला की पूँछ कैसे छोटी हुई — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6197,7 +6271,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%8B%E0%A4%86%E0%A4%B2%E0%A4%BE%20%E0%A4%95%E0%A5%80%20%E0%A4%AA%E0%A5%82%E0%A4%81%E0%A4%9B%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%B9%E0%A5%81%E0%A4%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-how-the-koala-lost-its-tail.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कोयल और कौआ classic-the-cuckoo-and-the-crow">
+</article>
+<article class="story-card" data-search="कोयल और कौआ classic-the-cuckoo-and-the-crow">
   <a class="card-art" href="stories/classic-the-cuckoo-and-the-crow.html" aria-label="कोयल और कौआ">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-cuckoo-and-the-crow/scene-01-cover.webp" alt="कोयल और कौआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6209,7 +6284,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%8B%E0%A4%AF%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8C%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-cuckoo-and-the-crow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कौआ और घड़ा classic-the-crow-and-the-pitcher">
+</article>
+<article class="story-card" data-search="कौआ और घड़ा classic-the-crow-and-the-pitcher">
   <a class="card-art" href="stories/classic-the-crow-and-the-pitcher.html" aria-label="कौआ और घड़ा">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-crow-and-the-pitcher/scene-01-cover.webp" alt="कौआ और घड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6221,7 +6297,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%8C%E0%A4%86%20%E0%A4%94%E0%A4%B0%20%E0%A4%98%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-crow-and-the-pitcher.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कौआ और साँप classic-the-crow-and-the-snake">
+</article>
+<article class="story-card" data-search="कौआ और साँप classic-the-crow-and-the-snake">
   <a class="card-art" href="stories/classic-the-crow-and-the-snake.html" aria-label="कौआ और साँप">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-crow-and-the-snake/scene-01-cover.webp" alt="कौआ और साँप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6233,7 +6310,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%8C%E0%A4%86%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%81%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-crow-and-the-snake.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कौआ और हंस classic-the-crow-and-the-swan">
+</article>
+<article class="story-card" data-search="कौआ और हंस classic-the-crow-and-the-swan">
   <a class="card-art" href="stories/classic-the-crow-and-the-swan.html" aria-label="कौआ और हंस">
     <span class="fallback" aria-hidden="true">🦢</span>
     <img src="book/colorful-illustrations/classic-the-crow-and-the-swan/scene-01-cover.webp" alt="कौआ और हंस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6245,7 +6323,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%8C%E0%A4%86%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%82%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-crow-and-the-swan.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कौवे और नाग classic-the-crows-and-the-cobra">
+</article>
+<article class="story-card" data-search="कौवे और नाग classic-the-crows-and-the-cobra">
   <a class="card-art" href="stories/classic-the-crows-and-the-cobra.html" aria-label="कौवे और नाग">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-crows-and-the-cobra/scene-01-cover.webp" alt="कौवे और नाग — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6257,7 +6336,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%8C%E0%A4%B5%E0%A5%87%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A4%BE%E0%A4%97%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-crows-and-the-cobra.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कौवे और साँप classic-the-crows-and-the-serpent">
+</article>
+<article class="story-card" data-search="कौवे और साँप classic-the-crows-and-the-serpent">
   <a class="card-art" href="stories/classic-the-crows-and-the-serpent.html" aria-label="कौवे और साँप">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-crows-and-the-serpent/scene-01-cover.webp" alt="कौवे और साँप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6269,7 +6349,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%8C%E0%A4%B5%E0%A5%87%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%81%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-crows-and-the-serpent.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="कौवे और साँप classic-the-crows-and-the-snake">
+</article>
+<article class="story-card" data-search="कौवे और साँप classic-the-crows-and-the-snake">
   <a class="card-art" href="stories/classic-the-crows-and-the-snake.html" aria-label="कौवे और साँप">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-crows-and-the-snake/scene-01-cover.webp" alt="कौवे और साँप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6281,7 +6362,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%95%E0%A5%8C%E0%A4%B5%E0%A5%87%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%81%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-crows-and-the-snake.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खरगोश और कछुआ classic-the-hare-and-the-tortoise">
+</article>
+<article class="story-card" data-search="खरगोश और कछुआ classic-the-hare-and-the-tortoise">
   <a class="card-art" href="stories/classic-the-hare-and-the-tortoise.html" aria-label="खरगोश और कछुआ">
     <span class="fallback" aria-hidden="true">🐇</span>
     <img src="book/colorful-illustrations/classic-the-hare-and-the-tortoise/scene-01-cover.webp" alt="खरगोश और कछुआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6293,7 +6375,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%9B%E0%A5%81%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-hare-and-the-tortoise.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खरगोश और कछुआ classic-the-rabbit-and-the-turtle">
+</article>
+<article class="story-card" data-search="खरगोश और कछुआ classic-the-rabbit-and-the-turtle">
   <a class="card-art" href="stories/classic-the-rabbit-and-the-turtle.html" aria-label="खरगोश और कछुआ">
     <span class="fallback" aria-hidden="true">🐰</span>
     <img src="book/colorful-illustrations/classic-the-rabbit-and-the-turtle/scene-01-cover.webp" alt="खरगोश और कछुआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6305,7 +6388,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%9B%E0%A5%81%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rabbit-and-the-turtle.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खरगोश और घमंडी शेर classic-the-rabbit-and-the-proud-lion">
+</article>
+<article class="story-card" data-search="खरगोश और घमंडी शेर classic-the-rabbit-and-the-proud-lion">
   <a class="card-art" href="stories/classic-the-rabbit-and-the-proud-lion.html" aria-label="खरगोश और घमंडी शेर">
     <span class="fallback" aria-hidden="true">🐰</span>
     <img src="book/colorful-illustrations/classic-the-rabbit-and-the-proud-lion/scene-01-cover.webp" alt="खरगोश और घमंडी शेर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6317,7 +6401,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E0%A4%94%E0%A4%B0%20%E0%A4%98%E0%A4%AE%E0%A4%82%E0%A4%A1%E0%A5%80%20%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rabbit-and-the-proud-lion.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खरगोश और चाँद classic-the-rabbit-and-the-moon">
+</article>
+<article class="story-card" data-search="खरगोश और चाँद classic-the-rabbit-and-the-moon">
   <a class="card-art" href="stories/classic-the-rabbit-and-the-moon.html" aria-label="खरगोश और चाँद">
     <span class="fallback" aria-hidden="true">🐰</span>
     <img src="book/colorful-illustrations/classic-the-rabbit-and-the-moon/scene-01-cover.webp" alt="खरगोश और चाँद — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6329,7 +6414,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rabbit-and-the-moon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खरगोश और साही classic-the-hare-and-the-hedgehog">
+</article>
+<article class="story-card" data-search="खरगोश और साही classic-the-hare-and-the-hedgehog">
   <a class="card-art" href="stories/classic-the-hare-and-the-hedgehog.html" aria-label="खरगोश और साही">
     <span class="fallback" aria-hidden="true">🦔</span>
     <img src="book/colorful-illustrations/classic-the-hare-and-the-hedgehog/scene-01-cover.webp" alt="खरगोश और साही — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6341,7 +6427,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-hare-and-the-hedgehog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खरगोश और हाथी classic-the-rabbits-and-the-elephants">
+</article>
+<article class="story-card" data-search="खरगोश और हाथी classic-the-rabbits-and-the-elephants">
   <a class="card-art" href="stories/classic-the-rabbits-and-the-elephants.html" aria-label="खरगोश और हाथी">
     <span class="fallback" aria-hidden="true">🐰</span>
     <img src="book/colorful-illustrations/classic-the-rabbits-and-the-elephants/scene-01-cover.webp" alt="खरगोश और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6353,7 +6440,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rabbits-and-the-elephants.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खरगोश और हाथी classic-the-rabbit-and-the-elephants">
+</article>
+<article class="story-card" data-search="खरगोश और हाथी classic-the-rabbit-and-the-elephants">
   <a class="card-art" href="stories/classic-the-rabbit-and-the-elephants.html" aria-label="खरगोश और हाथी">
     <span class="fallback" aria-hidden="true">🐰</span>
     <img src="book/colorful-illustrations/classic-the-rabbit-and-the-elephants/scene-01-cover.webp" alt="खरगोश और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6365,7 +6453,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rabbit-and-the-elephants.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खरगोश और हाथी classic-the-hare-and-the-elephants">
+</article>
+<article class="story-card" data-search="खरगोश और हाथी classic-the-hare-and-the-elephants">
   <a class="card-art" href="stories/classic-the-hare-and-the-elephants.html" aria-label="खरगोश और हाथी">
     <span class="fallback" aria-hidden="true">🐇</span>
     <img src="book/colorful-illustrations/classic-the-hare-and-the-elephants/scene-01-cover.webp" alt="खरगोश और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6377,7 +6466,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-hare-and-the-elephants.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खरगोश और हाथी classic-the-rabbit-and-the-elephant">
+</article>
+<article class="story-card" data-search="खरगोश और हाथी classic-the-rabbit-and-the-elephant">
   <a class="card-art" href="stories/classic-the-rabbit-and-the-elephant.html" aria-label="खरगोश और हाथी">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-the-rabbit-and-the-elephant/scene-01-cover.webp" alt="खरगोश और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6389,7 +6479,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rabbit-and-the-elephant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खुश इंसान की कमीज़ classic-the-shirt-of-a-happy-man">
+</article>
+<article class="story-card" data-search="खुश इंसान की कमीज़ classic-the-shirt-of-a-happy-man">
   <a class="card-art" href="stories/classic-the-shirt-of-a-happy-man.html" aria-label="खुश इंसान की कमीज़">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-shirt-of-a-happy-man/scene-01-cover.webp" alt="खुश इंसान की कमीज़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6401,7 +6492,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A5%81%E0%A4%B6%20%E0%A4%87%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%AE%E0%A5%80%E0%A4%9C%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-shirt-of-a-happy-man.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खुश राजकुमार classic-the-happy-prince">
+</article>
+<article class="story-card" data-search="खुश राजकुमार classic-the-happy-prince">
   <a class="card-art" href="stories/classic-the-happy-prince.html" aria-label="खुश राजकुमार">
     <span class="fallback" aria-hidden="true">👑</span>
     <img src="book/colorful-illustrations/classic-the-happy-prince/scene-01-cover.webp" alt="खुश राजकुमार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6413,7 +6505,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A5%81%E0%A4%B6%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-happy-prince.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="खुशी की नीली चिड़िया classic-the-blue-bird-of-happiness">
+</article>
+<article class="story-card" data-search="खुशी की नीली चिड़िया classic-the-blue-bird-of-happiness">
   <a class="card-art" href="stories/classic-the-blue-bird-of-happiness.html" aria-label="खुशी की नीली चिड़िया">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-blue-bird-of-happiness/scene-01-cover.webp" alt="खुशी की नीली चिड़िया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6425,7 +6518,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%96%E0%A5%81%E0%A4%B6%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%A8%E0%A5%80%E0%A4%B2%E0%A5%80%20%E0%A4%9A%E0%A4%BF%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-blue-bird-of-happiness.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गड़रिया और शेर classic-the-shepherd-and-the-lion">
+</article>
+<article class="story-card" data-search="गड़रिया और शेर classic-the-shepherd-and-the-lion">
   <a class="card-art" href="stories/classic-the-shepherd-and-the-lion.html" aria-label="गड़रिया और शेर">
     <span class="fallback" aria-hidden="true">🦁</span>
     <img src="book/colorful-illustrations/classic-the-shepherd-and-the-lion/scene-01-cover.webp" alt="गड़रिया और शेर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6437,7 +6531,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A4%A1%E0%A4%BC%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-shepherd-and-the-lion.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गड़रिया और समुद्र classic-the-shepherd-and-the-sea">
+</article>
+<article class="story-card" data-search="गड़रिया और समुद्र classic-the-shepherd-and-the-sea">
   <a class="card-art" href="stories/classic-the-shepherd-and-the-sea.html" aria-label="गड़रिया और समुद्र">
     <span class="fallback" aria-hidden="true">🐑</span>
     <img src="book/colorful-illustrations/classic-the-shepherd-and-the-sea/scene-01-cover.webp" alt="गड़रिया और समुद्र — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6449,7 +6544,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A4%A1%E0%A4%BC%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-shepherd-and-the-sea.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गधा और उसकी छाया classic-the-ass-and-his-shadow">
+</article>
+<article class="story-card" data-search="गधा और उसकी छाया classic-the-ass-and-his-shadow">
   <a class="card-art" href="stories/classic-the-ass-and-his-shadow.html" aria-label="गधा और उसकी छाया">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-the-ass-and-his-shadow/scene-01-cover.webp" alt="गधा और उसकी छाया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6461,7 +6557,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%80%20%E0%A4%9B%E0%A4%BE%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-ass-and-his-shadow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गधा और कुत्ता classic-the-ass-and-the-dog">
+</article>
+<article class="story-card" data-search="गधा और कुत्ता classic-the-ass-and-the-dog">
   <a class="card-art" href="stories/classic-the-ass-and-the-dog.html" aria-label="गधा और कुत्ता">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-the-ass-and-the-dog/scene-01-cover.webp" alt="गधा और कुत्ता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6473,7 +6570,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-ass-and-the-dog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गधा और धोबी classic-the-donkey-and-the-washerman">
+</article>
+<article class="story-card" data-search="गधा और धोबी classic-the-donkey-and-the-washerman">
   <a class="card-art" href="stories/classic-the-donkey-and-the-washerman.html" aria-label="गधा और धोबी">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-the-donkey-and-the-washerman/scene-01-cover.webp" alt="गधा और धोबी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6485,7 +6583,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A7%E0%A5%8B%E0%A4%AC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-donkey-and-the-washerman.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गधा और नन्हा कुत्ता classic-the-donkey-and-the-lapdog">
+</article>
+<article class="story-card" data-search="गधा और नन्हा कुत्ता classic-the-donkey-and-the-lapdog">
   <a class="card-art" href="stories/classic-the-donkey-and-the-lapdog.html" aria-label="गधा और नन्हा कुत्ता">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-donkey-and-the-lapdog/scene-01-cover.webp" alt="गधा और नन्हा कुत्ता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6497,7 +6596,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A4%A8%E0%A5%8D%E0%A4%B9%E0%A4%BE%20%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-donkey-and-the-lapdog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गधा और लाड़ली कुतिया classic-the-ass-and-the-lapdog">
+</article>
+<article class="story-card" data-search="गधा और लाड़ली कुतिया classic-the-ass-and-the-lapdog">
   <a class="card-art" href="stories/classic-the-ass-and-the-lapdog.html" aria-label="गधा और लाड़ली कुतिया">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-the-ass-and-the-lapdog/scene-01-cover.webp" alt="गधा और लाड़ली कुतिया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6509,7 +6609,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A4%B2%E0%A5%80%20%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-ass-and-the-lapdog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गरीब चक्की वाले का बेटा और बिल्ली classic-the-poor-millers-boy-and-the-cat">
+</article>
+<article class="story-card" data-search="गरीब चक्की वाले का बेटा और बिल्ली classic-the-poor-millers-boy-and-the-cat">
   <a class="card-art" href="stories/classic-the-poor-millers-boy-and-the-cat.html" aria-label="गरीब चक्की वाले का बेटा और बिल्ली">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-the-poor-millers-boy-and-the-cat/scene-01-cover.webp" alt="गरीब चक्की वाले का बेटा और बिल्ली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6521,7 +6622,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A4%B0%E0%A5%80%E0%A4%AC%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A5%80%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%87%20%E0%A4%95%E0%A4%BE%20%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-poor-millers-boy-and-the-cat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गाता-उछलता लार्क classic-the-singing-springing-lark">
+</article>
+<article class="story-card" data-search="गाता-उछलता लार्क classic-the-singing-springing-lark">
   <a class="card-art" href="stories/classic-the-singing-springing-lark.html" aria-label="गाता-उछलता लार्क">
     <span class="fallback" aria-hidden="true">🎶</span>
     <img src="book/colorful-illustrations/classic-the-singing-springing-lark/scene-01-cover.webp" alt="गाता-उछलता लार्क — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6533,7 +6635,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A4%BE%E0%A4%A4%E0%A4%BE-%E0%A4%89%E0%A4%9B%E0%A4%B2%E0%A4%A4%E0%A4%BE%20%E0%A4%B2%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-singing-springing-lark.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गाने वाला गधा classic-the-singing-donkey">
+</article>
+<article class="story-card" data-search="गाने वाला गधा classic-the-singing-donkey">
   <a class="card-art" href="stories/classic-the-singing-donkey.html" aria-label="गाने वाला गधा">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-the-singing-donkey/scene-01-cover.webp" alt="गाने वाला गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6545,7 +6648,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A4%BE%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-singing-donkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गाल की गाँठ वाला बूढ़ा classic-the-old-man-with-a-wen">
+</article>
+<article class="story-card" data-search="गाल की गाँठ वाला बूढ़ा classic-the-old-man-with-a-wen">
   <a class="card-art" href="stories/classic-the-old-man-with-a-wen.html" aria-label="गाल की गाँठ वाला बूढ़ा">
     <span class="fallback" aria-hidden="true">🕺</span>
     <img src="book/colorful-illustrations/classic-the-old-man-with-a-wen/scene-01-cover.webp" alt="गाल की गाँठ वाला बूढ़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6557,7 +6661,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A4%BE%E0%A4%B2%20%E0%A4%95%E0%A5%80%20%E0%A4%97%E0%A4%BE%E0%A4%81%E0%A4%A0%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%AC%E0%A5%82%E0%A4%A2%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-old-man-with-a-wen.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गीदड़ और दो ऊदबिलाव classic-the-jackal-and-the-two-otters">
+</article>
+<article class="story-card" data-search="गीदड़ और दो ऊदबिलाव classic-the-jackal-and-the-two-otters">
   <a class="card-art" href="stories/classic-the-jackal-and-the-two-otters.html" aria-label="गीदड़ और दो ऊदबिलाव">
     <span class="fallback" aria-hidden="true">🦦</span>
     <img src="book/colorful-illustrations/classic-the-jackal-and-the-two-otters/scene-01-cover.webp" alt="गीदड़ और दो ऊदबिलाव — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6569,7 +6674,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A5%80%E0%A4%A6%E0%A4%A1%E0%A4%BC%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%8B%20%E0%A4%8A%E0%A4%A6%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%B5%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-jackal-and-the-two-otters.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गुलाब और अमरंथ classic-the-rose-and-the-amaranth">
+</article>
+<article class="story-card" data-search="गुलाब और अमरंथ classic-the-rose-and-the-amaranth">
   <a class="card-art" href="stories/classic-the-rose-and-the-amaranth.html" aria-label="गुलाब और अमरंथ">
     <span class="fallback" aria-hidden="true">🌹</span>
     <img src="book/colorful-illustrations/classic-the-rose-and-the-amaranth/scene-01-cover.webp" alt="गुलाब और अमरंथ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6581,7 +6687,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%AC%20%E0%A4%94%E0%A4%B0%20%E0%A4%85%E0%A4%AE%E0%A4%B0%E0%A4%82%E0%A4%A5%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rose-and-the-amaranth.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गैंडे को झुर्रियाँ कैसे पड़ीं classic-how-the-rhinoceros-got-his-skin">
+</article>
+<article class="story-card" data-search="गैंडे को झुर्रियाँ कैसे पड़ीं classic-how-the-rhinoceros-got-his-skin">
   <a class="card-art" href="stories/classic-how-the-rhinoceros-got-his-skin.html" aria-label="गैंडे को झुर्रियाँ कैसे पड़ीं">
     <span class="fallback" aria-hidden="true">🦏</span>
     <img src="book/colorful-illustrations/classic-how-the-rhinoceros-got-his-skin/scene-01-cover.webp" alt="गैंडे को झुर्रियाँ कैसे पड़ीं — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6593,7 +6700,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A5%88%E0%A4%82%E0%A4%A1%E0%A5%87%20%E0%A4%95%E0%A5%8B%20%E0%A4%9D%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%AA%E0%A4%A1%E0%A4%BC%E0%A5%80%E0%A4%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-how-the-rhinoceros-got-his-skin.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गोब्लिन और दुकानदार classic-the-goblin-and-the-grocer">
+</article>
+<article class="story-card" data-search="गोब्लिन और दुकानदार classic-the-goblin-and-the-grocer">
   <a class="card-art" href="stories/classic-the-goblin-and-the-grocer.html" aria-label="गोब्लिन और दुकानदार">
     <span class="fallback" aria-hidden="true">🧌</span>
     <img src="book/colorful-illustrations/classic-the-goblin-and-the-grocer/scene-01-cover.webp" alt="गोब्लिन और दुकानदार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6605,7 +6713,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A5%8B%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%A8%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-goblin-and-the-grocer.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गौरैया और बंदर classic-the-sparrow-and-the-monkey">
+</article>
+<article class="story-card" data-search="गौरैया और बंदर classic-the-sparrow-and-the-monkey">
   <a class="card-art" href="stories/classic-the-sparrow-and-the-monkey.html" aria-label="गौरैया और बंदर">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-sparrow-and-the-monkey/scene-01-cover.webp" alt="गौरैया और बंदर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6617,7 +6726,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A5%8C%E0%A4%B0%E0%A5%88%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-sparrow-and-the-monkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गौरैया और हाथी classic-the-sparrow-and-the-elephant">
+</article>
+<article class="story-card" data-search="गौरैया और हाथी classic-the-sparrow-and-the-elephant">
   <a class="card-art" href="stories/classic-the-sparrow-and-the-elephant.html" aria-label="गौरैया और हाथी">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-sparrow-and-the-elephant/scene-01-cover.webp" alt="गौरैया और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6629,7 +6739,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A5%8C%E0%A4%B0%E0%A5%88%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-sparrow-and-the-elephant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="गौरैया और हाथी classic-the-sparrows-and-the-elephant">
+</article>
+<article class="story-card" data-search="गौरैया और हाथी classic-the-sparrows-and-the-elephant">
   <a class="card-art" href="stories/classic-the-sparrows-and-the-elephant.html" aria-label="गौरैया और हाथी">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-sparrows-and-the-elephant/scene-01-cover.webp" alt="गौरैया और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6641,7 +6752,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%97%E0%A5%8C%E0%A4%B0%E0%A5%88%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-sparrows-and-the-elephant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="घमंडी कौआ classic-the-vain-jackdaw">
+</article>
+<article class="story-card" data-search="घमंडी कौआ classic-the-vain-jackdaw">
   <a class="card-art" href="stories/classic-the-vain-jackdaw.html" aria-label="घमंडी कौआ">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-vain-jackdaw/scene-01-cover.webp" alt="घमंडी कौआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6653,7 +6765,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%98%E0%A4%AE%E0%A4%82%E0%A4%A1%E0%A5%80%20%E0%A4%95%E0%A5%8C%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-vain-jackdaw.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="घिसे हुए नाच के जूते classic-the-worn-out-dancing-shoes">
+</article>
+<article class="story-card" data-search="घिसे हुए नाच के जूते classic-the-worn-out-dancing-shoes">
   <a class="card-art" href="stories/classic-the-worn-out-dancing-shoes.html" aria-label="घिसे हुए नाच के जूते">
     <span class="fallback" aria-hidden="true">👟</span>
     <img src="book/colorful-illustrations/classic-the-worn-out-dancing-shoes/scene-01-cover.webp" alt="घिसे हुए नाच के जूते — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6665,7 +6778,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%98%E0%A4%BF%E0%A4%B8%E0%A5%87%20%E0%A4%B9%E0%A5%81%E0%A4%8F%20%E0%A4%A8%E0%A4%BE%E0%A4%9A%20%E0%A4%95%E0%A5%87%20%E0%A4%9C%E0%A5%82%E0%A4%A4%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-worn-out-dancing-shoes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="घोड़ा और गधा classic-the-horse-and-the-donkey">
+</article>
+<article class="story-card" data-search="घोड़ा और गधा classic-the-horse-and-the-donkey">
   <a class="card-art" href="stories/classic-the-horse-and-the-donkey.html" aria-label="घोड़ा और गधा">
     <span class="fallback" aria-hidden="true">🐴</span>
     <img src="book/colorful-illustrations/classic-the-horse-and-the-donkey/scene-01-cover.webp" alt="घोड़ा और गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6677,7 +6791,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%98%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-horse-and-the-donkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="घोड़ा और गधा classic-the-horse-and-the-ass">
+</article>
+<article class="story-card" data-search="घोड़ा और गधा classic-the-horse-and-the-ass">
   <a class="card-art" href="stories/classic-the-horse-and-the-ass.html" aria-label="घोड़ा और गधा">
     <span class="fallback" aria-hidden="true">🐴</span>
     <img src="book/colorful-illustrations/classic-the-horse-and-the-ass/scene-01-cover.webp" alt="घोड़ा और गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6689,7 +6804,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%98%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-horse-and-the-ass.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="घोड़ा और हिरन classic-the-horse-and-the-stag">
+</article>
+<article class="story-card" data-search="घोड़ा और हिरन classic-the-horse-and-the-stag">
   <a class="card-art" href="stories/classic-the-horse-and-the-stag.html" aria-label="घोड़ा और हिरन">
     <span class="fallback" aria-hidden="true">🐴</span>
     <img src="book/colorful-illustrations/classic-the-horse-and-the-stag/scene-01-cover.webp" alt="घोड़ा और हिरन — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6701,7 +6817,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%98%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-horse-and-the-stag.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चकमक डिबिया classic-the-tinderbox">
+</article>
+<article class="story-card" data-search="चकमक डिबिया classic-the-tinderbox">
   <a class="card-art" href="stories/classic-the-tinderbox.html" aria-label="चकमक डिबिया">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-tinderbox/scene-01-cover.webp" alt="चकमक डिबिया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6713,7 +6830,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%95%E0%A4%AE%E0%A4%95%20%E0%A4%A1%E0%A4%BF%E0%A4%AC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-tinderbox.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चक्की वाला, उसका बेटा और गधा classic-the-miller-his-son-and-the-donkey">
+</article>
+<article class="story-card" data-search="चक्की वाला, उसका बेटा और गधा classic-the-miller-his-son-and-the-donkey">
   <a class="card-art" href="stories/classic-the-miller-his-son-and-the-donkey.html" aria-label="चक्की वाला, उसका बेटा और गधा">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-the-miller-his-son-and-the-donkey/scene-01-cover.webp" alt="चक्की वाला, उसका बेटा और गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6725,7 +6843,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A5%80%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%2C%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A4%BE%20%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-miller-his-son-and-the-donkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चतुर केकड़ा classic-the-clever-crab">
+</article>
+<article class="story-card" data-search="चतुर केकड़ा classic-the-clever-crab">
   <a class="card-art" href="stories/classic-the-clever-crab.html" aria-label="चतुर केकड़ा">
     <span class="fallback" aria-hidden="true">🦀</span>
     <img src="book/colorful-illustrations/classic-the-clever-crab/scene-01-cover.webp" alt="चतुर केकड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6737,7 +6856,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%20%E0%A4%95%E0%A5%87%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-clever-crab.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चतुर खरगोश classic-the-clever-hare">
+</article>
+<article class="story-card" data-search="चतुर खरगोश classic-the-clever-hare">
   <a class="card-art" href="stories/classic-the-clever-hare.html" aria-label="चतुर खरगोश">
     <span class="fallback" aria-hidden="true">🐇</span>
     <img src="book/colorful-illustrations/classic-the-clever-hare/scene-01-cover.webp" alt="चतुर खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6749,7 +6869,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-clever-hare.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चतुर ग्रेटेल classic-clever-gretel">
+</article>
+<article class="story-card" data-search="चतुर ग्रेटेल classic-clever-gretel">
   <a class="card-art" href="stories/classic-clever-gretel.html" aria-label="चतुर ग्रेटेल">
     <span class="fallback" aria-hidden="true">🍗</span>
     <img src="book/colorful-illustrations/classic-clever-gretel/scene-01-cover.webp" alt="चतुर ग्रेटेल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6761,7 +6882,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%20%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9F%E0%A5%87%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-clever-gretel.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चतुर छोटी लड़की अन्या classic-the-wise-little-girl">
+</article>
+<article class="story-card" data-search="चतुर छोटी लड़की अन्या classic-the-wise-little-girl">
   <a class="card-art" href="stories/classic-the-wise-little-girl.html" aria-label="चतुर छोटी लड़की अन्या">
     <span class="fallback" aria-hidden="true">👧</span>
     <img src="book/colorful-illustrations/classic-the-wise-little-girl/scene-01-cover.webp" alt="चतुर छोटी लड़की अन्या — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6773,7 +6895,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%20%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A5%80%20%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wise-little-girl.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चतुर हिरनी classic-the-clever-deer">
+</article>
+<article class="story-card" data-search="चतुर हिरनी classic-the-clever-deer">
   <a class="card-art" href="stories/classic-the-clever-deer.html" aria-label="चतुर हिरनी">
     <span class="fallback" aria-hidden="true">🦌</span>
     <img src="book/colorful-illustrations/classic-the-clever-deer/scene-01-cover.webp" alt="चतुर हिरनी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6785,7 +6908,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%20%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-clever-deer.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चमगादड़ और नेवले classic-the-bat-and-the-weasels">
+</article>
+<article class="story-card" data-search="चमगादड़ और नेवले classic-the-bat-and-the-weasels">
   <a class="card-art" href="stories/classic-the-bat-and-the-weasels.html" aria-label="चमगादड़ और नेवले">
     <span class="fallback" aria-hidden="true">🦇</span>
     <img src="book/colorful-illustrations/classic-the-bat-and-the-weasels/scene-01-cover.webp" alt="चमगादड़ और नेवले — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6797,7 +6921,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%AE%E0%A4%97%E0%A4%BE%E0%A4%A6%E0%A4%A1%E0%A4%BC%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A5%87%E0%A4%B5%E0%A4%B2%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-bat-and-the-weasels.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चरवाहा लड़का classic-the-shepherd-boy">
+</article>
+<article class="story-card" data-search="चरवाहा लड़का classic-the-shepherd-boy">
   <a class="card-art" href="stories/classic-the-shepherd-boy.html" aria-label="चरवाहा लड़का">
     <span class="fallback" aria-hidden="true">🐑</span>
     <img src="book/colorful-illustrations/classic-the-shepherd-boy/scene-01-cover.webp" alt="चरवाहा लड़का — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6809,19 +6934,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%BE%20%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-shepherd-boy.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चाँद और उसकी माँ classic-the-moon-and-her-mother">
-  <a class="card-art" href="stories/classic-the-moon-and-her-mother.html" aria-label="चाँद और उसकी माँ">
-    <span class="fallback" aria-hidden="true">🌙</span>
-    <img src="book/colorful-illustrations/classic-the-moon-and-her-mother/scene-01-cover.webp" alt="चाँद और उसकी माँ — cover art" loading="lazy" onerror="this.style.display='none'">
-  </a>
-  <div class="card-body">
-    <h3><a href="stories/classic-the-moon-and-her-mother.html">चाँद और उसकी माँ</a></h3>
-    <div class="card-actions">
-      <a class="btn btn-read" href="stories/classic-the-moon-and-her-mother.html">📖 पढ़ें</a>
-      <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-moon-and-her-mother.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
-    </div>
-  </div>
-</article><article class="story-card" data-search="चाँद पर खरगोश classic-the-rabbit-on-the-moon">
+</article>
+<article class="story-card" data-search="चाँद पर खरगोश classic-the-rabbit-on-the-moon">
   <a class="card-art" href="stories/classic-the-rabbit-on-the-moon.html" aria-label="चाँद पर खरगोश">
     <span class="fallback" aria-hidden="true">🐰</span>
     <img src="book/colorful-illustrations/classic-the-rabbit-on-the-moon/scene-01-cover.webp" alt="चाँद पर खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6833,7 +6947,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%20%E0%A4%AA%E0%A4%B0%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rabbit-on-the-moon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चाँद में खरगोश classic-the-rabbit-in-the-moon">
+</article>
+<article class="story-card" data-search="चाँद में खरगोश classic-the-rabbit-in-the-moon">
   <a class="card-art" href="stories/classic-the-rabbit-in-the-moon.html" aria-label="चाँद में खरगोश">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-rabbit-in-the-moon/scene-01-cover.webp" alt="चाँद में खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6845,7 +6960,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rabbit-in-the-moon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चाँद में खरगोश classic-the-hare-in-the-moon">
+</article>
+<article class="story-card" data-search="चाँद में खरगोश classic-the-hare-in-the-moon">
   <a class="card-art" href="stories/classic-the-hare-in-the-moon.html" aria-label="चाँद में खरगोश">
     <span class="fallback" aria-hidden="true">🐰</span>
     <img src="book/colorful-illustrations/classic-the-hare-in-the-moon/scene-01-cover.webp" alt="चाँद में खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6857,7 +6973,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-hare-in-the-moon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चाँद वाला खरगोश classic-the-moon-rabbit">
+</article>
+<article class="story-card" data-search="चाँद वाला खरगोश classic-the-moon-rabbit">
   <a class="card-art" href="stories/classic-the-moon-rabbit.html" aria-label="चाँद वाला खरगोश">
     <span class="fallback" aria-hidden="true">🐰</span>
     <img src="book/colorful-illustrations/classic-the-moon-rabbit/scene-01-cover.webp" alt="चाँद वाला खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6869,7 +6986,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-moon-rabbit.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चायदानी classic-the-teapot">
+</article>
+<article class="story-card" data-search="चायदानी classic-the-teapot">
   <a class="card-art" href="stories/classic-the-teapot.html" aria-label="चायदानी">
     <span class="fallback" aria-hidden="true">🫖</span>
     <img src="book/colorful-illustrations/classic-the-teapot/scene-01-cover.webp" alt="चायदानी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6881,7 +6999,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BE%E0%A4%AF%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-teapot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चार खज़ाना खोजने वाले दोस्त classic-the-four-treasure-seekers">
+</article>
+<article class="story-card" data-search="चार खज़ाना खोजने वाले दोस्त classic-the-four-treasure-seekers">
   <a class="card-art" href="stories/classic-the-four-treasure-seekers.html" aria-label="चार खज़ाना खोजने वाले दोस्त">
     <span class="fallback" aria-hidden="true">💰</span>
     <img src="book/colorful-illustrations/classic-the-four-treasure-seekers/scene-01-cover.webp" alt="चार खज़ाना खोजने वाले दोस्त — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6893,7 +7012,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%96%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%96%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%87%20%E0%A4%A6%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-four-treasure-seekers.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चार ड्रैगन classic-the-four-dragons">
+</article>
+<article class="story-card" data-search="चार ड्रैगन classic-the-four-dragons">
   <a class="card-art" href="stories/classic-the-four-dragons.html" aria-label="चार ड्रैगन">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-four-dragons/scene-01-cover.webp" alt="चार ड्रैगन — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6905,7 +7025,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%97%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-four-dragons.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चार दोस्त classic-the-four-friends">
+</article>
+<article class="story-card" data-search="चार दोस्त classic-the-four-friends">
   <a class="card-art" href="stories/classic-the-four-friends.html" aria-label="चार दोस्त">
     <span class="fallback" aria-hidden="true">👯</span>
     <img src="book/colorful-illustrations/classic-the-four-friends/scene-01-cover.webp" alt="चार दोस्त — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6917,7 +7038,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%A6%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-four-friends.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चार प्यारे दोस्त classic-the-four-harmonious-friends">
+</article>
+<article class="story-card" data-search="चार प्यारे दोस्त classic-the-four-harmonious-friends">
   <a class="card-art" href="stories/classic-the-four-harmonious-friends.html" aria-label="चार प्यारे दोस्त">
     <span class="fallback" aria-hidden="true">🌳</span>
     <img src="book/colorful-illustrations/classic-the-four-harmonious-friends/scene-01-cover.webp" alt="चार प्यारे दोस्त — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6929,7 +7051,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%A6%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-four-harmonious-friends.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चार बैल और शेर classic-the-four-bulls-and-the-lion">
+</article>
+<article class="story-card" data-search="चार बैल और शेर classic-the-four-bulls-and-the-lion">
   <a class="card-art" href="stories/classic-the-four-bulls-and-the-lion.html" aria-label="चार बैल और शेर">
     <span class="fallback" aria-hidden="true">🐂</span>
     <img src="book/colorful-illustrations/classic-the-four-bulls-and-the-lion/scene-01-cover.webp" alt="चार बैल और शेर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6941,7 +7064,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AC%E0%A5%88%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-four-bulls-and-the-lion.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चिन्नी गौरैया और ठिठुरता बंदर classic-the-sparrow-and-the-shivering-monkey">
+</article>
+<article class="story-card" data-search="चिन्नी गौरैया और ठिठुरता बंदर classic-the-sparrow-and-the-shivering-monkey">
   <a class="card-art" href="stories/classic-the-sparrow-and-the-shivering-monkey.html" aria-label="चिन्नी गौरैया और ठिठुरता बंदर">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-sparrow-and-the-shivering-monkey/scene-01-cover.webp" alt="चिन्नी गौरैया और ठिठुरता बंदर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6953,7 +7077,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A5%80%20%E0%A4%97%E0%A5%8C%E0%A4%B0%E0%A5%88%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A0%E0%A4%BF%E0%A4%A0%E0%A5%81%E0%A4%B0%E0%A4%A4%E0%A4%BE%20%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-sparrow-and-the-shivering-monkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चींटी और कबूतर classic-the-ant-and-the-dove">
+</article>
+<article class="story-card" data-search="चींटी और कबूतर classic-the-ant-and-the-dove">
   <a class="card-art" href="stories/classic-the-ant-and-the-dove.html" aria-label="चींटी और कबूतर">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-ant-and-the-dove/scene-01-cover.webp" alt="चींटी और कबूतर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6965,7 +7090,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%80%E0%A4%82%E0%A4%9F%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%AC%E0%A5%82%E0%A4%A4%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-ant-and-the-dove.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चीकू बंदर और डॉल्फिन classic-the-monkey-and-the-dolphin">
+</article>
+<article class="story-card" data-search="चीकू बंदर और डॉल्फिन classic-the-monkey-and-the-dolphin">
   <a class="card-art" href="stories/classic-the-monkey-and-the-dolphin.html" aria-label="चीकू बंदर और डॉल्फिन">
     <span class="fallback" aria-hidden="true">🐬</span>
     <img src="book/colorful-illustrations/classic-the-monkey-and-the-dolphin/scene-01-cover.webp" alt="चीकू बंदर और डॉल्फिन — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6977,7 +7103,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%80%E0%A4%95%E0%A5%82%20%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%A1%E0%A5%89%E0%A4%B2%E0%A5%8D%E0%A4%AB%E0%A4%BF%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-and-the-dolphin.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चील और कबूतर classic-the-kite-and-the-pigeons">
+</article>
+<article class="story-card" data-search="चील और कबूतर classic-the-kite-and-the-pigeons">
   <a class="card-art" href="stories/classic-the-kite-and-the-pigeons.html" aria-label="चील और कबूतर">
     <span class="fallback" aria-hidden="true">🕊️</span>
     <img src="book/colorful-illustrations/classic-the-kite-and-the-pigeons/scene-01-cover.webp" alt="चील और कबूतर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -6989,7 +7116,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%80%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%AC%E0%A5%82%E0%A4%A4%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-kite-and-the-pigeons.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चूहा और ऋषि classic-the-mouse-and-the-sage">
+</article>
+<article class="story-card" data-search="चूहा और ऋषि classic-the-mouse-and-the-sage">
   <a class="card-art" href="stories/classic-the-mouse-and-the-sage.html" aria-label="चूहा और ऋषि">
     <span class="fallback" aria-hidden="true">🐭</span>
     <img src="book/colorful-illustrations/classic-the-mouse-and-the-sage/scene-01-cover.webp" alt="चूहा और ऋषि — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7001,7 +7129,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%8B%E0%A4%B7%E0%A4%BF%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mouse-and-the-sage.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चूहा और बैल classic-the-mouse-and-the-bull">
+</article>
+<article class="story-card" data-search="चूहा और बैल classic-the-mouse-and-the-bull">
   <a class="card-art" href="stories/classic-the-mouse-and-the-bull.html" aria-label="चूहा और बैल">
     <span class="fallback" aria-hidden="true">🐭</span>
     <img src="book/colorful-illustrations/classic-the-mouse-and-the-bull/scene-01-cover.webp" alt="चूहा और बैल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7013,7 +7142,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%88%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mouse-and-the-bull.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चूहा और संत classic-the-mouse-and-the-saint">
+</article>
+<article class="story-card" data-search="चूहा और संत classic-the-mouse-and-the-saint">
   <a class="card-art" href="stories/classic-the-mouse-and-the-saint.html" aria-label="चूहा और संत">
     <span class="fallback" aria-hidden="true">🐁</span>
     <img src="book/colorful-illustrations/classic-the-mouse-and-the-saint/scene-01-cover.webp" alt="चूहा और संत — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7025,7 +7155,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%82%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mouse-and-the-saint.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चूहा और हाथी classic-the-mouse-and-the-elephant">
+</article>
+<article class="story-card" data-search="चूहा और हाथी classic-the-mouse-and-the-elephant">
   <a class="card-art" href="stories/classic-the-mouse-and-the-elephant.html" aria-label="चूहा और हाथी">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-the-mouse-and-the-elephant/scene-01-cover.webp" alt="चूहा और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7037,7 +7168,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mouse-and-the-elephant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चूहिया और बिल्ली classic-the-mouse-and-the-cat">
+</article>
+<article class="story-card" data-search="चूहिया और बिल्ली classic-the-mouse-and-the-cat">
   <a class="card-art" href="stories/classic-the-mouse-and-the-cat.html" aria-label="चूहिया और बिल्ली">
     <span class="fallback" aria-hidden="true">🐭</span>
     <img src="book/colorful-illustrations/classic-the-mouse-and-the-cat/scene-01-cover.webp" alt="चूहिया और बिल्ली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7049,7 +7181,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mouse-and-the-cat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चूहे और हाथी classic-the-mice-and-the-elephants">
+</article>
+<article class="story-card" data-search="चूहे और हाथी classic-the-mice-and-the-elephants">
   <a class="card-art" href="stories/classic-the-mice-and-the-elephants.html" aria-label="चूहे और हाथी">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-mice-and-the-elephants/scene-01-cover.webp" alt="चूहे और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7061,7 +7194,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A5%87%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mice-and-the-elephants.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चूहे की बेटी classic-the-mouse-maiden">
+</article>
+<article class="story-card" data-search="चूहे की बेटी classic-the-mouse-maiden">
   <a class="card-art" href="stories/classic-the-mouse-maiden.html" aria-label="चूहे की बेटी">
     <span class="fallback" aria-hidden="true">🐭</span>
     <img src="book/colorful-illustrations/classic-the-mouse-maiden/scene-01-cover.webp" alt="चूहे की बेटी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7073,7 +7207,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A5%87%20%E0%A4%95%E0%A5%80%20%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mouse-maiden.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चूहों की सभा classic-the-mice-in-council">
+</article>
+<article class="story-card" data-search="चूहों की सभा classic-the-mice-in-council">
   <a class="card-art" href="stories/classic-the-mice-in-council.html" aria-label="चूहों की सभा">
     <span class="fallback" aria-hidden="true">🐭</span>
     <img src="book/colorful-illustrations/classic-the-mice-in-council/scene-01-cover.webp" alt="चूहों की सभा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7085,7 +7220,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%B8%E0%A4%AD%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mice-in-council.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="चोर और रखवाला कुत्ता classic-the-thief-and-the-watchdog">
+</article>
+<article class="story-card" data-search="चोर और रखवाला कुत्ता classic-the-thief-and-the-watchdog">
   <a class="card-art" href="stories/classic-the-thief-and-the-watchdog.html" aria-label="चोर और रखवाला कुत्ता">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-thief-and-the-watchdog/scene-01-cover.webp" alt="चोर और रखवाला कुत्ता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7097,7 +7233,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9A%E0%A5%8B%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B0%E0%A4%96%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-thief-and-the-watchdog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="छह ख़ास दोस्त classic-the-six-servants">
+</article>
+<article class="story-card" data-search="छह ख़ास दोस्त classic-the-six-servants">
   <a class="card-art" href="stories/classic-the-six-servants.html" aria-label="छह ख़ास दोस्त">
     <span class="fallback" aria-hidden="true">🌟</span>
     <img src="book/colorful-illustrations/classic-the-six-servants/scene-01-cover.webp" alt="छह ख़ास दोस्त — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7109,7 +7246,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9B%E0%A4%B9%20%E0%A4%96%E0%A4%BC%E0%A4%BE%E0%A4%B8%20%E0%A4%A6%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-six-servants.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="छह हंस classic-the-six-swans">
+</article>
+<article class="story-card" data-search="छह हंस classic-the-six-swans">
   <a class="card-art" href="stories/classic-the-six-swans.html" aria-label="छह हंस">
     <span class="fallback" aria-hidden="true">🦢</span>
     <img src="book/colorful-illustrations/classic-the-six-swans/scene-01-cover.webp" alt="छह हंस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7121,7 +7259,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9B%E0%A4%B9%20%E0%A4%B9%E0%A4%82%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-six-swans.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="छायादार पेड़ classic-the-plane-tree">
+</article>
+<article class="story-card" data-search="छायादार पेड़ classic-the-plane-tree">
   <a class="card-art" href="stories/classic-the-plane-tree.html" aria-label="छायादार पेड़">
     <span class="fallback" aria-hidden="true">🌳</span>
     <img src="book/colorful-illustrations/classic-the-plane-tree/scene-01-cover.webp" alt="छायादार पेड़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7133,7 +7272,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9B%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-plane-tree.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="छोटी आधी चूज़ी classic-the-little-half-chick">
+</article>
+<article class="story-card" data-search="छोटी आधी चूज़ी classic-the-little-half-chick">
   <a class="card-art" href="stories/classic-the-little-half-chick.html" aria-label="छोटी आधी चूज़ी">
     <span class="fallback" aria-hidden="true">🐥</span>
     <img src="book/colorful-illustrations/classic-the-little-half-chick/scene-01-cover.webp" alt="छोटी आधी चूज़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7145,7 +7285,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%86%E0%A4%A7%E0%A5%80%20%E0%A4%9A%E0%A5%82%E0%A4%9C%E0%A4%BC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-little-half-chick.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="छोटी जलपरी classic-the-little-mermaid">
+</article>
+<article class="story-card" data-search="छोटी जलपरी classic-the-little-mermaid">
   <a class="card-art" href="stories/classic-the-little-mermaid.html" aria-label="छोटी जलपरी">
     <span class="fallback" aria-hidden="true">🧜‍♀️</span>
     <img src="book/colorful-illustrations/classic-the-little-mermaid/scene-01-cover.webp" alt="छोटी जलपरी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7157,7 +7298,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%9C%E0%A4%B2%E0%A4%AA%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-little-mermaid.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="छोटी मुर्गी चिक्की classic-chicken-little">
+</article>
+<article class="story-card" data-search="छोटी मुर्गी चिक्की classic-chicken-little">
   <a class="card-art" href="stories/classic-chicken-little.html" aria-label="छोटी मुर्गी चिक्की">
     <span class="fallback" aria-hidden="true">🐥</span>
     <img src="book/colorful-illustrations/classic-chicken-little/scene-01-cover.webp" alt="छोटी मुर्गी चिक्की — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7169,7 +7311,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%AE%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A5%80%20%E0%A4%9A%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-chicken-little.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="छोटी लाल टोपी वाली लड़की classic-the-little-red-riding-hood">
+</article>
+<article class="story-card" data-search="छोटी लाल टोपी वाली लड़की classic-the-little-red-riding-hood">
   <a class="card-art" href="stories/classic-the-little-red-riding-hood.html" aria-label="छोटी लाल टोपी वाली लड़की">
     <span class="fallback" aria-hidden="true">🧺</span>
     <img src="book/colorful-illustrations/classic-the-little-red-riding-hood/scene-01-cover.webp" alt="छोटी लाल टोपी वाली लड़की — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7181,7 +7324,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%B2%E0%A4%BE%E0%A4%B2%20%E0%A4%9F%E0%A5%8B%E0%A4%AA%E0%A5%80%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-little-red-riding-hood.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="छोटी लाल मुर्गी classic-the-little-red-hen">
+</article>
+<article class="story-card" data-search="छोटी लाल मुर्गी classic-the-little-red-hen">
   <a class="card-art" href="stories/classic-the-little-red-hen.html" aria-label="छोटी लाल मुर्गी">
     <span class="fallback" aria-hidden="true">🐔</span>
     <img src="book/colorful-illustrations/classic-the-little-red-hen/scene-01-cover.webp" alt="छोटी लाल मुर्गी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7193,7 +7337,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%B2%E0%A4%BE%E0%A4%B2%20%E0%A4%AE%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-little-red-hen.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="छोटे बौने और मोची classic-the-elves-and-the-shoemaker">
+</article>
+<article class="story-card" data-search="छोटे बौने और मोची classic-the-elves-and-the-shoemaker">
   <a class="card-art" href="stories/classic-the-elves-and-the-shoemaker.html" aria-label="छोटे बौने और मोची">
     <span class="fallback" aria-hidden="true">👞</span>
     <img src="book/colorful-illustrations/classic-the-elves-and-the-shoemaker/scene-01-cover.webp" alt="छोटे बौने और मोची — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7205,7 +7350,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%87%20%E0%A4%AC%E0%A5%8C%E0%A4%A8%E0%A5%87%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A5%8B%E0%A4%9A%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elves-and-the-shoemaker.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जंगल के तीन छोटे आदमी classic-the-three-little-men-in-the-wood">
+</article>
+<article class="story-card" data-search="जंगल के तीन छोटे आदमी classic-the-three-little-men-in-the-wood">
   <a class="card-art" href="stories/classic-the-three-little-men-in-the-wood.html" aria-label="जंगल के तीन छोटे आदमी">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-three-little-men-in-the-wood/scene-01-cover.webp" alt="जंगल के तीन छोटे आदमी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7217,7 +7363,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A4%82%E0%A4%97%E0%A4%B2%20%E0%A4%95%E0%A5%87%20%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%87%20%E0%A4%86%E0%A4%A6%E0%A4%AE%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-three-little-men-in-the-wood.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जंगल बचाने वाला तोता classic-the-parrot-who-saved-the-forest">
+</article>
+<article class="story-card" data-search="जंगल बचाने वाला तोता classic-the-parrot-who-saved-the-forest">
   <a class="card-art" href="stories/classic-the-parrot-who-saved-the-forest.html" aria-label="जंगल बचाने वाला तोता">
     <span class="fallback" aria-hidden="true">🦜</span>
     <img src="book/colorful-illustrations/classic-the-parrot-who-saved-the-forest/scene-01-cover.webp" alt="जंगल बचाने वाला तोता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7229,7 +7376,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A4%82%E0%A4%97%E0%A4%B2%20%E0%A4%AC%E0%A4%9A%E0%A4%BE%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-parrot-who-saved-the-forest.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जंगली हंस classic-the-wild-swans">
+</article>
+<article class="story-card" data-search="जंगली हंस classic-the-wild-swans">
   <a class="card-art" href="stories/classic-the-wild-swans.html" aria-label="जंगली हंस">
     <span class="fallback" aria-hidden="true">🦢</span>
     <img src="book/colorful-illustrations/classic-the-wild-swans/scene-01-cover.webp" alt="जंगली हंस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7241,7 +7389,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A4%82%E0%A4%97%E0%A4%B2%E0%A5%80%20%E0%A4%B9%E0%A4%82%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wild-swans.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ज़ेबरा को धारियाँ कैसे मिलीं classic-how-the-zebra-got-its-stripes">
+</article>
+<article class="story-card" data-search="ज़ेबरा को धारियाँ कैसे मिलीं classic-how-the-zebra-got-its-stripes">
   <a class="card-art" href="stories/classic-how-the-zebra-got-its-stripes.html" aria-label="ज़ेबरा को धारियाँ कैसे मिलीं">
     <span class="fallback" aria-hidden="true">🦓</span>
     <img src="book/colorful-illustrations/classic-how-the-zebra-got-its-stripes/scene-01-cover.webp" alt="ज़ेबरा को धारियाँ कैसे मिलीं — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7253,7 +7402,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A4%BC%E0%A5%87%E0%A4%AC%E0%A4%B0%E0%A4%BE%20%E0%A4%95%E0%A5%8B%20%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A5%80%E0%A4%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-how-the-zebra-got-its-stripes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जादुई क्रिस्टल बॉल classic-the-crystal-ball">
+</article>
+<article class="story-card" data-search="जादुई क्रिस्टल बॉल classic-the-crystal-ball">
   <a class="card-art" href="stories/classic-the-crystal-ball.html" aria-label="जादुई क्रिस्टल बॉल">
     <span class="fallback" aria-hidden="true">🔮</span>
     <img src="book/colorful-illustrations/classic-the-crystal-ball/scene-01-cover.webp" alt="जादुई क्रिस्टल बॉल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7265,7 +7415,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%88%20%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%B2%20%E0%A4%AC%E0%A5%89%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-crystal-ball.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जादुई दलिये की हाँडी classic-the-magic-porridge-pot">
+</article>
+<article class="story-card" data-search="जादुई दलिये की हाँडी classic-the-magic-porridge-pot">
   <a class="card-art" href="stories/classic-the-magic-porridge-pot.html" aria-label="जादुई दलिये की हाँडी">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-the-magic-porridge-pot/scene-01-cover.webp" alt="जादुई दलिये की हाँडी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7277,7 +7428,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%88%20%E0%A4%A6%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A5%87%20%E0%A4%95%E0%A5%80%20%E0%A4%B9%E0%A4%BE%E0%A4%81%E0%A4%A1%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-magic-porridge-pot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जादुई मेज़ classic-the-magic-table">
+</article>
+<article class="story-card" data-search="जादुई मेज़ classic-the-magic-table">
   <a class="card-art" href="stories/classic-the-magic-table.html" aria-label="जादुई मेज़">
     <span class="fallback" aria-hidden="true">🍽️</span>
     <img src="book/colorful-illustrations/classic-the-magic-table/scene-01-cover.webp" alt="जादुई मेज़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7289,7 +7441,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%88%20%E0%A4%AE%E0%A5%87%E0%A4%9C%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-magic-table.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जादुई हिरण classic-the-enchanted-stag">
+</article>
+<article class="story-card" data-search="जादुई हिरण classic-the-enchanted-stag">
   <a class="card-art" href="stories/classic-the-enchanted-stag.html" aria-label="जादुई हिरण">
     <span class="fallback" aria-hidden="true">✨</span>
     <img src="book/colorful-illustrations/classic-the-enchanted-stag/scene-01-cover.webp" alt="जादुई हिरण — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7301,7 +7454,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%88%20%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A3%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-enchanted-stag.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जादूगर का चेला classic-the-sorcerers-apprentice">
+</article>
+<article class="story-card" data-search="जादूगर का चेला classic-the-sorcerers-apprentice">
   <a class="card-art" href="stories/classic-the-sorcerers-apprentice.html" aria-label="जादूगर का चेला">
     <span class="fallback" aria-hidden="true">🧹</span>
     <img src="book/colorful-illustrations/classic-the-sorcerers-apprentice/scene-01-cover.webp" alt="जादूगर का चेला — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7313,7 +7467,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%82%E0%A4%97%E0%A4%B0%20%E0%A4%95%E0%A4%BE%20%E0%A4%9A%E0%A5%87%E0%A4%B2%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-sorcerers-apprentice.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जिंजरब्रेड मैन classic-the-gingerbread-man">
+</article>
+<article class="story-card" data-search="जिंजरब्रेड मैन classic-the-gingerbread-man">
   <a class="card-art" href="stories/classic-the-gingerbread-man.html" aria-label="जिंजरब्रेड मैन">
     <span class="fallback" aria-hidden="true">🍪</span>
     <img src="book/colorful-illustrations/classic-the-gingerbread-man/scene-01-cover.webp" alt="जिंजरब्रेड मैन — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7325,7 +7480,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A4%BF%E0%A4%82%E0%A4%9C%E0%A4%B0%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%20%E0%A4%AE%E0%A5%88%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-gingerbread-man.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जैक और जादुई बेल classic-jack-and-the-beanstalk">
+</article>
+<article class="story-card" data-search="जैक और जादुई बेल classic-jack-and-the-beanstalk">
   <a class="card-art" href="stories/classic-jack-and-the-beanstalk.html" aria-label="जैक और जादुई बेल">
     <span class="fallback" aria-hidden="true">🌱</span>
     <img src="book/colorful-illustrations/classic-jack-and-the-beanstalk/scene-01-cover.webp" alt="जैक और जादुई बेल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7337,7 +7493,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A5%88%E0%A4%95%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%88%20%E0%A4%AC%E0%A5%87%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-jack-and-the-beanstalk.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जैक का बनाया हुआ घर classic-the-house-that-jack-built">
+</article>
+<article class="story-card" data-search="जैक का बनाया हुआ घर classic-the-house-that-jack-built">
   <a class="card-art" href="stories/classic-the-house-that-jack-built.html" aria-label="जैक का बनाया हुआ घर">
     <span class="fallback" aria-hidden="true">🏠</span>
     <img src="book/colorful-illustrations/classic-the-house-that-jack-built/scene-01-cover.webp" alt="जैक का बनाया हुआ घर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7349,7 +7506,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A5%88%E0%A4%95%20%E0%A4%95%E0%A4%BE%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A5%81%E0%A4%86%20%E0%A4%98%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-house-that-jack-built.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="जोरिंडे और जोरिंगेल classic-jorinde-and-joringel">
+</article>
+<article class="story-card" data-search="जोरिंडे और जोरिंगेल classic-jorinde-and-joringel">
   <a class="card-art" href="stories/classic-jorinde-and-joringel.html" aria-label="जोरिंडे और जोरिंगेल">
     <span class="fallback" aria-hidden="true">🌹</span>
     <img src="book/colorful-illustrations/classic-jorinde-and-joringel/scene-01-cover.webp" alt="जोरिंडे और जोरिंगेल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7361,7 +7519,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9C%E0%A5%8B%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%A1%E0%A5%87%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A5%8B%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A5%87%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-jorinde-and-joringel.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="झील में चाँद और खरगोश classic-the-rabbits-and-the-moon-in-the-lake">
+</article>
+<article class="story-card" data-search="झील में चाँद और खरगोश classic-the-rabbits-and-the-moon-in-the-lake">
   <a class="card-art" href="stories/classic-the-rabbits-and-the-moon-in-the-lake.html" aria-label="झील में चाँद और खरगोश">
     <span class="fallback" aria-hidden="true">🐇</span>
     <img src="book/colorful-illustrations/classic-the-rabbits-and-the-moon-in-the-lake/scene-01-cover.webp" alt="झील में चाँद और खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7373,7 +7532,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9D%E0%A5%80%E0%A4%B2%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rabbits-and-the-moon-in-the-lake.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="झुंड को बचाने वाला हिरण classic-the-deer-who-saved-his-herd">
+</article>
+<article class="story-card" data-search="झुंड को बचाने वाला हिरण classic-the-deer-who-saved-his-herd">
   <a class="card-art" href="stories/classic-the-deer-who-saved-his-herd.html" aria-label="झुंड को बचाने वाला हिरण">
     <span class="fallback" aria-hidden="true">🦌</span>
     <img src="book/colorful-illustrations/classic-the-deer-who-saved-his-herd/scene-01-cover.webp" alt="झुंड को बचाने वाला हिरण — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7385,7 +7545,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9D%E0%A5%81%E0%A4%82%E0%A4%A1%20%E0%A4%95%E0%A5%8B%20%E0%A4%AC%E0%A4%9A%E0%A4%BE%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A3%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-deer-who-saved-his-herd.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="टिड्डा और उल्लू classic-the-grasshopper-and-the-owl">
+</article>
+<article class="story-card" data-search="टिड्डा और उल्लू classic-the-grasshopper-and-the-owl">
   <a class="card-art" href="stories/classic-the-grasshopper-and-the-owl.html" aria-label="टिड्डा और उल्लू">
     <span class="fallback" aria-hidden="true">🦗</span>
     <img src="book/colorful-illustrations/classic-the-grasshopper-and-the-owl/scene-01-cover.webp" alt="टिड्डा और उल्लू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7397,7 +7558,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9F%E0%A4%BF%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-grasshopper-and-the-owl.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="टिलो लोमड़ी और शेर classic-the-fox-and-the-lion">
+</article>
+<article class="story-card" data-search="टिलो लोमड़ी और शेर classic-the-fox-and-the-lion">
   <a class="card-art" href="stories/classic-the-fox-and-the-lion.html" aria-label="टिलो लोमड़ी और शेर">
     <span class="fallback" aria-hidden="true">🦁</span>
     <img src="book/colorful-illustrations/classic-the-fox-and-the-lion/scene-01-cover.webp" alt="टिलो लोमड़ी और शेर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7409,7 +7571,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9F%E0%A4%BF%E0%A4%B2%E0%A5%8B%20%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fox-and-the-lion.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="टीटू टिटिहरी और बड़ा समंदर classic-the-little-plover-and-the-big-sea">
+</article>
+<article class="story-card" data-search="टीटू टिटिहरी और बड़ा समंदर classic-the-little-plover-and-the-big-sea">
   <a class="card-art" href="stories/classic-the-little-plover-and-the-big-sea.html" aria-label="टीटू टिटिहरी और बड़ा समंदर">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-little-plover-and-the-big-sea/scene-01-cover.webp" alt="टीटू टिटिहरी और बड़ा समंदर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7421,7 +7584,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9F%E0%A5%80%E0%A4%9F%E0%A5%82%20%E0%A4%9F%E0%A4%BF%E0%A4%9F%E0%A4%BF%E0%A4%B9%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E0%A4%B8%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-little-plover-and-the-big-sea.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="टोपीवाला और बंदर classic-the-capseller-and-the-monkeys">
+</article>
+<article class="story-card" data-search="टोपीवाला और बंदर classic-the-capseller-and-the-monkeys">
   <a class="card-art" href="stories/classic-the-capseller-and-the-monkeys.html" aria-label="टोपीवाला और बंदर">
     <span class="fallback" aria-hidden="true">🐵</span>
     <img src="book/colorful-illustrations/classic-the-capseller-and-the-monkeys/scene-01-cover.webp" alt="टोपीवाला और बंदर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7433,7 +7597,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%9F%E0%A5%8B%E0%A4%AA%E0%A5%80%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-capseller-and-the-monkeys.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="डरपोक खरगोश classic-the-timid-rabbit">
+</article>
+<article class="story-card" data-search="डरपोक खरगोश classic-the-timid-rabbit">
   <a class="card-art" href="stories/classic-the-timid-rabbit.html" aria-label="डरपोक खरगोश">
     <span class="fallback" aria-hidden="true">🐰</span>
     <img src="book/colorful-illustrations/classic-the-timid-rabbit/scene-01-cover.webp" alt="डरपोक खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7445,7 +7610,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A1%E0%A4%B0%E0%A4%AA%E0%A5%8B%E0%A4%95%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-timid-rabbit.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="डिक व्हिटिंगटन और उसकी बिल्ली classic-dick-whittington">
+</article>
+<article class="story-card" data-search="डिक व्हिटिंगटन और उसकी बिल्ली classic-dick-whittington">
   <a class="card-art" href="stories/classic-dick-whittington.html" aria-label="डिक व्हिटिंगटन और उसकी बिल्ली">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-dick-whittington/scene-01-cover.webp" alt="डिक व्हिटिंगटन और उसकी बिल्ली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7457,7 +7623,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A1%E0%A4%BF%E0%A4%95%20%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BF%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%9F%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%80%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-dick-whittington.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="डिक व्हिटिंगटन और उसकी बिल्ली classic-dick-whittington-and-his-cat">
+</article>
+<article class="story-card" data-search="डिक व्हिटिंगटन और उसकी बिल्ली classic-dick-whittington-and-his-cat">
   <a class="card-art" href="stories/classic-dick-whittington-and-his-cat.html" aria-label="डिक व्हिटिंगटन और उसकी बिल्ली">
     <span class="fallback" aria-hidden="true">🐈</span>
     <img src="book/colorful-illustrations/classic-dick-whittington-and-his-cat/scene-01-cover.webp" alt="डिक व्हिटिंगटन और उसकी बिल्ली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7469,7 +7636,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A1%E0%A4%BF%E0%A4%95%20%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BF%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%9F%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%80%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-dick-whittington-and-his-cat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तकली, फिरकी और सुई classic-the-spindle-the-shuttle-and-the-needle">
+</article>
+<article class="story-card" data-search="तकली, फिरकी और सुई classic-the-spindle-the-shuttle-and-the-needle">
   <a class="card-art" href="stories/classic-the-spindle-the-shuttle-and-the-needle.html" aria-label="तकली, फिरकी और सुई">
     <span class="fallback" aria-hidden="true">🧵</span>
     <img src="book/colorful-illustrations/classic-the-spindle-the-shuttle-and-the-needle/scene-01-cover.webp" alt="तकली, फिरकी और सुई — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7481,7 +7649,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A4%95%E0%A4%B2%E0%A5%80%2C%20%E0%A4%AB%E0%A4%BF%E0%A4%B0%E0%A4%95%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%81%E0%A4%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-spindle-the-shuttle-and-the-needle.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तकली, शटल और सुई classic-spindle-shuttle-and-needle">
+</article>
+<article class="story-card" data-search="तकली, शटल और सुई classic-spindle-shuttle-and-needle">
   <a class="card-art" href="stories/classic-spindle-shuttle-and-needle.html" aria-label="तकली, शटल और सुई">
     <span class="fallback" aria-hidden="true">🧵</span>
     <img src="book/colorful-illustrations/classic-spindle-shuttle-and-needle/scene-01-cover.webp" alt="तकली, शटल और सुई — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7493,7 +7662,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A4%95%E0%A4%B2%E0%A5%80%2C%20%E0%A4%B6%E0%A4%9F%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%81%E0%A4%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-spindle-shuttle-and-needle.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तारा बच्चा classic-the-star-child">
+</article>
+<article class="story-card" data-search="तारा बच्चा classic-the-star-child">
   <a class="card-art" href="stories/classic-the-star-child.html" aria-label="तारा बच्चा">
     <span class="fallback" aria-hidden="true">🌟</span>
     <img src="book/colorful-illustrations/classic-the-star-child/scene-01-cover.webp" alt="तारा बच्चा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7505,7 +7675,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%BE%20%E0%A4%AC%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-star-child.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तारों का धन classic-the-star-money">
+</article>
+<article class="story-card" data-search="तारों का धन classic-the-star-money">
   <a class="card-art" href="stories/classic-the-star-money.html" aria-label="तारों का धन">
     <span class="fallback" aria-hidden="true">⭐</span>
     <img src="book/colorful-illustrations/classic-the-star-money/scene-01-cover.webp" alt="तारों का धन — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7517,7 +7688,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A4%BE%20%E0%A4%A7%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-star-money.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तारों के सिक्के classic-the-star-coins">
+</article>
+<article class="story-card" data-search="तारों के सिक्के classic-the-star-coins">
   <a class="card-art" href="stories/classic-the-star-coins.html" aria-label="तारों के सिक्के">
     <span class="fallback" aria-hidden="true">⭐</span>
     <img src="book/colorful-illustrations/classic-the-star-coins/scene-01-cover.webp" alt="तारों के सिक्के — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7529,7 +7701,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-star-coins.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तारों के सिक्के classic-the-star-talers">
+</article>
+<article class="story-card" data-search="तारों के सिक्के classic-the-star-talers">
   <a class="card-art" href="stories/classic-the-star-talers.html" aria-label="तारों के सिक्के">
     <span class="fallback" aria-hidden="true">⭐</span>
     <img src="book/colorful-illustrations/classic-the-star-talers/scene-01-cover.webp" alt="तारों के सिक्के — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7541,7 +7714,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-star-talers.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तारों को बुनने वाली classic-the-star-weaver">
+</article>
+<article class="story-card" data-search="तारों को बुनने वाली classic-the-star-weaver">
   <a class="card-art" href="stories/classic-the-star-weaver.html" aria-label="तारों को बुनने वाली">
     <span class="fallback" aria-hidden="true">🌌</span>
     <img src="book/colorful-illustrations/classic-the-star-weaver/scene-01-cover.webp" alt="तारों को बुनने वाली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7553,7 +7727,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%8B%20%E0%A4%AC%E0%A5%81%E0%A4%A8%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-star-weaver.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तालाब के पास हिरन classic-the-stag-at-the-pool">
+</article>
+<article class="story-card" data-search="तालाब के पास हिरन classic-the-stag-at-the-pool">
   <a class="card-art" href="stories/classic-the-stag-at-the-pool.html" aria-label="तालाब के पास हिरन">
     <span class="fallback" aria-hidden="true">🦌</span>
     <img src="book/colorful-illustrations/classic-the-stag-at-the-pool/scene-01-cover.webp" alt="तालाब के पास हिरन — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7565,7 +7740,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%AC%20%E0%A4%95%E0%A5%87%20%E0%A4%AA%E0%A4%BE%E0%A4%B8%20%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-stag-at-the-pool.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तिनका, कोयला और सेम classic-the-straw-the-coal-and-the-bean">
+</article>
+<article class="story-card" data-search="तिनका, कोयला और सेम classic-the-straw-the-coal-and-the-bean">
   <a class="card-art" href="stories/classic-the-straw-the-coal-and-the-bean.html" aria-label="तिनका, कोयला और सेम">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-straw-the-coal-and-the-bean/scene-01-cover.webp" alt="तिनका, कोयला और सेम — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7577,7 +7753,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A4%BF%E0%A4%A8%E0%A4%95%E0%A4%BE%2C%20%E0%A4%95%E0%A5%8B%E0%A4%AF%E0%A4%B2%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%87%E0%A4%AE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-straw-the-coal-and-the-bean.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तिनके से लखपति classic-the-straw-millionaire">
+</article>
+<article class="story-card" data-search="तिनके से लखपति classic-the-straw-millionaire">
   <a class="card-art" href="stories/classic-the-straw-millionaire.html" aria-label="तिनके से लखपति">
     <span class="fallback" aria-hidden="true">🌾</span>
     <img src="book/colorful-illustrations/classic-the-straw-millionaire/scene-01-cover.webp" alt="तिनके से लखपति — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7589,7 +7766,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A4%BF%E0%A4%A8%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A5%87%20%E0%A4%B2%E0%A4%96%E0%A4%AA%E0%A4%A4%E0%A4%BF%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-straw-millionaire.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तीतर, बंदर और हाथी classic-the-partridge-the-monkey-and-the-elephant">
+</article>
+<article class="story-card" data-search="तीतर, बंदर और हाथी classic-the-partridge-the-monkey-and-the-elephant">
   <a class="card-art" href="stories/classic-the-partridge-the-monkey-and-the-elephant.html" aria-label="तीतर, बंदर और हाथी">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-partridge-the-monkey-and-the-elephant/scene-01-cover.webp" alt="तीतर, बंदर और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7601,7 +7779,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%80%E0%A4%A4%E0%A4%B0%2C%20%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-partridge-the-monkey-and-the-elephant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तीन इच्छाएँ classic-the-three-wishes">
+</article>
+<article class="story-card" data-search="तीन इच्छाएँ classic-the-three-wishes">
   <a class="card-art" href="stories/classic-the-three-wishes.html" aria-label="तीन इच्छाएँ">
     <span class="fallback" aria-hidden="true">✨</span>
     <img src="book/colorful-illustrations/classic-the-three-wishes/scene-01-cover.webp" alt="तीन इच्छाएँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7613,7 +7792,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%87%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%BE%E0%A4%8F%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-three-wishes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तीन कातने वाली classic-the-three-spinners">
+</article>
+<article class="story-card" data-search="तीन कातने वाली classic-the-three-spinners">
   <a class="card-art" href="stories/classic-the-three-spinners.html" aria-label="तीन कातने वाली">
     <span class="fallback" aria-hidden="true">🧵</span>
     <img src="book/colorful-illustrations/classic-the-three-spinners/scene-01-cover.webp" alt="तीन कातने वाली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7625,7 +7805,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-three-spinners.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तीन छोटे सूअर classic-the-three-little-pigs">
+</article>
+<article class="story-card" data-search="तीन छोटे सूअर classic-the-three-little-pigs">
   <a class="card-art" href="stories/classic-the-three-little-pigs.html" aria-label="तीन छोटे सूअर">
     <span class="fallback" aria-hidden="true">🐷</span>
     <img src="book/colorful-illustrations/classic-the-three-little-pigs/scene-01-cover.webp" alt="तीन छोटे सूअर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7637,7 +7818,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%87%20%E0%A4%B8%E0%A5%82%E0%A4%85%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-three-little-pigs.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तीन पंख classic-the-three-feathers">
+</article>
+<article class="story-card" data-search="तीन पंख classic-the-three-feathers">
   <a class="card-art" href="stories/classic-the-three-feathers.html" aria-label="तीन पंख">
     <span class="fallback" aria-hidden="true">🪶</span>
     <img src="book/colorful-illustrations/classic-the-three-feathers/scene-01-cover.webp" alt="तीन पंख — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7649,7 +7831,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%AA%E0%A4%82%E0%A4%96%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-three-feathers.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तीन बकरे ग्रफ़ classic-the-three-billy-goats-gruff">
+</article>
+<article class="story-card" data-search="तीन बकरे ग्रफ़ classic-the-three-billy-goats-gruff">
   <a class="card-art" href="stories/classic-the-three-billy-goats-gruff.html" aria-label="तीन बकरे ग्रफ़">
     <span class="fallback" aria-hidden="true">🐐</span>
     <img src="book/colorful-illustrations/classic-the-three-billy-goats-gruff/scene-01-cover.webp" alt="तीन बकरे ग्रफ़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7661,7 +7844,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%AC%E0%A4%95%E0%A4%B0%E0%A5%87%20%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%AB%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-three-billy-goats-gruff.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तीन बुद्धू classic-the-three-sillies">
+</article>
+<article class="story-card" data-search="तीन बुद्धू classic-the-three-sillies">
   <a class="card-art" href="stories/classic-the-three-sillies.html" aria-label="तीन बुद्धू">
     <span class="fallback" aria-hidden="true">😄</span>
     <img src="book/colorful-illustrations/classic-the-three-sillies/scene-01-cover.webp" alt="तीन बुद्धू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7673,7 +7857,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-three-sillies.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तीन भाषाएँ classic-the-three-languages">
+</article>
+<article class="story-card" data-search="तीन भाषाएँ classic-the-three-languages">
   <a class="card-art" href="stories/classic-the-three-languages.html" aria-label="तीन भाषाएँ">
     <span class="fallback" aria-hidden="true">🗣️</span>
     <img src="book/colorful-illustrations/classic-the-three-languages/scene-01-cover.webp" alt="तीन भाषाएँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7685,7 +7870,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE%E0%A4%8F%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-three-languages.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तीन मछलियाँ classic-the-three-fishes">
+</article>
+<article class="story-card" data-search="तीन मछलियाँ classic-the-three-fishes">
   <a class="card-art" href="stories/classic-the-three-fishes.html" aria-label="तीन मछलियाँ">
     <span class="fallback" aria-hidden="true">🐟</span>
     <img src="book/colorful-illustrations/classic-the-three-fishes/scene-01-cover.webp" alt="तीन मछलियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7697,7 +7883,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%AE%E0%A4%9B%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-three-fishes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तीन सवाल classic-the-three-questions">
+</article>
+<article class="story-card" data-search="तीन सवाल classic-the-three-questions">
   <a class="card-art" href="stories/classic-the-three-questions.html" aria-label="तीन सवाल">
     <span class="fallback" aria-hidden="true">💡</span>
     <img src="book/colorful-illustrations/classic-the-three-questions/scene-01-cover.webp" alt="तीन सवाल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7709,7 +7896,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-three-questions.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेंदुए को धब्बे कैसे मिले classic-how-the-leopard-got-his-spots">
+</article>
+<article class="story-card" data-search="तेंदुए को धब्बे कैसे मिले classic-how-the-leopard-got-his-spots">
   <a class="card-art" href="stories/classic-how-the-leopard-got-his-spots.html" aria-label="तेंदुए को धब्बे कैसे मिले">
     <span class="fallback" aria-hidden="true">🐆</span>
     <img src="book/colorful-illustrations/classic-how-the-leopard-got-his-spots/scene-01-cover.webp" alt="तेंदुए को धब्बे कैसे मिले — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7721,7 +7909,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%82%E0%A4%A6%E0%A5%81%E0%A4%8F%20%E0%A4%95%E0%A5%8B%20%E0%A4%A7%E0%A4%AC%E0%A5%8D%E0%A4%AC%E0%A5%87%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-how-the-leopard-got-his-spots.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली और आम classic-tenali-and-the-mangoes">
+</article>
+<article class="story-card" data-search="तेनाली और आम classic-tenali-and-the-mangoes">
   <a class="card-art" href="stories/classic-tenali-and-the-mangoes.html" aria-label="तेनाली और आम">
     <span class="fallback" aria-hidden="true">🥭</span>
     <img src="book/colorful-illustrations/classic-tenali-and-the-mangoes/scene-01-cover.webp" alt="तेनाली और आम — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7733,7 +7922,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%AE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-and-the-mangoes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और गन्ना classic-tenali-rama-and-the-sugarcane">
+</article>
+<article class="story-card" data-search="तेनाली राम और गन्ना classic-tenali-rama-and-the-sugarcane">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-sugarcane.html" aria-label="तेनाली राम और गन्ना">
     <span class="fallback" aria-hidden="true">🎋</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-sugarcane/scene-01-cover.webp" alt="तेनाली राम और गन्ना — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7745,7 +7935,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-sugarcane.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और घंटी classic-tenali-rama-and-the-bell">
+</article>
+<article class="story-card" data-search="तेनाली राम और घंटी classic-tenali-rama-and-the-bell">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-bell.html" aria-label="तेनाली राम और घंटी">
     <span class="fallback" aria-hidden="true">🔔</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-bell/scene-01-cover.webp" alt="तेनाली राम और घंटी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7757,7 +7948,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-bell.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और घोड़े का व्यापारी classic-tenali-rama-and-the-horse-trader">
+</article>
+<article class="story-card" data-search="तेनाली राम और घोड़े का व्यापारी classic-tenali-rama-and-the-horse-trader">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-horse-trader.html" aria-label="तेनाली राम और घोड़े का व्यापारी">
     <span class="fallback" aria-hidden="true">🐴</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-horse-trader/scene-01-cover.webp" alt="तेनाली राम और घोड़े का व्यापारी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7769,7 +7961,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%98%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A5%87%20%E0%A4%95%E0%A4%BE%20%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-horse-trader.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और जादुई घड़ा classic-tenali-rama-and-the-magic-pot">
+</article>
+<article class="story-card" data-search="तेनाली राम और जादुई घड़ा classic-tenali-rama-and-the-magic-pot">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-magic-pot.html" aria-label="तेनाली राम और जादुई घड़ा">
     <span class="fallback" aria-hidden="true">🏺</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-magic-pot/scene-01-cover.webp" alt="तेनाली राम और जादुई घड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7781,7 +7974,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%88%20%E0%A4%98%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-magic-pot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और ढोल classic-tenali-rama-and-the-drum">
+</article>
+<article class="story-card" data-search="तेनाली राम और ढोल classic-tenali-rama-and-the-drum">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-drum.html" aria-label="तेनाली राम और ढोल">
     <span class="fallback" aria-hidden="true">🥁</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-drum/scene-01-cover.webp" alt="तेनाली राम और ढोल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7793,7 +7987,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A2%E0%A5%8B%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-drum.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और तीन गुड़ियाएँ classic-tenali-rama-and-the-three-dolls">
+</article>
+<article class="story-card" data-search="तेनाली राम और तीन गुड़ियाएँ classic-tenali-rama-and-the-three-dolls">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-three-dolls.html" aria-label="तेनाली राम और तीन गुड़ियाएँ">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-three-dolls/scene-01-cover.webp" alt="तेनाली राम और तीन गुड़ियाएँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7805,7 +8000,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%97%E0%A5%81%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%8F%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-three-dolls.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और दूध का बड़ा टैंक classic-tenali-rama-and-the-tank-of-milk">
+</article>
+<article class="story-card" data-search="तेनाली राम और दूध का बड़ा टैंक classic-tenali-rama-and-the-tank-of-milk">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-tank-of-milk.html" aria-label="तेनाली राम और दूध का बड़ा टैंक">
     <span class="fallback" aria-hidden="true">🥛</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-tank-of-milk/scene-01-cover.webp" alt="तेनाली राम और दूध का बड़ा टैंक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7817,7 +8013,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%82%E0%A4%A7%20%E0%A4%95%E0%A4%BE%20%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E0%A4%9F%E0%A5%88%E0%A4%82%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-tank-of-milk.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और नाचता मोर classic-tenali-rama-and-the-dancing-peacock">
+</article>
+<article class="story-card" data-search="तेनाली राम और नाचता मोर classic-tenali-rama-and-the-dancing-peacock">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-dancing-peacock.html" aria-label="तेनाली राम और नाचता मोर">
     <span class="fallback" aria-hidden="true">🦚</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-dancing-peacock/scene-01-cover.webp" alt="तेनाली राम और नाचता मोर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7829,7 +8026,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A4%BE%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%AE%E0%A5%8B%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-dancing-peacock.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और परछाई classic-tenali-rama-and-the-shadow">
+</article>
+<article class="story-card" data-search="तेनाली राम और परछाई classic-tenali-rama-and-the-shadow">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-shadow.html" aria-label="तेनाली राम और परछाई">
     <span class="fallback" aria-hidden="true">👥</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-shadow/scene-01-cover.webp" alt="तेनाली राम और परछाई — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7841,7 +8039,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AA%E0%A4%B0%E0%A4%9B%E0%A4%BE%E0%A4%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-shadow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और फ़ारसी घोड़ा classic-tenali-rama-and-the-persian-horse">
+</article>
+<article class="story-card" data-search="तेनाली राम और फ़ारसी घोड़ा classic-tenali-rama-and-the-persian-horse">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-persian-horse.html" aria-label="तेनाली राम और फ़ारसी घोड़ा">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-persian-horse/scene-01-cover.webp" alt="तेनाली राम और फ़ारसी घोड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7853,7 +8052,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AB%E0%A4%BC%E0%A4%BE%E0%A4%B0%E0%A4%B8%E0%A5%80%20%E0%A4%98%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-persian-horse.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और बारिश classic-tenali-rama-and-the-rain">
+</article>
+<article class="story-card" data-search="तेनाली राम और बारिश classic-tenali-rama-and-the-rain">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-rain.html" aria-label="तेनाली राम और बारिश">
     <span class="fallback" aria-hidden="true">🌧️</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-rain/scene-01-cover.webp" alt="तेनाली राम और बारिश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7865,7 +8065,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-rain.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और बिल्ली classic-tenali-rama-and-the-cat">
+</article>
+<article class="story-card" data-search="तेनाली राम और बिल्ली classic-tenali-rama-and-the-cat">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-cat.html" aria-label="तेनाली राम और बिल्ली">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-cat/scene-01-cover.webp" alt="तेनाली राम और बिल्ली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7877,7 +8078,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-cat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और बीज classic-tenali-rama-and-the-seed">
+</article>
+<article class="story-card" data-search="तेनाली राम और बीज classic-tenali-rama-and-the-seed">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-seed.html" aria-label="तेनाली राम और बीज">
     <span class="fallback" aria-hidden="true">🌱</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-seed/scene-01-cover.webp" alt="तेनाली राम और बीज — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7889,7 +8091,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%80%E0%A4%9C%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-seed.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और बैंगन का बगीचा classic-tenali-rama-and-the-brinjal-garden">
+</article>
+<article class="story-card" data-search="तेनाली राम और बैंगन का बगीचा classic-tenali-rama-and-the-brinjal-garden">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-brinjal-garden.html" aria-label="तेनाली राम और बैंगन का बगीचा">
     <span class="fallback" aria-hidden="true">🌸</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-brinjal-garden/scene-01-cover.webp" alt="तेनाली राम और बैंगन का बगीचा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7901,7 +8104,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%88%E0%A4%82%E0%A4%97%E0%A4%A8%20%E0%A4%95%E0%A4%BE%20%E0%A4%AC%E0%A4%97%E0%A5%80%E0%A4%9A%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-brinjal-garden.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और बैंगन चोर classic-tenali-rama-and-the-brinjal-thief">
+</article>
+<article class="story-card" data-search="तेनाली राम और बैंगन चोर classic-tenali-rama-and-the-brinjal-thief">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-brinjal-thief.html" aria-label="तेनाली राम और बैंगन चोर">
     <span class="fallback" aria-hidden="true">🍆</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-brinjal-thief/scene-01-cover.webp" alt="तेनाली राम और बैंगन चोर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7913,7 +8117,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%88%E0%A4%82%E0%A4%97%E0%A4%A8%20%E0%A4%9A%E0%A5%8B%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-brinjal-thief.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और भोलू classic-tenali-rama-and-the-unlucky-man">
+</article>
+<article class="story-card" data-search="तेनाली राम और भोलू classic-tenali-rama-and-the-unlucky-man">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-unlucky-man.html" aria-label="तेनाली राम और भोलू">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-unlucky-man/scene-01-cover.webp" alt="तेनाली राम और भोलू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7925,7 +8130,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AD%E0%A5%8B%E0%A4%B2%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-unlucky-man.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और रंगों वाला घोड़ा classic-tenali-rama-and-the-painted-horse">
+</article>
+<article class="story-card" data-search="तेनाली राम और रंगों वाला घोड़ा classic-tenali-rama-and-the-painted-horse">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-painted-horse.html" aria-label="तेनाली राम और रंगों वाला घोड़ा">
     <span class="fallback" aria-hidden="true">🎨</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-painted-horse/scene-01-cover.webp" alt="तेनाली राम और रंगों वाला घोड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7937,7 +8143,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B0%E0%A4%82%E0%A4%97%E0%A5%8B%E0%A4%82%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%98%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-painted-horse.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और राजा का चित्र classic-tenali-rama-and-the-portrait">
+</article>
+<article class="story-card" data-search="तेनाली राम और राजा का चित्र classic-tenali-rama-and-the-portrait">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-portrait.html" aria-label="तेनाली राम और राजा का चित्र">
     <span class="fallback" aria-hidden="true">🎨</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-portrait/scene-01-cover.webp" alt="तेनाली राम और राजा का चित्र — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7949,7 +8156,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E0%A4%95%E0%A4%BE%20%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-portrait.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और लड्डू classic-tenali-rama-and-the-sweet-balls">
+</article>
+<article class="story-card" data-search="तेनाली राम और लड्डू classic-tenali-rama-and-the-sweet-balls">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-sweet-balls.html" aria-label="तेनाली राम और लड्डू">
     <span class="fallback" aria-hidden="true">🍬</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-sweet-balls/scene-01-cover.webp" alt="तेनाली राम और लड्डू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7961,7 +8169,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-sweet-balls.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और लालची पंडित classic-tenali-rama-and-the-greedy-pundit">
+</article>
+<article class="story-card" data-search="तेनाली राम और लालची पंडित classic-tenali-rama-and-the-greedy-pundit">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-greedy-pundit.html" aria-label="तेनाली राम और लालची पंडित">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-greedy-pundit/scene-01-cover.webp" alt="तेनाली राम और लालची पंडित — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7973,7 +8182,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A4%BE%E0%A4%B2%E0%A4%9A%E0%A5%80%20%E0%A4%AA%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-greedy-pundit.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और लालची व्यापारी classic-tenali-rama-and-the-greedy-merchant">
+</article>
+<article class="story-card" data-search="तेनाली राम और लालची व्यापारी classic-tenali-rama-and-the-greedy-merchant">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-greedy-merchant.html" aria-label="तेनाली राम और लालची व्यापारी">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-greedy-merchant/scene-01-cover.webp" alt="तेनाली राम और लालची व्यापारी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7985,7 +8195,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A4%BE%E0%A4%B2%E0%A4%9A%E0%A5%80%20%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-greedy-merchant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और लालची साहूकार classic-tenali-rama-and-the-greedy-moneylender">
+</article>
+<article class="story-card" data-search="तेनाली राम और लालची साहूकार classic-tenali-rama-and-the-greedy-moneylender">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-greedy-moneylender.html" aria-label="तेनाली राम और लालची साहूकार">
     <span class="fallback" aria-hidden="true">🪙</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-greedy-moneylender/scene-01-cover.webp" alt="तेनाली राम और लालची साहूकार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -7997,7 +8208,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A4%BE%E0%A4%B2%E0%A4%9A%E0%A5%80%20%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A5%82%E0%A4%95%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-greedy-moneylender.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और शाही ज्योतिषी classic-tenali-rama-and-the-royal-astrologer">
+</article>
+<article class="story-card" data-search="तेनाली राम और शाही ज्योतिषी classic-tenali-rama-and-the-royal-astrologer">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-royal-astrologer.html" aria-label="तेनाली राम और शाही ज्योतिषी">
     <span class="fallback" aria-hidden="true">🔮</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-royal-astrologer/scene-01-cover.webp" alt="तेनाली राम और शाही ज्योतिषी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8009,7 +8221,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A4%BE%E0%A4%B9%E0%A5%80%20%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-royal-astrologer.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और सपना classic-tenali-rama-and-the-dream">
+</article>
+<article class="story-card" data-search="तेनाली राम और सपना classic-tenali-rama-and-the-dream">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-dream.html" aria-label="तेनाली राम और सपना">
     <span class="fallback" aria-hidden="true">💭</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-dream/scene-01-cover.webp" alt="तेनाली राम और सपना — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8021,7 +8234,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-dream.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और सबसे बड़ा बेवकूफ़ classic-tenali-rama-and-the-biggest-fool">
+</article>
+<article class="story-card" data-search="तेनाली राम और सबसे बड़ा बेवकूफ़ classic-tenali-rama-and-the-biggest-fool">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-biggest-fool.html" aria-label="तेनाली राम और सबसे बड़ा बेवकूफ़">
     <span class="fallback" aria-hidden="true">😄</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-biggest-fool/scene-01-cover.webp" alt="तेनाली राम और सबसे बड़ा बेवकूफ़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8033,7 +8247,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%AC%E0%A4%B8%E0%A5%87%20%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E0%A4%AC%E0%A5%87%E0%A4%B5%E0%A4%95%E0%A5%82%E0%A4%AB%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-biggest-fool.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और सुनहरा आम classic-tenali-rama-and-the-golden-mango">
+</article>
+<article class="story-card" data-search="तेनाली राम और सुनहरा आम classic-tenali-rama-and-the-golden-mango">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-golden-mango.html" aria-label="तेनाली राम और सुनहरा आम">
     <span class="fallback" aria-hidden="true">🥭</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-golden-mango/scene-01-cover.webp" alt="तेनाली राम और सुनहरा आम — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8045,7 +8260,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A4%BE%20%E0%A4%86%E0%A4%AE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-golden-mango.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और सुनहरे आम classic-tenali-rama-and-the-golden-mangoes">
+</article>
+<article class="story-card" data-search="तेनाली राम और सुनहरे आम classic-tenali-rama-and-the-golden-mangoes">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-golden-mangoes.html" aria-label="तेनाली राम और सुनहरे आम">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-golden-mangoes/scene-01-cover.webp" alt="तेनाली राम और सुनहरे आम — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8057,7 +8273,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%87%20%E0%A4%86%E0%A4%AE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-golden-mangoes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और सोने के सिक्के classic-tenali-rama-and-the-gold-coins">
+</article>
+<article class="story-card" data-search="तेनाली राम और सोने के सिक्के classic-tenali-rama-and-the-gold-coins">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-gold-coins.html" aria-label="तेनाली राम और सोने के सिक्के">
     <span class="fallback" aria-hidden="true">🪙</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-gold-coins/scene-01-cover.webp" alt="तेनाली राम और सोने के सिक्के — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8069,7 +8286,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-gold-coins.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली राम और स्वर्ग की चाबी classic-tenali-rama-and-the-key-to-heaven">
+</article>
+<article class="story-card" data-search="तेनाली राम और स्वर्ग की चाबी classic-tenali-rama-and-the-key-to-heaven">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-key-to-heaven.html" aria-label="तेनाली राम और स्वर्ग की चाबी">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-key-to-heaven/scene-01-cover.webp" alt="तेनाली राम और स्वर्ग की चाबी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8081,7 +8299,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%97%20%E0%A4%95%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%AC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-key-to-heaven.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और आम classic-tenali-rama-and-the-mangoes">
+</article>
+<article class="story-card" data-search="तेनाली रामा और आम classic-tenali-rama-and-the-mangoes">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-mangoes.html" aria-label="तेनाली रामा और आम">
     <span class="fallback" aria-hidden="true">🥭</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-mangoes/scene-01-cover.webp" alt="तेनाली रामा और आम — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8093,7 +8312,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%AE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-mangoes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और आम का चोर classic-tenali-rama-and-the-mango-thief">
+</article>
+<article class="story-card" data-search="तेनाली रामा और आम का चोर classic-tenali-rama-and-the-mango-thief">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-mango-thief.html" aria-label="तेनाली रामा और आम का चोर">
     <span class="fallback" aria-hidden="true">🥭</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-mango-thief/scene-01-cover.webp" alt="तेनाली रामा और आम का चोर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8105,7 +8325,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%AE%20%E0%A4%95%E0%A4%BE%20%E0%A4%9A%E0%A5%8B%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-mango-thief.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और कुआँ classic-tenali-rama-and-the-well">
+</article>
+<article class="story-card" data-search="तेनाली रामा और कुआँ classic-tenali-rama-and-the-well">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-well.html" aria-label="तेनाली रामा और कुआँ">
     <span class="fallback" aria-hidden="true">💧</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-well/scene-01-cover.webp" alt="तेनाली रामा और कुआँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8117,7 +8338,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%81%E0%A4%86%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-well.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और चाँदी के सिक्के classic-tenali-rama-and-the-silver-coins">
+</article>
+<article class="story-card" data-search="तेनाली रामा और चाँदी के सिक्के classic-tenali-rama-and-the-silver-coins">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-silver-coins.html" aria-label="तेनाली रामा और चाँदी के सिक्के">
     <span class="fallback" aria-hidden="true">🪙</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-silver-coins/scene-01-cover.webp" alt="तेनाली रामा और चाँदी के सिक्के — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8129,7 +8351,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-silver-coins.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और चोर classic-tenali-rama-and-the-thieves">
+</article>
+<article class="story-card" data-search="तेनाली रामा और चोर classic-tenali-rama-and-the-thieves">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-thieves.html" aria-label="तेनाली रामा और चोर">
     <span class="fallback" aria-hidden="true">🦹</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-thieves/scene-01-cover.webp" alt="तेनाली रामा और चोर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8141,7 +8364,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%8B%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-thieves.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और छाता classic-tenali-rama-and-the-umbrella">
+</article>
+<article class="story-card" data-search="तेनाली रामा और छाता classic-tenali-rama-and-the-umbrella">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-umbrella.html" aria-label="तेनाली रामा और छाता">
     <span class="fallback" aria-hidden="true">☂️</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-umbrella/scene-01-cover.webp" alt="तेनाली रामा और छाता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8153,7 +8377,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-umbrella.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और जादुई मंत्र classic-tenali-rama-and-the-magic-mantra">
+</article>
+<article class="story-card" data-search="तेनाली रामा और जादुई मंत्र classic-tenali-rama-and-the-magic-mantra">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-magic-mantra.html" aria-label="तेनाली रामा और जादुई मंत्र">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-magic-mantra/scene-01-cover.webp" alt="तेनाली रामा और जादुई मंत्र — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8165,7 +8390,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%88%20%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-magic-mantra.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और ज्योतिषी classic-tenali-rama-and-the-palmist">
+</article>
+<article class="story-card" data-search="तेनाली रामा और ज्योतिषी classic-tenali-rama-and-the-palmist">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-palmist.html" aria-label="तेनाली रामा और ज्योतिषी">
     <span class="fallback" aria-hidden="true">🔮</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-palmist/scene-01-cover.webp" alt="तेनाली रामा और ज्योतिषी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8177,7 +8403,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-palmist.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और तोता classic-tenali-rama-and-the-parrot">
+</article>
+<article class="story-card" data-search="तेनाली रामा और तोता classic-tenali-rama-and-the-parrot">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-parrot.html" aria-label="तेनाली रामा और तोता">
     <span class="fallback" aria-hidden="true">🦜</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-parrot/scene-01-cover.webp" alt="तेनाली रामा और तोता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8189,7 +8416,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-parrot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और दूधवाला classic-tenali-rama-and-the-milkman">
+</article>
+<article class="story-card" data-search="तेनाली रामा और दूधवाला classic-tenali-rama-and-the-milkman">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-milkman.html" aria-label="तेनाली रामा और दूधवाला">
     <span class="fallback" aria-hidden="true">🥛</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-milkman/scene-01-cover.webp" alt="तेनाली रामा और दूधवाला — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8201,7 +8429,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%82%E0%A4%A7%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-milkman.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और दो चोर classic-tenali-rama-and-the-two-thieves">
+</article>
+<article class="story-card" data-search="तेनाली रामा और दो चोर classic-tenali-rama-and-the-two-thieves">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-two-thieves.html" aria-label="तेनाली रामा और दो चोर">
     <span class="fallback" aria-hidden="true">🦹</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-two-thieves/scene-01-cover.webp" alt="तेनाली रामा और दो चोर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8213,7 +8442,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%8B%20%E0%A4%9A%E0%A5%8B%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-two-thieves.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और बोलने वाला तोता classic-tenali-rama-and-the-talking-parrot">
+</article>
+<article class="story-card" data-search="तेनाली रामा और बोलने वाला तोता classic-tenali-rama-and-the-talking-parrot">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-talking-parrot.html" aria-label="तेनाली रामा और बोलने वाला तोता">
     <span class="fallback" aria-hidden="true">🦜</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-talking-parrot/scene-01-cover.webp" alt="तेनाली रामा और बोलने वाला तोता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8225,7 +8455,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%8B%E0%A4%B2%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-talking-parrot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा और हाथी classic-tenali-rama-and-the-elephant">
+</article>
+<article class="story-card" data-search="तेनाली रामा और हाथी classic-tenali-rama-and-the-elephant">
   <a class="card-art" href="stories/classic-tenali-rama-and-the-elephant.html" aria-label="तेनाली रामा और हाथी">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-and-the-elephant/scene-01-cover.webp" alt="तेनाली रामा और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8237,7 +8468,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-and-the-elephant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेनाली रामा ने कौवे गिने classic-tenali-rama-counts-the-crows">
+</article>
+<article class="story-card" data-search="तेनाली रामा ने कौवे गिने classic-tenali-rama-counts-the-crows">
   <a class="card-art" href="stories/classic-tenali-rama-counts-the-crows.html" aria-label="तेनाली रामा ने कौवे गिने">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-tenali-rama-counts-the-crows/scene-01-cover.webp" alt="तेनाली रामा ने कौवे गिने — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8249,7 +8481,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A5%8C%E0%A4%B5%E0%A5%87%20%E0%A4%97%E0%A4%BF%E0%A4%A8%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tenali-rama-counts-the-crows.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तेरमोक: जंगल का छोटा-सा घर classic-teremok-the-little-house">
+</article>
+<article class="story-card" data-search="तेरमोक: जंगल का छोटा-सा घर classic-teremok-the-little-house">
   <a class="card-art" href="stories/classic-teremok-the-little-house.html" aria-label="तेरमोक: जंगल का छोटा-सा घर">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-teremok-the-little-house/scene-01-cover.webp" alt="तेरमोक: जंगल का छोटा-सा घर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8261,7 +8494,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%87%E0%A4%B0%E0%A4%AE%E0%A5%8B%E0%A4%95%3A%20%E0%A4%9C%E0%A4%82%E0%A4%97%E0%A4%B2%20%E0%A4%95%E0%A4%BE%20%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A4%BE-%E0%A4%B8%E0%A4%BE%20%E0%A4%98%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-teremok-the-little-house.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तोता और अंजीर का पेड़ classic-the-parrot-and-the-fig-tree">
+</article>
+<article class="story-card" data-search="तोता और अंजीर का पेड़ classic-the-parrot-and-the-fig-tree">
   <a class="card-art" href="stories/classic-the-parrot-and-the-fig-tree.html" aria-label="तोता और अंजीर का पेड़">
     <span class="fallback" aria-hidden="true">🦜</span>
     <img src="book/colorful-illustrations/classic-the-parrot-and-the-fig-tree/scene-01-cover.webp" alt="तोता और अंजीर का पेड़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8273,7 +8507,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%85%E0%A4%82%E0%A4%9C%E0%A5%80%E0%A4%B0%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-parrot-and-the-fig-tree.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="तोता राजा classic-the-parrot-king">
+</article>
+<article class="story-card" data-search="तोता राजा classic-the-parrot-king">
   <a class="card-art" href="stories/classic-the-parrot-king.html" aria-label="तोता राजा">
     <span class="fallback" aria-hidden="true">🦜</span>
     <img src="book/colorful-illustrations/classic-the-parrot-king/scene-01-cover.webp" alt="तोता राजा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8285,7 +8520,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A4%BE%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-parrot-king.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="थम्बेलीना classic-thumbelina">
+</article>
+<article class="story-card" data-search="थम्बेलीना classic-thumbelina">
   <a class="card-art" href="stories/classic-thumbelina.html" aria-label="थम्बेलीना">
     <span class="fallback" aria-hidden="true">🌷</span>
     <img src="book/colorful-illustrations/classic-thumbelina/scene-01-cover.webp" alt="थम्बेलीना — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8297,7 +8533,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A5%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A5%87%E0%A4%B2%E0%A5%80%E0%A4%A8%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-thumbelina.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="दयालु गौरैया और दो टोकरियाँ classic-the-kind-sparrow-and-the-two-baskets">
+</article>
+<article class="story-card" data-search="दयालु गौरैया और दो टोकरियाँ classic-the-kind-sparrow-and-the-two-baskets">
   <a class="card-art" href="stories/classic-the-kind-sparrow-and-the-two-baskets.html" aria-label="दयालु गौरैया और दो टोकरियाँ">
     <span class="fallback" aria-hidden="true">🧺</span>
     <img src="book/colorful-illustrations/classic-the-kind-sparrow-and-the-two-baskets/scene-01-cover.webp" alt="दयालु गौरैया और दो टोकरियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8309,7 +8546,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A5%81%20%E0%A4%97%E0%A5%8C%E0%A4%B0%E0%A5%88%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%8B%20%E0%A4%9F%E0%A5%8B%E0%A4%95%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-kind-sparrow-and-the-two-baskets.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="दादू और उनका पोता classic-the-old-man-and-his-grandson">
+</article>
+<article class="story-card" data-search="दादू और उनका पोता classic-the-old-man-and-his-grandson">
   <a class="card-art" href="stories/classic-the-old-man-and-his-grandson.html" aria-label="दादू और उनका पोता">
     <span class="fallback" aria-hidden="true">👴</span>
     <img src="book/colorful-illustrations/classic-the-old-man-and-his-grandson/scene-01-cover.webp" alt="दादू और उनका पोता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8321,7 +8559,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A4%BE%E0%A4%A6%E0%A5%82%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%A8%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%8B%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-old-man-and-his-grandson.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="दूधवाली और उसकी बाल्टी classic-the-milkmaid-and-her-pail">
+</article>
+<article class="story-card" data-search="दूधवाली और उसकी बाल्टी classic-the-milkmaid-and-her-pail">
   <a class="card-art" href="stories/classic-the-milkmaid-and-her-pail.html" aria-label="दूधवाली और उसकी बाल्टी">
     <span class="fallback" aria-hidden="true">🥛</span>
     <img src="book/colorful-illustrations/classic-the-milkmaid-and-her-pail/scene-01-cover.webp" alt="दूधवाली और उसकी बाल्टी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8333,7 +8572,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A5%82%E0%A4%A7%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%80%20%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-milkmaid-and-her-pail.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="देवदार का पेड़ classic-the-fir-tree">
+</article>
+<article class="story-card" data-search="देवदार का पेड़ classic-the-fir-tree">
   <a class="card-art" href="stories/classic-the-fir-tree.html" aria-label="देवदार का पेड़">
     <span class="fallback" aria-hidden="true">🌲</span>
     <img src="book/colorful-illustrations/classic-the-fir-tree/scene-01-cover.webp" alt="देवदार का पेड़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8345,7 +8585,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fir-tree.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="दो घड़े classic-the-two-pots">
+</article>
+<article class="story-card" data-search="दो घड़े classic-the-two-pots">
   <a class="card-art" href="stories/classic-the-two-pots.html" aria-label="दो घड़े">
     <span class="fallback" aria-hidden="true">🏺</span>
     <img src="book/colorful-illustrations/classic-the-two-pots/scene-01-cover.webp" alt="दो घड़े — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8357,7 +8598,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A5%8B%20%E0%A4%98%E0%A4%A1%E0%A4%BC%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-two-pots.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="दो तोते classic-the-two-parrots">
+</article>
+<article class="story-card" data-search="दो तोते classic-the-two-parrots">
   <a class="card-art" href="stories/classic-the-two-parrots.html" aria-label="दो तोते">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-two-parrots/scene-01-cover.webp" alt="दो तोते — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8369,7 +8611,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A5%8B%20%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-two-parrots.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="दो बिल्लियाँ और बंदर classic-the-two-cats-and-the-monkey">
+</article>
+<article class="story-card" data-search="दो बिल्लियाँ और बंदर classic-the-two-cats-and-the-monkey">
   <a class="card-art" href="stories/classic-the-two-cats-and-the-monkey.html" aria-label="दो बिल्लियाँ और बंदर">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-the-two-cats-and-the-monkey/scene-01-cover.webp" alt="दो बिल्लियाँ और बंदर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8381,7 +8624,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A5%8B%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-two-cats-and-the-monkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="दो मछलियाँ और मेंढक classic-the-two-fish-and-the-frog">
+</article>
+<article class="story-card" data-search="दो मछलियाँ और मेंढक classic-the-two-fish-and-the-frog">
   <a class="card-art" href="stories/classic-the-two-fish-and-the-frog.html" aria-label="दो मछलियाँ और मेंढक">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-two-fish-and-the-frog/scene-01-cover.webp" alt="दो मछलियाँ और मेंढक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8393,7 +8637,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A5%8B%20%E0%A4%AE%E0%A4%9B%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-two-fish-and-the-frog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="दो मछलियाँ और मेंढक classic-the-two-fishes-and-the-frog">
+</article>
+<article class="story-card" data-search="दो मछलियाँ और मेंढक classic-the-two-fishes-and-the-frog">
   <a class="card-art" href="stories/classic-the-two-fishes-and-the-frog.html" aria-label="दो मछलियाँ और मेंढक">
     <span class="fallback" aria-hidden="true">🐟</span>
     <img src="book/colorful-illustrations/classic-the-two-fishes-and-the-frog/scene-01-cover.webp" alt="दो मछलियाँ और मेंढक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8405,7 +8650,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A5%8B%20%E0%A4%AE%E0%A4%9B%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-two-fishes-and-the-frog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="दो मेंढक classic-the-two-frogs">
+</article>
+<article class="story-card" data-search="दो मेंढक classic-the-two-frogs">
   <a class="card-art" href="stories/classic-the-two-frogs.html" aria-label="दो मेंढक">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-two-frogs/scene-01-cover.webp" alt="दो मेंढक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8417,7 +8663,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A5%8B%20%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-two-frogs.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="दो यात्री और चिनार का पेड़ classic-the-travellers-and-the-plane-tree">
+</article>
+<article class="story-card" data-search="दो यात्री और चिनार का पेड़ classic-the-travellers-and-the-plane-tree">
   <a class="card-art" href="stories/classic-the-travellers-and-the-plane-tree.html" aria-label="दो यात्री और चिनार का पेड़">
     <span class="fallback" aria-hidden="true">🌳</span>
     <img src="book/colorful-illustrations/classic-the-travellers-and-the-plane-tree/scene-01-cover.webp" alt="दो यात्री और चिनार का पेड़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8429,7 +8676,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A5%8B%20%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BF%E0%A4%A8%E0%A4%BE%E0%A4%B0%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-travellers-and-the-plane-tree.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="दो सिर वाला पक्षी classic-the-two-headed-bird">
+</article>
+<article class="story-card" data-search="दो सिर वाला पक्षी classic-the-two-headed-bird">
   <a class="card-art" href="stories/classic-the-two-headed-bird.html" aria-label="दो सिर वाला पक्षी">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-two-headed-bird/scene-01-cover.webp" alt="दो सिर वाला पक्षी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8441,7 +8689,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A6%E0%A5%8B%20%E0%A4%B8%E0%A4%BF%E0%A4%B0%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%AA%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-two-headed-bird.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="धैर्यवान भैंसा classic-the-patient-buffalo">
+</article>
+<article class="story-card" data-search="धैर्यवान भैंसा classic-the-patient-buffalo">
   <a class="card-art" href="stories/classic-the-patient-buffalo.html" aria-label="धैर्यवान भैंसा">
     <span class="fallback" aria-hidden="true">🐃</span>
     <img src="book/colorful-illustrations/classic-the-patient-buffalo/scene-01-cover.webp" alt="धैर्यवान भैंसा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8453,7 +8702,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A7%E0%A5%88%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E0%A4%AD%E0%A5%88%E0%A4%82%E0%A4%B8%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-patient-buffalo.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="धोबी और गधा classic-the-washerman-and-the-donkey">
+</article>
+<article class="story-card" data-search="धोबी और गधा classic-the-washerman-and-the-donkey">
   <a class="card-art" href="stories/classic-the-washerman-and-the-donkey.html" aria-label="धोबी और गधा">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-the-washerman-and-the-donkey/scene-01-cover.webp" alt="धोबी और गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8465,7 +8715,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A7%E0%A5%8B%E0%A4%AC%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-washerman-and-the-donkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नन्हा बहादुर दर्ज़ी classic-the-brave-little-tailor">
+</article>
+<article class="story-card" data-search="नन्हा बहादुर दर्ज़ी classic-the-brave-little-tailor">
   <a class="card-art" href="stories/classic-the-brave-little-tailor.html" aria-label="नन्हा बहादुर दर्ज़ी">
     <span class="fallback" aria-hidden="true">🧵</span>
     <img src="book/colorful-illustrations/classic-the-brave-little-tailor/scene-01-cover.webp" alt="नन्हा बहादुर दर्ज़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8477,7 +8728,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%A8%E0%A5%8D%E0%A4%B9%E0%A4%BE%20%E0%A4%AC%E0%A4%B9%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%B0%20%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-brave-little-tailor.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नन्ही चूही कन्या classic-the-little-mouse-maiden">
+</article>
+<article class="story-card" data-search="नन्ही चूही कन्या classic-the-little-mouse-maiden">
   <a class="card-art" href="stories/classic-the-little-mouse-maiden.html" aria-label="नन्ही चूही कन्या">
     <span class="fallback" aria-hidden="true">🐭</span>
     <img src="book/colorful-illustrations/classic-the-little-mouse-maiden/scene-01-cover.webp" alt="नन्ही चूही कन्या — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8489,7 +8741,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%A8%E0%A5%8D%E0%A4%B9%E0%A5%80%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A5%80%20%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-little-mouse-maiden.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नन्ही लार्क classic-the-little-lark">
+</article>
+<article class="story-card" data-search="नन्ही लार्क classic-the-little-lark">
   <a class="card-art" href="stories/classic-the-little-lark.html" aria-label="नन्ही लार्क">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-little-lark/scene-01-cover.webp" alt="नन्ही लार्क — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8501,7 +8754,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%A8%E0%A5%8D%E0%A4%B9%E0%A5%80%20%E0%A4%B2%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-little-lark.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नमक की बोरी वाला गधा classic-the-donkey-and-the-load-of-salt">
+</article>
+<article class="story-card" data-search="नमक की बोरी वाला गधा classic-the-donkey-and-the-load-of-salt">
   <a class="card-art" href="stories/classic-the-donkey-and-the-load-of-salt.html" aria-label="नमक की बोरी वाला गधा">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-the-donkey-and-the-load-of-salt/scene-01-cover.webp" alt="नमक की बोरी वाला गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8513,7 +8767,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%AE%E0%A4%95%20%E0%A4%95%E0%A5%80%20%E0%A4%AC%E0%A5%8B%E0%A4%B0%E0%A5%80%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-donkey-and-the-load-of-salt.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और अंजीर classic-nasruddin-and-the-figs">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और अंजीर classic-nasruddin-and-the-figs">
   <a class="card-art" href="stories/classic-nasruddin-and-the-figs.html" aria-label="नसरुद्दीन और अंजीर">
     <span class="fallback" aria-hidden="true">🧺</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-figs/scene-01-cover.webp" alt="नसरुद्दीन और अंजीर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8525,7 +8780,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%85%E0%A4%82%E0%A4%9C%E0%A5%80%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-figs.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और अंडा classic-nasruddin-and-the-egg">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और अंडा classic-nasruddin-and-the-egg">
   <a class="card-art" href="stories/classic-nasruddin-and-the-egg.html" aria-label="नसरुद्दीन और अंडा">
     <span class="fallback" aria-hidden="true">🥚</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-egg/scene-01-cover.webp" alt="नसरुद्दीन और अंडा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8537,7 +8793,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%85%E0%A4%82%E0%A4%A1%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-egg.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और अनार classic-nasruddin-and-the-pomegranate">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और अनार classic-nasruddin-and-the-pomegranate">
   <a class="card-art" href="stories/classic-nasruddin-and-the-pomegranate.html" aria-label="नसरुद्दीन और अनार">
     <span class="fallback" aria-hidden="true">🍎</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-pomegranate/scene-01-cover.webp" alt="नसरुद्दीन और अनार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8549,7 +8806,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%85%E0%A4%A8%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-pomegranate.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और आईना classic-nasruddin-and-the-mirror">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और आईना classic-nasruddin-and-the-mirror">
   <a class="card-art" href="stories/classic-nasruddin-and-the-mirror.html" aria-label="नसरुद्दीन और आईना">
     <span class="fallback" aria-hidden="true">🪞</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-mirror/scene-01-cover.webp" alt="नसरुद्दीन और आईना — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8561,7 +8819,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%88%E0%A4%A8%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-mirror.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और उधार की सीढ़ी classic-nasruddin-and-the-borrowed-ladder">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और उधार की सीढ़ी classic-nasruddin-and-the-borrowed-ladder">
   <a class="card-art" href="stories/classic-nasruddin-and-the-borrowed-ladder.html" aria-label="नसरुद्दीन और उधार की सीढ़ी">
     <span class="fallback" aria-hidden="true">🪜</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-borrowed-ladder/scene-01-cover.webp" alt="नसरुद्दीन और उधार की सीढ़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8573,7 +8832,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%A7%E0%A4%BE%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%B8%E0%A5%80%E0%A4%A2%E0%A4%BC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-borrowed-ladder.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और उधार लिया हुआ गधा classic-nasruddin-and-the-borrowed-donkey">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और उधार लिया हुआ गधा classic-nasruddin-and-the-borrowed-donkey">
   <a class="card-art" href="stories/classic-nasruddin-and-the-borrowed-donkey.html" aria-label="नसरुद्दीन और उधार लिया हुआ गधा">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-borrowed-donkey/scene-01-cover.webp" alt="नसरुद्दीन और उधार लिया हुआ गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8585,7 +8845,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%A7%E0%A4%BE%E0%A4%B0%20%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A5%81%E0%A4%86%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-borrowed-donkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और उनका कोट classic-nasruddin-and-his-coat">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और उनका कोट classic-nasruddin-and-his-coat">
   <a class="card-art" href="stories/classic-nasruddin-and-his-coat.html" aria-label="नसरुद्दीन और उनका कोट">
     <span class="fallback" aria-hidden="true">🧥</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-his-coat/scene-01-cover.webp" alt="नसरुद्दीन और उनका कोट — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8597,7 +8858,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%A8%E0%A4%95%E0%A4%BE%20%E0%A4%95%E0%A5%8B%E0%A4%9F%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-his-coat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और उसका गधा गोलू classic-nasruddin-sells-his-donkey">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और उसका गधा गोलू classic-nasruddin-sells-his-donkey">
   <a class="card-art" href="stories/classic-nasruddin-sells-his-donkey.html" aria-label="नसरुद्दीन और उसका गधा गोलू">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-nasruddin-sells-his-donkey/scene-01-cover.webp" alt="नसरुद्दीन और उसका गधा गोलू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8609,7 +8871,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A4%BE%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E0%A4%97%E0%A5%8B%E0%A4%B2%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-sells-his-donkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और कद्दू classic-nasruddin-and-the-pumpkin">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और कद्दू classic-nasruddin-and-the-pumpkin">
   <a class="card-art" href="stories/classic-nasruddin-and-the-pumpkin.html" aria-label="नसरुद्दीन और कद्दू">
     <span class="fallback" aria-hidden="true">🎃</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-pumpkin/scene-01-cover.webp" alt="नसरुद्दीन और कद्दू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8621,7 +8884,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-pumpkin.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और कोट classic-nasruddin-and-the-coat">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और कोट classic-nasruddin-and-the-coat">
   <a class="card-art" href="stories/classic-nasruddin-and-the-coat.html" aria-label="नसरुद्दीन और कोट">
     <span class="fallback" aria-hidden="true">🧥</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-coat/scene-01-cover.webp" alt="नसरुद्दीन और कोट — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8633,7 +8897,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8B%E0%A4%9F%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-coat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और खोई हुई अँगूठी classic-nasruddin-and-the-lost-ring">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और खोई हुई अँगूठी classic-nasruddin-and-the-lost-ring">
   <a class="card-art" href="stories/classic-nasruddin-and-the-lost-ring.html" aria-label="नसरुद्दीन और खोई हुई अँगूठी">
     <span class="fallback" aria-hidden="true">💍</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-lost-ring/scene-01-cover.webp" alt="नसरुद्दीन और खोई हुई अँगूठी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8645,7 +8910,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A5%8B%E0%A4%88%20%E0%A4%B9%E0%A5%81%E0%A4%88%20%E0%A4%85%E0%A4%81%E0%A4%97%E0%A5%82%E0%A4%A0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-lost-ring.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और खोया हुआ गधा classic-nasruddin-and-the-lost-donkey">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और खोया हुआ गधा classic-nasruddin-and-the-lost-donkey">
   <a class="card-art" href="stories/classic-nasruddin-and-the-lost-donkey.html" aria-label="नसरुद्दीन और खोया हुआ गधा">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-lost-donkey/scene-01-cover.webp" alt="नसरुद्दीन और खोया हुआ गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8657,7 +8923,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A5%8B%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A5%81%E0%A4%86%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-lost-donkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और गधों की गिनती classic-nasruddin-counts-the-donkeys">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और गधों की गिनती classic-nasruddin-counts-the-donkeys">
   <a class="card-art" href="stories/classic-nasruddin-counts-the-donkeys.html" aria-label="नसरुद्दीन और गधों की गिनती">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-nasruddin-counts-the-donkeys/scene-01-cover.webp" alt="नसरुद्दीन और गधों की गिनती — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8669,7 +8936,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A4%A7%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%97%E0%A4%BF%E0%A4%A8%E0%A4%A4%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-counts-the-donkeys.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और गूँज classic-nasruddin-and-the-echo">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और गूँज classic-nasruddin-and-the-echo">
   <a class="card-art" href="stories/classic-nasruddin-and-the-echo.html" aria-label="नसरुद्दीन और गूँज">
     <span class="fallback" aria-hidden="true">🔊</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-echo/scene-01-cover.webp" alt="नसरुद्दीन और गूँज — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8681,7 +8949,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A5%82%E0%A4%81%E0%A4%9C%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-echo.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और चाँद classic-nasruddin-and-the-moon">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और चाँद classic-nasruddin-and-the-moon">
   <a class="card-art" href="stories/classic-nasruddin-and-the-moon.html" aria-label="नसरुद्दीन और चाँद">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-moon/scene-01-cover.webp" alt="नसरुद्दीन और चाँद — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8693,7 +8962,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-moon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और चाय की केतली classic-nasruddin-and-the-teapot">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और चाय की केतली classic-nasruddin-and-the-teapot">
   <a class="card-art" href="stories/classic-nasruddin-and-the-teapot.html" aria-label="नसरुद्दीन और चाय की केतली">
     <span class="fallback" aria-hidden="true">🫖</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-teapot/scene-01-cover.webp" alt="नसरुद्दीन और चाय की केतली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8705,7 +8975,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BE%E0%A4%AF%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A5%87%E0%A4%A4%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-teapot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और चोर classic-nasruddin-and-the-thief">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और चोर classic-nasruddin-and-the-thief">
   <a class="card-art" href="stories/classic-nasruddin-and-the-thief.html" aria-label="नसरुद्दीन और चोर">
     <span class="fallback" aria-hidden="true">🦹</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-thief/scene-01-cover.webp" alt="नसरुद्दीन और चोर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8717,7 +8988,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%8B%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-thief.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और छाता classic-nasruddin-and-the-umbrella">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और छाता classic-nasruddin-and-the-umbrella">
   <a class="card-art" href="stories/classic-nasruddin-and-the-umbrella.html" aria-label="नसरुद्दीन और छाता">
     <span class="fallback" aria-hidden="true">☂️</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-umbrella/scene-01-cover.webp" alt="नसरुद्दीन और छाता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8729,7 +9001,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-umbrella.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और छोटी हांडी classic-nasruddin-and-the-little-pot">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और छोटी हांडी classic-nasruddin-and-the-little-pot">
   <a class="card-art" href="stories/classic-nasruddin-and-the-little-pot.html" aria-label="नसरुद्दीन और छोटी हांडी">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-little-pot/scene-01-cover.webp" alt="नसरुद्दीन और छोटी हांडी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8741,7 +9014,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%B9%E0%A4%BE%E0%A4%82%E0%A4%A1%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-little-pot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और तरबूज़ classic-nasruddin-and-the-watermelon">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और तरबूज़ classic-nasruddin-and-the-watermelon">
   <a class="card-art" href="stories/classic-nasruddin-and-the-watermelon.html" aria-label="नसरुद्दीन और तरबूज़">
     <span class="fallback" aria-hidden="true">🍉</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-watermelon/scene-01-cover.webp" alt="नसरुद्दीन और तरबूज़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8753,7 +9027,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%A4%E0%A4%B0%E0%A4%AC%E0%A5%82%E0%A4%9C%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-watermelon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और तारे classic-nasruddin-and-the-stars">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और तारे classic-nasruddin-and-the-stars">
   <a class="card-art" href="stories/classic-nasruddin-and-the-stars.html" aria-label="नसरुद्दीन और तारे">
     <span class="fallback" aria-hidden="true">⭐</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-stars/scene-01-cover.webp" alt="नसरुद्दीन और तारे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8765,7 +9040,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-stars.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और तीर classic-nasruddin-and-the-arrow">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और तीर classic-nasruddin-and-the-arrow">
   <a class="card-art" href="stories/classic-nasruddin-and-the-arrow.html" aria-label="नसरुद्दीन और तीर">
     <span class="fallback" aria-hidden="true">🏹</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-arrow/scene-01-cover.webp" alt="नसरुद्दीन और तीर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8777,7 +9053,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%A4%E0%A5%80%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-arrow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और दही की झील classic-nasruddin-and-the-lake-of-yogurt">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और दही की झील classic-nasruddin-and-the-lake-of-yogurt">
   <a class="card-art" href="stories/classic-nasruddin-and-the-lake-of-yogurt.html" aria-label="नसरुद्दीन और दही की झील">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-lake-of-yogurt/scene-01-cover.webp" alt="नसरुद्दीन और दही की झील — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8789,7 +9066,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A4%B9%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%9D%E0%A5%80%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-lake-of-yogurt.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और दावत का कोट classic-nasruddin-and-the-feast-coat">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और दावत का कोट classic-nasruddin-and-the-feast-coat">
   <a class="card-art" href="stories/classic-nasruddin-and-the-feast-coat.html" aria-label="नसरुद्दीन और दावत का कोट">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-feast-coat/scene-01-cover.webp" alt="नसरुद्दीन और दावत का कोट — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8801,7 +9079,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%A4%20%E0%A4%95%E0%A4%BE%20%E0%A4%95%E0%A5%8B%E0%A4%9F%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-feast-coat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और दो सिक्के classic-nasruddin-and-the-two-coins">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और दो सिक्के classic-nasruddin-and-the-two-coins">
   <a class="card-art" href="stories/classic-nasruddin-and-the-two-coins.html" aria-label="नसरुद्दीन और दो सिक्के">
     <span class="fallback" aria-hidden="true">🪙</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-two-coins/scene-01-cover.webp" alt="नसरुद्दीन और दो सिक्के — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8813,7 +9092,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%8B%20%E0%A4%B8%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-two-coins.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और नाव classic-nasruddin-and-the-boat">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और नाव classic-nasruddin-and-the-boat">
   <a class="card-art" href="stories/classic-nasruddin-and-the-boat.html" aria-label="नसरुद्दीन और नाव">
     <span class="fallback" aria-hidden="true">⛵</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-boat/scene-01-cover.webp" alt="नसरुद्दीन और नाव — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8825,7 +9105,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A4%BE%E0%A4%B5%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-boat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और बकरी classic-nasruddin-and-the-goat">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और बकरी classic-nasruddin-and-the-goat">
   <a class="card-art" href="stories/classic-nasruddin-and-the-goat.html" aria-label="नसरुद्दीन और बकरी">
     <span class="fallback" aria-hidden="true">🐐</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-goat/scene-01-cover.webp" alt="नसरुद्दीन और बकरी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8837,7 +9118,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%95%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-goat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और बगीचा classic-nasruddin-and-the-garden">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और बगीचा classic-nasruddin-and-the-garden">
   <a class="card-art" href="stories/classic-nasruddin-and-the-garden.html" aria-label="नसरुद्दीन और बगीचा">
     <span class="fallback" aria-hidden="true">🌻</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-garden/scene-01-cover.webp" alt="नसरुद्दीन और बगीचा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8849,7 +9131,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%97%E0%A5%80%E0%A4%9A%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-garden.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और बाघ classic-nasruddin-and-the-tiger">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और बाघ classic-nasruddin-and-the-tiger">
   <a class="card-art" href="stories/classic-nasruddin-and-the-tiger.html" aria-label="नसरुद्दीन और बाघ">
     <span class="fallback" aria-hidden="true">🐯</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-tiger/scene-01-cover.webp" alt="नसरुद्दीन और बाघ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8861,7 +9144,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BE%E0%A4%98%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-tiger.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और बारिश classic-nasruddin-and-the-rain">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और बारिश classic-nasruddin-and-the-rain">
   <a class="card-art" href="stories/classic-nasruddin-and-the-rain.html" aria-label="नसरुद्दीन और बारिश">
     <span class="fallback" aria-hidden="true">🌧️</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-rain/scene-01-cover.webp" alt="नसरुद्दीन और बारिश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8873,7 +9157,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-rain.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और बिल्ली classic-nasruddin-and-the-cat">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और बिल्ली classic-nasruddin-and-the-cat">
   <a class="card-art" href="stories/classic-nasruddin-and-the-cat.html" aria-label="नसरुद्दीन और बिल्ली">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-cat/scene-01-cover.webp" alt="नसरुद्दीन और बिल्ली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8885,7 +9170,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-cat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और बुलबुल classic-nasruddin-and-the-nightingale">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और बुलबुल classic-nasruddin-and-the-nightingale">
   <a class="card-art" href="stories/classic-nasruddin-and-the-nightingale.html" aria-label="नसरुद्दीन और बुलबुल">
     <span class="fallback" aria-hidden="true">🎵</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-nightingale/scene-01-cover.webp" alt="नसरुद्दीन और बुलबुल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8897,7 +9183,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%81%E0%A4%B2%E0%A4%AC%E0%A5%81%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-nightingale.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और भूखी बिल्ली classic-nasruddin-and-the-hungry-cat">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और भूखी बिल्ली classic-nasruddin-and-the-hungry-cat">
   <a class="card-art" href="stories/classic-nasruddin-and-the-hungry-cat.html" aria-label="नसरुद्दीन और भूखी बिल्ली">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-hungry-cat/scene-01-cover.webp" alt="नसरुद्दीन और भूखी बिल्ली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8909,7 +9196,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%AD%E0%A5%82%E0%A4%96%E0%A5%80%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-hungry-cat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और मोमबत्ती classic-nasruddin-and-the-candle">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और मोमबत्ती classic-nasruddin-and-the-candle">
   <a class="card-art" href="stories/classic-nasruddin-and-the-candle.html" aria-label="नसरुद्दीन और मोमबत्ती">
     <span class="fallback" aria-hidden="true">🕯️</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-candle/scene-01-cover.webp" alt="नसरुद्दीन और मोमबत्ती — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8921,7 +9209,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A5%8B%E0%A4%AE%E0%A4%AC%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-candle.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और रोटी classic-nasruddin-and-the-bread">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और रोटी classic-nasruddin-and-the-bread">
   <a class="card-art" href="stories/classic-nasruddin-and-the-bread.html" aria-label="नसरुद्दीन और रोटी">
     <span class="fallback" aria-hidden="true">🍞</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-bread/scene-01-cover.webp" alt="नसरुद्दीन और रोटी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8933,7 +9222,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-bread.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और लालटेन classic-nasruddin-and-the-lamp">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और लालटेन classic-nasruddin-and-the-lamp">
   <a class="card-art" href="stories/classic-nasruddin-and-the-lamp.html" aria-label="नसरुद्दीन और लालटेन">
     <span class="fallback" aria-hidden="true">🪔</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-lamp/scene-01-cover.webp" alt="नसरुद्दीन और लालटेन — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8945,7 +9235,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A4%BE%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-lamp.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और शहद का घड़ा classic-nasruddin-and-the-pot-of-honey">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और शहद का घड़ा classic-nasruddin-and-the-pot-of-honey">
   <a class="card-art" href="stories/classic-nasruddin-and-the-pot-of-honey.html" aria-label="नसरुद्दीन और शहद का घड़ा">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-pot-of-honey/scene-01-cover.webp" alt="नसरुद्दीन और शहद का घड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8957,7 +9248,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A4%B9%E0%A4%A6%20%E0%A4%95%E0%A4%BE%20%E0%A4%98%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-pot-of-honey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और सीटी classic-nasruddin-and-the-whistle">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और सीटी classic-nasruddin-and-the-whistle">
   <a class="card-art" href="stories/classic-nasruddin-and-the-whistle.html" aria-label="नसरुद्दीन और सीटी">
     <span class="fallback" aria-hidden="true">🎵</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-whistle/scene-01-cover.webp" alt="नसरुद्दीन और सीटी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8969,7 +9261,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%80%E0%A4%9F%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-whistle.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और सूप classic-nasruddin-and-the-soup">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और सूप classic-nasruddin-and-the-soup">
   <a class="card-art" href="stories/classic-nasruddin-and-the-soup.html" aria-label="नसरुद्दीन और सूप">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-soup/scene-01-cover.webp" alt="नसरुद्दीन और सूप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8981,7 +9274,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%82%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-soup.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और सूप की खुशबू classic-nasruddin-and-the-smell-of-soup">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और सूप की खुशबू classic-nasruddin-and-the-smell-of-soup">
   <a class="card-art" href="stories/classic-nasruddin-and-the-smell-of-soup.html" aria-label="नसरुद्दीन और सूप की खुशबू">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-smell-of-soup/scene-01-cover.webp" alt="नसरुद्दीन और सूप की खुशबू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -8993,7 +9287,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%82%E0%A4%AA%20%E0%A4%95%E0%A5%80%20%E0%A4%96%E0%A5%81%E0%A4%B6%E0%A4%AC%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-smell-of-soup.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन और हाँडी classic-nasruddin-and-the-pot">
+</article>
+<article class="story-card" data-search="नसरुद्दीन और हाँडी classic-nasruddin-and-the-pot">
   <a class="card-art" href="stories/classic-nasruddin-and-the-pot.html" aria-label="नसरुद्दीन और हाँडी">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-pot/scene-01-cover.webp" alt="नसरुद्दीन और हाँडी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9005,7 +9300,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%81%E0%A4%A1%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-pot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन ने अपना घर बेचा classic-nasruddin-sells-his-house">
+</article>
+<article class="story-card" data-search="नसरुद्दीन ने अपना घर बेचा classic-nasruddin-sells-his-house">
   <a class="card-art" href="stories/classic-nasruddin-sells-his-house.html" aria-label="नसरुद्दीन ने अपना घर बेचा">
     <span class="fallback" aria-hidden="true">🏠</span>
     <img src="book/colorful-illustrations/classic-nasruddin-sells-his-house/scene-01-cover.webp" alt="नसरुद्दीन ने अपना घर बेचा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9017,7 +9313,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%A8%E0%A5%87%20%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A4%BE%20%E0%A4%98%E0%A4%B0%20%E0%A4%AC%E0%A5%87%E0%A4%9A%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-sells-his-house.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसरुद्दीन ने सिक्का बोया classic-nasruddin-plants-a-coin">
+</article>
+<article class="story-card" data-search="नसरुद्दीन ने सिक्का बोया classic-nasruddin-plants-a-coin">
   <a class="card-art" href="stories/classic-nasruddin-plants-a-coin.html" aria-label="नसरुद्दीन ने सिक्का बोया">
     <span class="fallback" aria-hidden="true">🪙</span>
     <img src="book/colorful-illustrations/classic-nasruddin-plants-a-coin/scene-01-cover.webp" alt="नसरुद्दीन ने सिक्का बोया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9029,7 +9326,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%A8%E0%A5%87%20%E0%A4%B8%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A4%BE%20%E0%A4%AC%E0%A5%8B%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-plants-a-coin.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसीरुद्दीन और खोई हुई चाबी classic-nasruddin-and-the-lost-key">
+</article>
+<article class="story-card" data-search="नसीरुद्दीन और खोई हुई चाबी classic-nasruddin-and-the-lost-key">
   <a class="card-art" href="stories/classic-nasruddin-and-the-lost-key.html" aria-label="नसीरुद्दीन और खोई हुई चाबी">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-lost-key/scene-01-cover.webp" alt="नसीरुद्दीन और खोई हुई चाबी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9041,7 +9339,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A5%80%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A5%8B%E0%A4%88%20%E0%A4%B9%E0%A5%81%E0%A4%88%20%E0%A4%9A%E0%A4%BE%E0%A4%AC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-lost-key.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसीरुद्दीन और दीवार की कील classic-nasruddin-and-the-nail-in-the-wall">
+</article>
+<article class="story-card" data-search="नसीरुद्दीन और दीवार की कील classic-nasruddin-and-the-nail-in-the-wall">
   <a class="card-art" href="stories/classic-nasruddin-and-the-nail-in-the-wall.html" aria-label="नसीरुद्दीन और दीवार की कील">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-nail-in-the-wall/scene-01-cover.webp" alt="नसीरुद्दीन और दीवार की कील — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9053,7 +9352,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A5%80%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%80%E0%A4%B5%E0%A4%BE%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A5%80%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-nail-in-the-wall.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसीरुद्दीन और पगड़ी classic-nasruddin-and-the-turban">
+</article>
+<article class="story-card" data-search="नसीरुद्दीन और पगड़ी classic-nasruddin-and-the-turban">
   <a class="card-art" href="stories/classic-nasruddin-and-the-turban.html" aria-label="नसीरुद्दीन और पगड़ी">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-turban/scene-01-cover.webp" alt="नसीरुद्दीन और पगड़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9065,7 +9365,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A5%80%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%AA%E0%A4%97%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-turban.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसीरुद्दीन और सूप की खुशबू classic-nasruddin-and-the-soup-smell">
+</article>
+<article class="story-card" data-search="नसीरुद्दीन और सूप की खुशबू classic-nasruddin-and-the-soup-smell">
   <a class="card-art" href="stories/classic-nasruddin-and-the-soup-smell.html" aria-label="नसीरुद्दीन और सूप की खुशबू">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-soup-smell/scene-01-cover.webp" alt="नसीरुद्दीन और सूप की खुशबू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9077,7 +9378,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A5%80%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%82%E0%A4%AA%20%E0%A4%95%E0%A5%80%20%E0%A4%96%E0%A5%81%E0%A4%B6%E0%A4%AC%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-soup-smell.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसीरुद्दीन का गधा खो गया classic-nasruddin-looks-for-his-donkey">
+</article>
+<article class="story-card" data-search="नसीरुद्दीन का गधा खो गया classic-nasruddin-looks-for-his-donkey">
   <a class="card-art" href="stories/classic-nasruddin-looks-for-his-donkey.html" aria-label="नसीरुद्दीन का गधा खो गया">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-nasruddin-looks-for-his-donkey/scene-01-cover.webp" alt="नसीरुद्दीन का गधा खो गया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9089,7 +9391,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A5%80%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%95%E0%A4%BE%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E0%A4%96%E0%A5%8B%20%E0%A4%97%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-looks-for-his-donkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसीरुद्दीन की उल्टी सवारी classic-nasruddin-rides-his-donkey-backwards">
+</article>
+<article class="story-card" data-search="नसीरुद्दीन की उल्टी सवारी classic-nasruddin-rides-his-donkey-backwards">
   <a class="card-art" href="stories/classic-nasruddin-rides-his-donkey-backwards.html" aria-label="नसीरुद्दीन की उल्टी सवारी">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-nasruddin-rides-his-donkey-backwards/scene-01-cover.webp" alt="नसीरुद्दीन की उल्टी सवारी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9101,7 +9404,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A5%80%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%95%E0%A5%80%20%E0%A4%89%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%20%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-rides-his-donkey-backwards.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसीरुद्दीन की मस्जिद वाली बात classic-nasruddin-and-the-sermon">
+</article>
+<article class="story-card" data-search="नसीरुद्दीन की मस्जिद वाली बात classic-nasruddin-and-the-sermon">
   <a class="card-art" href="stories/classic-nasruddin-and-the-sermon.html" aria-label="नसीरुद्दीन की मस्जिद वाली बात">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-sermon/scene-01-cover.webp" alt="नसीरुद्दीन की मस्जिद वाली बात — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9113,7 +9417,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A5%80%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%95%E0%A5%80%20%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%9C%E0%A4%BF%E0%A4%A6%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%AC%E0%A4%BE%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-sermon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नसीरुद्दीन ने अपने गधे को बोलना सिखाया classic-nasruddin-teaches-his-donkey-to-talk">
+</article>
+<article class="story-card" data-search="नसीरुद्दीन ने अपने गधे को बोलना सिखाया classic-nasruddin-teaches-his-donkey-to-talk">
   <a class="card-art" href="stories/classic-nasruddin-teaches-his-donkey-to-talk.html" aria-label="नसीरुद्दीन ने अपने गधे को बोलना सिखाया">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-nasruddin-teaches-his-donkey-to-talk/scene-01-cover.webp" alt="नसीरुद्दीन ने अपने गधे को बोलना सिखाया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9125,7 +9430,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A5%80%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%A8%E0%A5%87%20%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%87%20%E0%A4%97%E0%A4%A7%E0%A5%87%20%E0%A4%95%E0%A5%8B%20%E0%A4%AC%E0%A5%8B%E0%A4%B2%E0%A4%A8%E0%A4%BE%20%E0%A4%B8%E0%A4%BF%E0%A4%96%E0%A4%BE%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-teaches-his-donkey-to-talk.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नस्रुद्दीन और सूप का सूप classic-nasruddin-and-the-soup-of-the-soup">
+</article>
+<article class="story-card" data-search="नस्रुद्दीन और सूप का सूप classic-nasruddin-and-the-soup-of-the-soup">
   <a class="card-art" href="stories/classic-nasruddin-and-the-soup-of-the-soup.html" aria-label="नस्रुद्दीन और सूप का सूप">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-soup-of-the-soup/scene-01-cover.webp" alt="नस्रुद्दीन और सूप का सूप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9137,7 +9443,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%82%E0%A4%AA%20%E0%A4%95%E0%A4%BE%20%E0%A4%B8%E0%A5%82%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-soup-of-the-soup.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नाचती केतली classic-the-dancing-kettle">
+</article>
+<article class="story-card" data-search="नाचती केतली classic-the-dancing-kettle">
   <a class="card-art" href="stories/classic-the-dancing-kettle.html" aria-label="नाचती केतली">
     <span class="fallback" aria-hidden="true">🫖</span>
     <img src="book/colorful-illustrations/classic-the-dancing-kettle/scene-01-cover.webp" alt="नाचती केतली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9149,7 +9456,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%BE%E0%A4%9A%E0%A4%A4%E0%A5%80%20%E0%A4%95%E0%A5%87%E0%A4%A4%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dancing-kettle.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नानी-जी का खाली मटका classic-the-old-woman-and-the-wine-jar">
+</article>
+<article class="story-card" data-search="नानी-जी का खाली मटका classic-the-old-woman-and-the-wine-jar">
   <a class="card-art" href="stories/classic-the-old-woman-and-the-wine-jar.html" aria-label="नानी-जी का खाली मटका">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-old-woman-and-the-wine-jar/scene-01-cover.webp" alt="नानी-जी का खाली मटका — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9161,7 +9469,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%80-%E0%A4%9C%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%96%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%AE%E0%A4%9F%E0%A4%95%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-old-woman-and-the-wine-jar.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="नीली रोशनी classic-the-blue-light">
+</article>
+<article class="story-card" data-search="नीली रोशनी classic-the-blue-light">
   <a class="card-art" href="stories/classic-the-blue-light.html" aria-label="नीली रोशनी">
     <span class="fallback" aria-hidden="true">💡</span>
     <img src="book/colorful-illustrations/classic-the-blue-light/scene-01-cover.webp" alt="नीली रोशनी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9173,7 +9482,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%A8%E0%A5%80%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A5%8B%E0%A4%B6%E0%A4%A8%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-blue-light.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="पंडित जी का सपना classic-the-brahmins-dream">
+</article>
+<article class="story-card" data-search="पंडित जी का सपना classic-the-brahmins-dream">
   <a class="card-art" href="stories/classic-the-brahmins-dream.html" aria-label="पंडित जी का सपना">
     <span class="fallback" aria-hidden="true">💭</span>
     <img src="book/colorful-illustrations/classic-the-brahmins-dream/scene-01-cover.webp" alt="पंडित जी का सपना — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9185,7 +9495,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AA%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%A4%20%E0%A4%9C%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-brahmins-dream.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="पक्षियों का राजा classic-the-king-of-the-birds">
+</article>
+<article class="story-card" data-search="पक्षियों का राजा classic-the-king-of-the-birds">
   <a class="card-art" href="stories/classic-the-king-of-the-birds.html" aria-label="पक्षियों का राजा">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-king-of-the-birds/scene-01-cover.webp" alt="पक्षियों का राजा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9197,7 +9508,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AA%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A4%BE%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-king-of-the-birds.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="पत्थर का सूप classic-the-stone-soup">
+</article>
+<article class="story-card" data-search="पत्थर का सूप classic-the-stone-soup">
   <a class="card-art" href="stories/classic-the-stone-soup.html" aria-label="पत्थर का सूप">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-the-stone-soup/scene-01-cover.webp" alt="पत्थर का सूप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9209,7 +9521,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A5%E0%A4%B0%20%E0%A4%95%E0%A4%BE%20%E0%A4%B8%E0%A5%82%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-stone-soup.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="पत्थर का सूप classic-stone-soup">
+</article>
+<article class="story-card" data-search="पत्थर का सूप classic-stone-soup">
   <a class="card-art" href="stories/classic-stone-soup.html" aria-label="पत्थर का सूप">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-stone-soup/scene-01-cover.webp" alt="पत्थर का सूप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9221,7 +9534,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A5%E0%A4%B0%20%E0%A4%95%E0%A4%BE%20%E0%A4%B8%E0%A5%82%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-stone-soup.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="पत्थर तराशने वाला classic-the-stone-cutter">
+</article>
+<article class="story-card" data-search="पत्थर तराशने वाला classic-the-stone-cutter">
   <a class="card-art" href="stories/classic-the-stone-cutter.html" aria-label="पत्थर तराशने वाला">
     <span class="fallback" aria-hidden="true">🪨</span>
     <img src="book/colorful-illustrations/classic-the-stone-cutter/scene-01-cover.webp" alt="पत्थर तराशने वाला — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9233,7 +9547,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A5%E0%A4%B0%20%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%B6%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-stone-cutter.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="पुराना गली वाला लैंप classic-the-old-street-lamp">
+</article>
+<article class="story-card" data-search="पुराना गली वाला लैंप classic-the-old-street-lamp">
   <a class="card-art" href="stories/classic-the-old-street-lamp.html" aria-label="पुराना गली वाला लैंप">
     <span class="fallback" aria-hidden="true">🏮</span>
     <img src="book/colorful-illustrations/classic-the-old-street-lamp/scene-01-cover.webp" alt="पुराना गली वाला लैंप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9245,7 +9560,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%97%E0%A4%B2%E0%A5%80%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%B2%E0%A5%88%E0%A4%82%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-old-street-lamp.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="पेट और हाथ classic-the-belly-and-the-hands">
+</article>
+<article class="story-card" data-search="पेट और हाथ classic-the-belly-and-the-hands">
   <a class="card-art" href="stories/classic-the-belly-and-the-hands.html" aria-label="पेट और हाथ">
     <span class="fallback" aria-hidden="true">👐</span>
     <img src="book/colorful-illustrations/classic-the-belly-and-the-hands/scene-01-cover.webp" alt="पेट और हाथ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9257,7 +9573,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AA%E0%A5%87%E0%A4%9F%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-belly-and-the-hands.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="प्यासा मेंढक टिड्डलिक classic-tiddalik">
+</article>
+<article class="story-card" data-search="प्यासा मेंढक टिड्डलिक classic-tiddalik">
   <a class="card-art" href="stories/classic-tiddalik.html" aria-label="प्यासा मेंढक टिड्डलिक">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-tiddalik/scene-01-cover.webp" alt="प्यासा मेंढक टिड्डलिक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9269,7 +9586,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%BE%20%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E0%A4%9F%E0%A4%BF%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A4%B2%E0%A4%BF%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-tiddalik.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="फुदकी और भालू classic-the-wren-and-the-bear">
+</article>
+<article class="story-card" data-search="फुदकी और भालू classic-the-wren-and-the-bear">
   <a class="card-art" href="stories/classic-the-wren-and-the-bear.html" aria-label="फुदकी और भालू">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-wren-and-the-bear/scene-01-cover.webp" alt="फुदकी और भालू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9281,7 +9599,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AB%E0%A5%81%E0%A4%A6%E0%A4%95%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%AD%E0%A4%BE%E0%A4%B2%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wren-and-the-bear.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और कछुआ classic-the-monkey-and-the-turtle">
+</article>
+<article class="story-card" data-search="बंदर और कछुआ classic-the-monkey-and-the-turtle">
   <a class="card-art" href="stories/classic-the-monkey-and-the-turtle.html" aria-label="बंदर और कछुआ">
     <span class="fallback" aria-hidden="true">🐢</span>
     <img src="book/colorful-illustrations/classic-the-monkey-and-the-turtle/scene-01-cover.webp" alt="बंदर और कछुआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9293,7 +9612,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%9B%E0%A5%81%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-and-the-turtle.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और चश्मा classic-the-monkey-and-the-spectacles">
+</article>
+<article class="story-card" data-search="बंदर और चश्मा classic-the-monkey-and-the-spectacles">
   <a class="card-art" href="stories/classic-the-monkey-and-the-spectacles.html" aria-label="बंदर और चश्मा">
     <span class="fallback" aria-hidden="true">🐒</span>
     <img src="book/colorful-illustrations/classic-the-monkey-and-the-spectacles/scene-01-cover.webp" alt="बंदर और चश्मा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9305,7 +9625,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%B6%E0%A5%8D%E0%A4%AE%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-and-the-spectacles.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और चाँद classic-the-monkeys-and-the-moon">
+</article>
+<article class="story-card" data-search="बंदर और चाँद classic-the-monkeys-and-the-moon">
   <a class="card-art" href="stories/classic-the-monkeys-and-the-moon.html" aria-label="बंदर और चाँद">
     <span class="fallback" aria-hidden="true">🐒</span>
     <img src="book/colorful-illustrations/classic-the-monkeys-and-the-moon/scene-01-cover.webp" alt="बंदर और चाँद — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9317,7 +9638,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkeys-and-the-moon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और जुगनू classic-the-monkeys-and-the-firefly">
+</article>
+<article class="story-card" data-search="बंदर और जुगनू classic-the-monkeys-and-the-firefly">
   <a class="card-art" href="stories/classic-the-monkeys-and-the-firefly.html" aria-label="बंदर और जुगनू">
     <span class="fallback" aria-hidden="true">🐵</span>
     <img src="book/colorful-illustrations/classic-the-monkeys-and-the-firefly/scene-01-cover.webp" alt="बंदर और जुगनू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9329,7 +9651,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A5%81%E0%A4%97%E0%A4%A8%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkeys-and-the-firefly.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और दाल classic-the-monkey-and-the-lentils">
+</article>
+<article class="story-card" data-search="बंदर और दाल classic-the-monkey-and-the-lentils">
   <a class="card-art" href="stories/classic-the-monkey-and-the-lentils.html" aria-label="बंदर और दाल">
     <span class="fallback" aria-hidden="true">🐵</span>
     <img src="book/colorful-illustrations/classic-the-monkey-and-the-lentils/scene-01-cover.webp" alt="बंदर और दाल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9341,7 +9664,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A4%BE%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-and-the-lentils.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और मगरमच्छ classic-the-monkey-and-the-crocodile">
+</article>
+<article class="story-card" data-search="बंदर और मगरमच्छ classic-the-monkey-and-the-crocodile">
   <a class="card-art" href="stories/classic-the-monkey-and-the-crocodile.html" aria-label="बंदर और मगरमच्छ">
     <span class="fallback" aria-hidden="true">🐊</span>
     <img src="book/colorful-illustrations/classic-the-monkey-and-the-crocodile/scene-01-cover.webp" alt="बंदर और मगरमच्छ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9353,7 +9677,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A4%97%E0%A4%B0%E0%A4%AE%E0%A4%9A%E0%A5%8D%E0%A4%9B%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-and-the-crocodile.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और मछुआरा classic-the-monkey-and-the-fisherman">
+</article>
+<article class="story-card" data-search="बंदर और मछुआरा classic-the-monkey-and-the-fisherman">
   <a class="card-art" href="stories/classic-the-monkey-and-the-fisherman.html" aria-label="बंदर और मछुआरा">
     <span class="fallback" aria-hidden="true">🐵</span>
     <img src="book/colorful-illustrations/classic-the-monkey-and-the-fisherman/scene-01-cover.webp" alt="बंदर और मछुआरा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9365,7 +9690,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A4%9B%E0%A5%81%E0%A4%86%E0%A4%B0%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-and-the-fisherman.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और मटर classic-the-monkey-and-the-peas">
+</article>
+<article class="story-card" data-search="बंदर और मटर classic-the-monkey-and-the-peas">
   <a class="card-art" href="stories/classic-the-monkey-and-the-peas.html" aria-label="बंदर और मटर">
     <span class="fallback" aria-hidden="true">🐵</span>
     <img src="book/colorful-illustrations/classic-the-monkey-and-the-peas/scene-01-cover.webp" alt="बंदर और मटर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9377,7 +9703,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A4%9F%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-and-the-peas.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और मटर classic-the-monkey-and-the-pea">
+</article>
+<article class="story-card" data-search="बंदर और मटर classic-the-monkey-and-the-pea">
   <a class="card-art" href="stories/classic-the-monkey-and-the-pea.html" aria-label="बंदर और मटर">
     <span class="fallback" aria-hidden="true">🐵</span>
     <img src="book/colorful-illustrations/classic-the-monkey-and-the-pea/scene-01-cover.webp" alt="बंदर और मटर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9389,7 +9716,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A4%9F%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-and-the-pea.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और माली classic-the-monkey-and-the-gardener">
+</article>
+<article class="story-card" data-search="बंदर और माली classic-the-monkey-and-the-gardener">
   <a class="card-art" href="stories/classic-the-monkey-and-the-gardener.html" aria-label="बंदर और माली">
     <span class="fallback" aria-hidden="true">🐒</span>
     <img src="book/colorful-illustrations/classic-the-monkey-and-the-gardener/scene-01-cover.webp" alt="बंदर और माली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9401,7 +9729,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-and-the-gardener.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और राक्षस classic-the-monkey-and-the-ogre">
+</article>
+<article class="story-card" data-search="बंदर और राक्षस classic-the-monkey-and-the-ogre">
   <a class="card-art" href="stories/classic-the-monkey-and-the-ogre.html" aria-label="बंदर और राक्षस">
     <span class="fallback" aria-hidden="true">🐵</span>
     <img src="book/colorful-illustrations/classic-the-monkey-and-the-ogre/scene-01-cover.webp" alt="बंदर और राक्षस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9413,7 +9742,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B0%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-and-the-ogre.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर और शार्क classic-the-monkey-and-the-shark">
+</article>
+<article class="story-card" data-search="बंदर और शार्क classic-the-monkey-and-the-shark">
   <a class="card-art" href="stories/classic-the-monkey-and-the-shark.html" aria-label="बंदर और शार्क">
     <span class="fallback" aria-hidden="true">🐵</span>
     <img src="book/colorful-illustrations/classic-the-monkey-and-the-shark/scene-01-cover.webp" alt="बंदर और शार्क — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9425,7 +9755,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-and-the-shark.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर का दिल classic-the-monkeys-heart">
+</article>
+<article class="story-card" data-search="बंदर का दिल classic-the-monkeys-heart">
   <a class="card-art" href="stories/classic-the-monkeys-heart.html" aria-label="बंदर का दिल">
     <span class="fallback" aria-hidden="true">🔑</span>
     <img src="book/colorful-illustrations/classic-the-monkeys-heart/scene-01-cover.webp" alt="बंदर का दिल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9437,7 +9768,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%95%E0%A4%BE%20%E0%A4%A6%E0%A4%BF%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkeys-heart.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर राजा classic-the-monkey-king">
+</article>
+<article class="story-card" data-search="बंदर राजा classic-the-monkey-king">
   <a class="card-art" href="stories/classic-the-monkey-king.html" aria-label="बंदर राजा">
     <span class="fallback" aria-hidden="true">🐵</span>
     <img src="book/colorful-illustrations/classic-the-monkey-king/scene-01-cover.webp" alt="बंदर राजा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9449,7 +9781,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-king.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बंदर राजा और आम का पेड़ classic-the-monkey-king-and-the-mango-tree">
+</article>
+<article class="story-card" data-search="बंदर राजा और आम का पेड़ classic-the-monkey-king-and-the-mango-tree">
   <a class="card-art" href="stories/classic-the-monkey-king-and-the-mango-tree.html" aria-label="बंदर राजा और आम का पेड़">
     <span class="fallback" aria-hidden="true">🌳</span>
     <img src="book/colorful-illustrations/classic-the-monkey-king-and-the-mango-tree/scene-01-cover.webp" alt="बंदर राजा और आम का पेड़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9461,7 +9794,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%AE%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-monkey-king-and-the-mango-tree.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बकरा और बेल classic-the-goat-and-the-vine">
+</article>
+<article class="story-card" data-search="बकरा और बेल classic-the-goat-and-the-vine">
   <a class="card-art" href="stories/classic-the-goat-and-the-vine.html" aria-label="बकरा और बेल">
     <span class="fallback" aria-hidden="true">🐐</span>
     <img src="book/colorful-illustrations/classic-the-goat-and-the-vine/scene-01-cover.webp" alt="बकरा और बेल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9473,7 +9807,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%95%E0%A4%B0%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%87%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-goat-and-the-vine.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बगुला और केकड़ा classic-the-stork-and-the-crab">
+</article>
+<article class="story-card" data-search="बगुला और केकड़ा classic-the-stork-and-the-crab">
   <a class="card-art" href="stories/classic-the-stork-and-the-crab.html" aria-label="बगुला और केकड़ा">
     <span class="fallback" aria-hidden="true">🦀</span>
     <img src="book/colorful-illustrations/classic-the-stork-and-the-crab/scene-01-cover.webp" alt="बगुला और केकड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9485,7 +9820,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%87%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-stork-and-the-crab.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बगुला और केकड़ा classic-the-heron-and-the-crab">
+</article>
+<article class="story-card" data-search="बगुला और केकड़ा classic-the-heron-and-the-crab">
   <a class="card-art" href="stories/classic-the-heron-and-the-crab.html" aria-label="बगुला और केकड़ा">
     <span class="fallback" aria-hidden="true">🦀</span>
     <img src="book/colorful-illustrations/classic-the-heron-and-the-crab/scene-01-cover.webp" alt="बगुला और केकड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9497,7 +9833,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%87%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-heron-and-the-crab.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बगुला और नेवला classic-the-heron-and-the-mongoose">
+</article>
+<article class="story-card" data-search="बगुला और नेवला classic-the-heron-and-the-mongoose">
   <a class="card-art" href="stories/classic-the-heron-and-the-mongoose.html" aria-label="बगुला और नेवला">
     <span class="fallback" aria-hidden="true">🦢</span>
     <img src="book/colorful-illustrations/classic-the-heron-and-the-mongoose/scene-01-cover.webp" alt="बगुला और नेवला — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9509,7 +9846,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A5%87%E0%A4%B5%E0%A4%B2%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-heron-and-the-mongoose.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बगुला और मछली classic-the-heron-and-the-fish">
+</article>
+<article class="story-card" data-search="बगुला और मछली classic-the-heron-and-the-fish">
   <a class="card-art" href="stories/classic-the-heron-and-the-fish.html" aria-label="बगुला और मछली">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-heron-and-the-fish/scene-01-cover.webp" alt="बगुला और मछली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9521,7 +9859,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A4%9B%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-heron-and-the-fish.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बटेर और आग classic-the-quail-and-the-fire">
+</article>
+<article class="story-card" data-search="बटेर और आग classic-the-quail-and-the-fire">
   <a class="card-art" href="stories/classic-the-quail-and-the-fire.html" aria-label="बटेर और आग">
     <span class="fallback" aria-hidden="true">🔥</span>
     <img src="book/colorful-illustrations/classic-the-quail-and-the-fire/scene-01-cover.webp" alt="बटेर और आग — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9533,7 +9872,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%9F%E0%A5%87%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%97%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-quail-and-the-fire.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बटेर और बाज़ classic-the-quail-and-the-falcon">
+</article>
+<article class="story-card" data-search="बटेर और बाज़ classic-the-quail-and-the-falcon">
   <a class="card-art" href="stories/classic-the-quail-and-the-falcon.html" aria-label="बटेर और बाज़">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-quail-and-the-falcon/scene-01-cover.webp" alt="बटेर और बाज़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9545,7 +9885,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%9F%E0%A5%87%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-quail-and-the-falcon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बटेर और हाथी classic-the-quail-and-the-elephant">
+</article>
+<article class="story-card" data-search="बटेर और हाथी classic-the-quail-and-the-elephant">
   <a class="card-art" href="stories/classic-the-quail-and-the-elephant.html" aria-label="बटेर और हाथी">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-the-quail-and-the-elephant/scene-01-cover.webp" alt="बटेर और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9557,7 +9898,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%9F%E0%A5%87%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-quail-and-the-elephant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बड़ा पेड़ और सरकंडे classic-the-oak-and-the-reeds">
+</article>
+<article class="story-card" data-search="बड़ा पेड़ और सरकंडे classic-the-oak-and-the-reeds">
   <a class="card-art" href="stories/classic-the-oak-and-the-reeds.html" aria-label="बड़ा पेड़ और सरकंडे">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-oak-and-the-reeds/scene-01-cover.webp" alt="बड़ा पेड़ और सरकंडे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9569,7 +9911,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%82%E0%A4%A1%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-oak-and-the-reeds.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बदसूरत बत्तख का बच्चा classic-the-ugly-duckling">
+</article>
+<article class="story-card" data-search="बदसूरत बत्तख का बच्चा classic-the-ugly-duckling">
   <a class="card-art" href="stories/classic-the-ugly-duckling.html" aria-label="बदसूरत बत्तख का बच्चा">
     <span class="fallback" aria-hidden="true">🦆</span>
     <img src="book/colorful-illustrations/classic-the-ugly-duckling/scene-01-cover.webp" alt="बदसूरत बत्तख का बच्चा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9581,7 +9924,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%A6%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A4%A4%20%E0%A4%AC%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%96%20%E0%A4%95%E0%A4%BE%20%E0%A4%AC%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-ugly-duckling.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बया चिड़िया और बंदर classic-the-weaver-bird-and-the-monkeys">
+</article>
+<article class="story-card" data-search="बया चिड़िया और बंदर classic-the-weaver-bird-and-the-monkeys">
   <a class="card-art" href="stories/classic-the-weaver-bird-and-the-monkeys.html" aria-label="बया चिड़िया और बंदर">
     <span class="fallback" aria-hidden="true">🐒</span>
     <img src="book/colorful-illustrations/classic-the-weaver-bird-and-the-monkeys/scene-01-cover.webp" alt="बया चिड़िया और बंदर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9593,7 +9937,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%AF%E0%A4%BE%20%E0%A4%9A%E0%A4%BF%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-weaver-bird-and-the-monkeys.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बर्फ़ की रानी classic-the-snow-queen">
+</article>
+<article class="story-card" data-search="बर्फ़ की रानी classic-the-snow-queen">
   <a class="card-art" href="stories/classic-the-snow-queen.html" aria-label="बर्फ़ की रानी">
     <span class="fallback" aria-hidden="true">❄️</span>
     <img src="book/colorful-illustrations/classic-the-snow-queen/scene-01-cover.webp" alt="बर्फ़ की रानी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9605,7 +9950,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%B0%E0%A5%8D%E0%A4%AB%E0%A4%BC%20%E0%A4%95%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-snow-queen.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बर्फ़ वाला दोस्त classic-the-snowman">
+</article>
+<article class="story-card" data-search="बर्फ़ वाला दोस्त classic-the-snowman">
   <a class="card-art" href="stories/classic-the-snowman.html" aria-label="बर्फ़ वाला दोस्त">
     <span class="fallback" aria-hidden="true">⛄</span>
     <img src="book/colorful-illustrations/classic-the-snowman/scene-01-cover.webp" alt="बर्फ़ वाला दोस्त — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9617,7 +9963,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%B0%E0%A5%8D%E0%A4%AB%E0%A4%BC%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%A6%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-snowman.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बलूत का पेड़ और लकड़हारा classic-the-oak-and-the-woodcutter">
+</article>
+<article class="story-card" data-search="बलूत का पेड़ और लकड़हारा classic-the-oak-and-the-woodcutter">
   <a class="card-art" href="stories/classic-the-oak-and-the-woodcutter.html" aria-label="बलूत का पेड़ और लकड़हारा">
     <span class="fallback" aria-hidden="true">🌳</span>
     <img src="book/colorful-illustrations/classic-the-oak-and-the-woodcutter/scene-01-cover.webp" alt="बलूत का पेड़ और लकड़हारा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9629,7 +9976,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%B2%E0%A5%82%E0%A4%A4%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-oak-and-the-woodcutter.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बहादुर छोटा दर्जी classic-the-valiant-little-tailor">
+</article>
+<article class="story-card" data-search="बहादुर छोटा दर्जी classic-the-valiant-little-tailor">
   <a class="card-art" href="stories/classic-the-valiant-little-tailor.html" aria-label="बहादुर छोटा दर्जी">
     <span class="fallback" aria-hidden="true">🧵</span>
     <img src="book/colorful-illustrations/classic-the-valiant-little-tailor/scene-01-cover.webp" alt="बहादुर छोटा दर्जी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9641,7 +9989,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%B9%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%B0%20%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A4%BE%20%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-valiant-little-tailor.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बहादुर टिन का सिपाही classic-the-brave-tin-soldier">
+</article>
+<article class="story-card" data-search="बहादुर टिन का सिपाही classic-the-brave-tin-soldier">
   <a class="card-art" href="stories/classic-the-brave-tin-soldier.html" aria-label="बहादुर टिन का सिपाही">
     <span class="fallback" aria-hidden="true">🎖️</span>
     <img src="book/colorful-illustrations/classic-the-brave-tin-soldier/scene-01-cover.webp" alt="बहादुर टिन का सिपाही — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9653,7 +10002,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%B9%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%B0%20%E0%A4%9F%E0%A4%BF%E0%A4%A8%20%E0%A4%95%E0%A4%BE%20%E0%A4%B8%E0%A4%BF%E0%A4%AA%E0%A4%BE%E0%A4%B9%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-brave-tin-soldier.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बाँस की राजकुमारी classic-the-bamboo-princess">
+</article>
+<article class="story-card" data-search="बाँस की राजकुमारी classic-the-bamboo-princess">
   <a class="card-art" href="stories/classic-the-bamboo-princess.html" aria-label="बाँस की राजकुमारी">
     <span class="fallback" aria-hidden="true">🎋</span>
     <img src="book/colorful-illustrations/classic-the-bamboo-princess/scene-01-cover.webp" alt="बाँस की राजकुमारी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9665,7 +10015,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BE%E0%A4%81%E0%A4%B8%20%E0%A4%95%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-bamboo-princess.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बाघ और यात्री classic-the-tiger-and-the-traveller">
+</article>
+<article class="story-card" data-search="बाघ और यात्री classic-the-tiger-and-the-traveller">
   <a class="card-art" href="stories/classic-the-tiger-and-the-traveller.html" aria-label="बाघ और यात्री">
     <span class="fallback" aria-hidden="true">🐯</span>
     <img src="book/colorful-illustrations/classic-the-tiger-and-the-traveller/scene-01-cover.webp" alt="बाघ और यात्री — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9677,7 +10028,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BE%E0%A4%98%20%E0%A4%94%E0%A4%B0%20%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-tiger-and-the-traveller.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बाघ की खाल में गधा classic-the-donkey-in-the-tiger-skin">
+</article>
+<article class="story-card" data-search="बाघ की खाल में गधा classic-the-donkey-in-the-tiger-skin">
   <a class="card-art" href="stories/classic-the-donkey-in-the-tiger-skin.html" aria-label="बाघ की खाल में गधा">
     <span class="fallback" aria-hidden="true">🐯</span>
     <img src="book/colorful-illustrations/classic-the-donkey-in-the-tiger-skin/scene-01-cover.webp" alt="बाघ की खाल में गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9689,7 +10041,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BE%E0%A4%98%20%E0%A4%95%E0%A5%80%20%E0%A4%96%E0%A4%BE%E0%A4%B2%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-donkey-in-the-tiger-skin.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बाघ की खाल में डब्बू classic-the-donkey-in-the-tigers-skin">
+</article>
+<article class="story-card" data-search="बाघ की खाल में डब्बू classic-the-donkey-in-the-tigers-skin">
   <a class="card-art" href="stories/classic-the-donkey-in-the-tigers-skin.html" aria-label="बाघ की खाल में डब्बू">
     <span class="fallback" aria-hidden="true">🐯</span>
     <img src="book/colorful-illustrations/classic-the-donkey-in-the-tigers-skin/scene-01-cover.webp" alt="बाघ की खाल में डब्बू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9701,7 +10054,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BE%E0%A4%98%20%E0%A4%95%E0%A5%80%20%E0%A4%96%E0%A4%BE%E0%A4%B2%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%A1%E0%A4%AC%E0%A5%8D%E0%A4%AC%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-donkey-in-the-tigers-skin.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बाघ, ब्राह्मण और सियार classic-the-tiger-the-brahmin-and-the-jackal">
+</article>
+<article class="story-card" data-search="बाघ, ब्राह्मण और सियार classic-the-tiger-the-brahmin-and-the-jackal">
   <a class="card-art" href="stories/classic-the-tiger-the-brahmin-and-the-jackal.html" aria-label="बाघ, ब्राह्मण और सियार">
     <span class="fallback" aria-hidden="true">🐯</span>
     <img src="book/colorful-illustrations/classic-the-tiger-the-brahmin-and-the-jackal/scene-01-cover.webp" alt="बाघ, ब्राह्मण और सियार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9713,7 +10067,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BE%E0%A4%98%2C%20%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-tiger-the-brahmin-and-the-jackal.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बाज़ और छोटी भृंगी classic-the-eagle-and-the-beetle">
+</article>
+<article class="story-card" data-search="बाज़ और छोटी भृंगी classic-the-eagle-and-the-beetle">
   <a class="card-art" href="stories/classic-the-eagle-and-the-beetle.html" aria-label="बाज़ और छोटी भृंगी">
     <span class="fallback" aria-hidden="true">🦅</span>
     <img src="book/colorful-illustrations/classic-the-eagle-and-the-beetle/scene-01-cover.webp" alt="बाज़ और छोटी भृंगी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9725,7 +10080,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BC%20%E0%A4%94%E0%A4%B0%20%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%AD%E0%A5%83%E0%A4%82%E0%A4%97%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-eagle-and-the-beetle.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बाज़ और बटेर classic-the-hawk-and-the-quail">
+</article>
+<article class="story-card" data-search="बाज़ और बटेर classic-the-hawk-and-the-quail">
   <a class="card-art" href="stories/classic-the-hawk-and-the-quail.html" aria-label="बाज़ और बटेर">
     <span class="fallback" aria-hidden="true">🦅</span>
     <img src="book/colorful-illustrations/classic-the-hawk-and-the-quail/scene-01-cover.webp" alt="बाज़ और बटेर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9737,7 +10093,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BC%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%9F%E0%A5%87%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-hawk-and-the-quail.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बातूनी कछुआ classic-the-talkative-tortoise">
+</article>
+<article class="story-card" data-search="बातूनी कछुआ classic-the-talkative-tortoise">
   <a class="card-art" href="stories/classic-the-talkative-tortoise.html" aria-label="बातूनी कछुआ">
     <span class="fallback" aria-hidden="true">🐢</span>
     <img src="book/colorful-illustrations/classic-the-talkative-tortoise/scene-01-cover.webp" alt="बातूनी कछुआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9749,7 +10106,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BE%E0%A4%A4%E0%A5%82%E0%A4%A8%E0%A5%80%20%E0%A4%95%E0%A4%9B%E0%A5%81%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-talkative-tortoise.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बारह नाचने वाली राजकुमारियाँ classic-the-twelve-dancing-princesses">
+</article>
+<article class="story-card" data-search="बारह नाचने वाली राजकुमारियाँ classic-the-twelve-dancing-princesses">
   <a class="card-art" href="stories/classic-the-twelve-dancing-princesses.html" aria-label="बारह नाचने वाली राजकुमारियाँ">
     <span class="fallback" aria-hidden="true">👸</span>
     <img src="book/colorful-illustrations/classic-the-twelve-dancing-princesses/scene-01-cover.webp" alt="बारह नाचने वाली राजकुमारियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9761,7 +10119,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%B9%20%E0%A4%A8%E0%A4%BE%E0%A4%9A%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-twelve-dancing-princesses.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बारह भाई classic-the-twelve-brothers">
+</article>
+<article class="story-card" data-search="बारह भाई classic-the-twelve-brothers">
   <a class="card-art" href="stories/classic-the-twelve-brothers.html" aria-label="बारह भाई">
     <span class="fallback" aria-hidden="true">👬</span>
     <img src="book/colorful-illustrations/classic-the-twelve-brothers/scene-01-cover.webp" alt="बारह भाई — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9773,7 +10132,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%B9%20%E0%A4%AD%E0%A4%BE%E0%A4%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-twelve-brothers.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बिना पूँछ वाली लोमड़ी classic-the-fox-without-a-tail">
+</article>
+<article class="story-card" data-search="बिना पूँछ वाली लोमड़ी classic-the-fox-without-a-tail">
   <a class="card-art" href="stories/classic-the-fox-without-a-tail.html" aria-label="बिना पूँछ वाली लोमड़ी">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-fox-without-a-tail/scene-01-cover.webp" alt="बिना पूँछ वाली लोमड़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9850,7 +10210,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-boy-who-drew-cats.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बिल्ली और चूहा classic-the-cat-and-the-mouse">
+</article>
+<article class="story-card" data-search="बिल्ली और चूहा classic-the-cat-and-the-mouse">
   <a class="card-art" href="stories/classic-the-cat-and-the-mouse.html" aria-label="बिल्ली और चूहा">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-the-cat-and-the-mouse/scene-01-cover.webp" alt="बिल्ली और चूहा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9862,7 +10223,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-cat-and-the-mouse.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बिल्ली और चूहा classic-the-cat-and-the-rat">
+</article>
+<article class="story-card" data-search="बिल्ली और चूहा classic-the-cat-and-the-rat">
   <a class="card-art" href="stories/classic-the-cat-and-the-rat.html" aria-label="बिल्ली और चूहा">
     <span class="fallback" aria-hidden="true">🐭</span>
     <img src="book/colorful-illustrations/classic-the-cat-and-the-rat/scene-01-cover.webp" alt="बिल्ली और चूहा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9874,7 +10236,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-cat-and-the-rat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बिल्ली और चूहे classic-the-cat-and-the-mice">
+</article>
+<article class="story-card" data-search="बिल्ली और चूहे classic-the-cat-and-the-mice">
   <a class="card-art" href="stories/classic-the-cat-and-the-mice.html" aria-label="बिल्ली और चूहे">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-the-cat-and-the-mice/scene-01-cover.webp" alt="बिल्ली और चूहे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9886,7 +10249,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-cat-and-the-mice.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बिल्ली और तीतर classic-the-cat-and-the-partridge">
+</article>
+<article class="story-card" data-search="बिल्ली और तीतर classic-the-cat-and-the-partridge">
   <a class="card-art" href="stories/classic-the-cat-and-the-partridge.html" aria-label="बिल्ली और तीतर">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-the-cat-and-the-partridge/scene-01-cover.webp" alt="बिल्ली और तीतर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9898,7 +10262,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%A4%E0%A5%80%E0%A4%A4%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-cat-and-the-partridge.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बिल्ली के गले में घंटी classic-the-belling-of-the-cat">
+</article>
+<article class="story-card" data-search="बिल्ली के गले में घंटी classic-the-belling-of-the-cat">
   <a class="card-art" href="stories/classic-the-belling-of-the-cat.html" aria-label="बिल्ली के गले में घंटी">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-the-belling-of-the-cat/scene-01-cover.webp" alt="बिल्ली के गले में घंटी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9910,7 +10275,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%97%E0%A4%B2%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-belling-of-the-cat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और अँगूठी classic-birbal-and-the-ring">
+</article>
+<article class="story-card" data-search="बीरबल और अँगूठी classic-birbal-and-the-ring">
   <a class="card-art" href="stories/classic-birbal-and-the-ring.html" aria-label="बीरबल और अँगूठी">
     <span class="fallback" aria-hidden="true">💍</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-ring/scene-01-cover.webp" alt="बीरबल और अँगूठी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9922,7 +10288,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%85%E0%A4%81%E0%A4%97%E0%A5%82%E0%A4%A0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-ring.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और आईना classic-birbal-and-the-mirror">
+</article>
+<article class="story-card" data-search="बीरबल और आईना classic-birbal-and-the-mirror">
   <a class="card-art" href="stories/classic-birbal-and-the-mirror.html" aria-label="बीरबल और आईना">
     <span class="fallback" aria-hidden="true">🪞</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-mirror/scene-01-cover.webp" alt="बीरबल और आईना — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9934,7 +10301,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%88%E0%A4%A8%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-mirror.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और आधा इनाम classic-birbal-and-the-half-reward">
+</article>
+<article class="story-card" data-search="बीरबल और आधा इनाम classic-birbal-and-the-half-reward">
   <a class="card-art" href="stories/classic-birbal-and-the-half-reward.html" aria-label="बीरबल और आधा इनाम">
     <span class="fallback" aria-hidden="true">🪙</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-half-reward/scene-01-cover.webp" alt="बीरबल और आधा इनाम — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9946,7 +10314,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%A7%E0%A4%BE%20%E0%A4%87%E0%A4%A8%E0%A4%BE%E0%A4%AE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-half-reward.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और आम classic-birbal-and-the-mangoes">
+</article>
+<article class="story-card" data-search="बीरबल और आम classic-birbal-and-the-mangoes">
   <a class="card-art" href="stories/classic-birbal-and-the-mangoes.html" aria-label="बीरबल और आम">
     <span class="fallback" aria-hidden="true">🥭</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-mangoes/scene-01-cover.webp" alt="बीरबल और आम — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9958,7 +10327,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%AE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-mangoes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और आम का पेड़ classic-birbal-and-the-mango-tree">
+</article>
+<article class="story-card" data-search="बीरबल और आम का पेड़ classic-birbal-and-the-mango-tree">
   <a class="card-art" href="stories/classic-birbal-and-the-mango-tree.html" aria-label="बीरबल और आम का पेड़">
     <span class="fallback" aria-hidden="true">🌳</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-mango-tree/scene-01-cover.webp" alt="बीरबल और आम का पेड़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9970,7 +10340,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%AE%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-mango-tree.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और ईमानदार व्यापारी classic-birbal-and-the-honest-merchant">
+</article>
+<article class="story-card" data-search="बीरबल और ईमानदार व्यापारी classic-birbal-and-the-honest-merchant">
   <a class="card-art" href="stories/classic-birbal-and-the-honest-merchant.html" aria-label="बीरबल और ईमानदार व्यापारी">
     <span class="fallback" aria-hidden="true">⚖️</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-honest-merchant/scene-01-cover.webp" alt="बीरबल और ईमानदार व्यापारी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9982,7 +10353,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%88%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-honest-merchant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और कंबल classic-birbal-and-the-blanket">
+</article>
+<article class="story-card" data-search="बीरबल और कंबल classic-birbal-and-the-blanket">
   <a class="card-art" href="stories/classic-birbal-and-the-blanket.html" aria-label="बीरबल और कंबल">
     <span class="fallback" aria-hidden="true">🛏️</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-blanket/scene-01-cover.webp" alt="बीरबल और कंबल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -9994,7 +10366,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%82%E0%A4%AC%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-blanket.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और कबूतर classic-birbal-and-the-pigeons">
+</article>
+<article class="story-card" data-search="बीरबल और कबूतर classic-birbal-and-the-pigeons">
   <a class="card-art" href="stories/classic-birbal-and-the-pigeons.html" aria-label="बीरबल और कबूतर">
     <span class="fallback" aria-hidden="true">🕊️</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-pigeons/scene-01-cover.webp" alt="बीरबल और कबूतर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10006,7 +10379,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%AC%E0%A5%82%E0%A4%A4%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-pigeons.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और कौवे classic-birbal-and-the-crows">
+</article>
+<article class="story-card" data-search="बीरबल और कौवे classic-birbal-and-the-crows">
   <a class="card-art" href="stories/classic-birbal-and-the-crows.html" aria-label="बीरबल और कौवे">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-crows/scene-01-cover.webp" alt="बीरबल और कौवे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10018,7 +10392,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8C%E0%A4%B5%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-crows.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और खिचड़ी classic-birbal-and-the-khichdi">
+</article>
+<article class="story-card" data-search="बीरबल और खिचड़ी classic-birbal-and-the-khichdi">
   <a class="card-art" href="stories/classic-birbal-and-the-khichdi.html" aria-label="बीरबल और खिचड़ी">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-khichdi/scene-01-cover.webp" alt="बीरबल और खिचड़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10030,7 +10405,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A4%BF%E0%A4%9A%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-khichdi.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और खोया हुआ ऊँट classic-birbal-and-the-lost-camel">
+</article>
+<article class="story-card" data-search="बीरबल और खोया हुआ ऊँट classic-birbal-and-the-lost-camel">
   <a class="card-art" href="stories/classic-birbal-and-the-lost-camel.html" aria-label="बीरबल और खोया हुआ ऊँट">
     <span class="fallback" aria-hidden="true">🐪</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-lost-camel/scene-01-cover.webp" alt="बीरबल और खोया हुआ ऊँट — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10042,7 +10418,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A5%8B%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A5%81%E0%A4%86%20%E0%A4%8A%E0%A4%81%E0%A4%9F%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-lost-camel.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और खोया हुआ हार classic-birbal-and-the-lost-necklace">
+</article>
+<article class="story-card" data-search="बीरबल और खोया हुआ हार classic-birbal-and-the-lost-necklace">
   <a class="card-art" href="stories/classic-birbal-and-the-lost-necklace.html" aria-label="बीरबल और खोया हुआ हार">
     <span class="fallback" aria-hidden="true">📿</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-lost-necklace/scene-01-cover.webp" alt="बीरबल और खोया हुआ हार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10054,7 +10431,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A5%8B%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A5%81%E0%A4%86%20%E0%A4%B9%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-lost-necklace.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और गरीब आदमी classic-birbal-and-the-beggar">
+</article>
+<article class="story-card" data-search="बीरबल और गरीब आदमी classic-birbal-and-the-beggar">
   <a class="card-art" href="stories/classic-birbal-and-the-beggar.html" aria-label="बीरबल और गरीब आदमी">
     <span class="fallback" aria-hidden="true">🌱</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-beggar/scene-01-cover.webp" alt="बीरबल और गरीब आदमी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10066,7 +10444,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A4%B0%E0%A5%80%E0%A4%AC%20%E0%A4%86%E0%A4%A6%E0%A4%AE%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-beggar.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और गुम हुआ हार classic-birbal-and-the-missing-necklace">
+</article>
+<article class="story-card" data-search="बीरबल और गुम हुआ हार classic-birbal-and-the-missing-necklace">
   <a class="card-art" href="stories/classic-birbal-and-the-missing-necklace.html" aria-label="बीरबल और गुम हुआ हार">
     <span class="fallback" aria-hidden="true">💍</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-missing-necklace/scene-01-cover.webp" alt="बीरबल और गुम हुआ हार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10078,7 +10457,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A5%81%E0%A4%AE%20%E0%A4%B9%E0%A5%81%E0%A4%86%20%E0%A4%B9%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-missing-necklace.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और चरवाहा classic-birbal-and-the-shepherd">
+</article>
+<article class="story-card" data-search="बीरबल और चरवाहा classic-birbal-and-the-shepherd">
   <a class="card-art" href="stories/classic-birbal-and-the-shepherd.html" aria-label="बीरबल और चरवाहा">
     <span class="fallback" aria-hidden="true">🐑</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-shepherd/scene-01-cover.webp" alt="बीरबल और चरवाहा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10090,7 +10470,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-shepherd.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और चाँद classic-birbal-and-the-moon">
+</article>
+<article class="story-card" data-search="बीरबल और चाँद classic-birbal-and-the-moon">
   <a class="card-art" href="stories/classic-birbal-and-the-moon.html" aria-label="बीरबल और चाँद">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-moon/scene-01-cover.webp" alt="बीरबल और चाँद — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10102,7 +10483,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-moon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और चालाक चोर classic-birbal-and-the-clever-thief">
+</article>
+<article class="story-card" data-search="बीरबल और चालाक चोर classic-birbal-and-the-clever-thief">
   <a class="card-art" href="stories/classic-birbal-and-the-clever-thief.html" aria-label="बीरबल और चालाक चोर">
     <span class="fallback" aria-hidden="true">🕵️</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-clever-thief/scene-01-cover.webp" alt="बीरबल और चालाक चोर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10114,7 +10496,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%9A%E0%A5%8B%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-clever-thief.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और चित्रकार classic-birbal-and-the-painter">
+</article>
+<article class="story-card" data-search="बीरबल और चित्रकार classic-birbal-and-the-painter">
   <a class="card-art" href="stories/classic-birbal-and-the-painter.html" aria-label="बीरबल और चित्रकार">
     <span class="fallback" aria-hidden="true">🎨</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-painter/scene-01-cover.webp" alt="बीरबल और चित्रकार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10126,7 +10509,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-painter.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और चोरी की अँगूठी classic-birbal-and-the-stolen-ring">
+</article>
+<article class="story-card" data-search="बीरबल और चोरी की अँगूठी classic-birbal-and-the-stolen-ring">
   <a class="card-art" href="stories/classic-birbal-and-the-stolen-ring.html" aria-label="बीरबल और चोरी की अँगूठी">
     <span class="fallback" aria-hidden="true">💍</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-stolen-ring/scene-01-cover.webp" alt="बीरबल और चोरी की अँगूठी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10138,7 +10522,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%8B%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%85%E0%A4%81%E0%A4%97%E0%A5%82%E0%A4%A0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-stolen-ring.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और छड़ियाँ classic-birbal-and-the-sticks">
+</article>
+<article class="story-card" data-search="बीरबल और छड़ियाँ classic-birbal-and-the-sticks">
   <a class="card-art" href="stories/classic-birbal-and-the-sticks.html" aria-label="बीरबल और छड़ियाँ">
     <span class="fallback" aria-hidden="true">🪵</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-sticks/scene-01-cover.webp" alt="बीरबल और छड़ियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10150,7 +10535,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%9B%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-sticks.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और जूते classic-birbal-and-the-shoes">
+</article>
+<article class="story-card" data-search="बीरबल और जूते classic-birbal-and-the-shoes">
   <a class="card-art" href="stories/classic-birbal-and-the-shoes.html" aria-label="बीरबल और जूते">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-shoes/scene-01-cover.webp" alt="बीरबल और जूते — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10162,7 +10548,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A5%82%E0%A4%A4%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-shoes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और ज्योतिषी classic-birbal-and-the-astrologer">
+</article>
+<article class="story-card" data-search="बीरबल और ज्योतिषी classic-birbal-and-the-astrologer">
   <a class="card-art" href="stories/classic-birbal-and-the-astrologer.html" aria-label="बीरबल और ज्योतिषी">
     <span class="fallback" aria-hidden="true">🔮</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-astrologer/scene-01-cover.webp" alt="बीरबल और ज्योतिषी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10174,7 +10561,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-astrologer.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और ठंडी रात classic-birbal-and-the-cold-night">
+</article>
+<article class="story-card" data-search="बीरबल और ठंडी रात classic-birbal-and-the-cold-night">
   <a class="card-art" href="stories/classic-birbal-and-the-cold-night.html" aria-label="बीरबल और ठंडी रात">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-cold-night/scene-01-cover.webp" alt="बीरबल और ठंडी रात — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10186,7 +10574,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%A0%E0%A4%82%E0%A4%A1%E0%A5%80%20%E0%A4%B0%E0%A4%BE%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-cold-night.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और तीन सवाल classic-birbal-and-the-three-questions">
+</article>
+<article class="story-card" data-search="बीरबल और तीन सवाल classic-birbal-and-the-three-questions">
   <a class="card-art" href="stories/classic-birbal-and-the-three-questions.html" aria-label="बीरबल और तीन सवाल">
     <span class="fallback" aria-hidden="true">💡</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-three-questions/scene-01-cover.webp" alt="बीरबल और तीन सवाल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10198,7 +10587,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-three-questions.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और तोता classic-birbal-and-the-parrot">
+</article>
+<article class="story-card" data-search="बीरबल और तोता classic-birbal-and-the-parrot">
   <a class="card-art" href="stories/classic-birbal-and-the-parrot.html" aria-label="बीरबल और तोता">
     <span class="fallback" aria-hidden="true">🦜</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-parrot/scene-01-cover.webp" alt="बीरबल और तोता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10210,7 +10600,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-parrot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और दीपक classic-birbal-and-the-lamp">
+</article>
+<article class="story-card" data-search="बीरबल और दीपक classic-birbal-and-the-lamp">
   <a class="card-art" href="stories/classic-birbal-and-the-lamp.html" aria-label="बीरबल और दीपक">
     <span class="fallback" aria-hidden="true">🪔</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-lamp/scene-01-cover.webp" alt="बीरबल और दीपक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10222,7 +10613,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%80%E0%A4%AA%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-lamp.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और दो घोड़े classic-birbal-and-the-two-horses">
+</article>
+<article class="story-card" data-search="बीरबल और दो घोड़े classic-birbal-and-the-two-horses">
   <a class="card-art" href="stories/classic-birbal-and-the-two-horses.html" aria-label="बीरबल और दो घोड़े">
     <span class="fallback" aria-hidden="true">🐴</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-two-horses/scene-01-cover.webp" alt="बीरबल और दो घोड़े — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10234,7 +10626,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%8B%20%E0%A4%98%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-two-horses.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और दो भाई classic-birbal-and-the-two-brothers">
+</article>
+<article class="story-card" data-search="बीरबल और दो भाई classic-birbal-and-the-two-brothers">
   <a class="card-art" href="stories/classic-birbal-and-the-two-brothers.html" aria-label="बीरबल और दो भाई">
     <span class="fallback" aria-hidden="true">👬</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-two-brothers/scene-01-cover.webp" alt="बीरबल और दो भाई — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10246,7 +10639,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%8B%20%E0%A4%AD%E0%A4%BE%E0%A4%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-two-brothers.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और दो भिखारी classic-birbal-and-the-two-beggars">
+</article>
+<article class="story-card" data-search="बीरबल और दो भिखारी classic-birbal-and-the-two-beggars">
   <a class="card-art" href="stories/classic-birbal-and-the-two-beggars.html" aria-label="बीरबल और दो भिखारी">
     <span class="fallback" aria-hidden="true">🪙</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-two-beggars/scene-01-cover.webp" alt="बीरबल और दो भिखारी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10258,7 +10652,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%8B%20%E0%A4%AD%E0%A4%BF%E0%A4%96%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-two-beggars.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और धोबी classic-birbal-and-the-washerman">
+</article>
+<article class="story-card" data-search="बीरबल और धोबी classic-birbal-and-the-washerman">
   <a class="card-art" href="stories/classic-birbal-and-the-washerman.html" aria-label="बीरबल और धोबी">
     <span class="fallback" aria-hidden="true">🧺</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-washerman/scene-01-cover.webp" alt="बीरबल और धोबी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10270,7 +10665,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%A7%E0%A5%8B%E0%A4%AC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-washerman.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और नाई classic-birbal-and-the-barber">
+</article>
+<article class="story-card" data-search="बीरबल और नाई classic-birbal-and-the-barber">
   <a class="card-art" href="stories/classic-birbal-and-the-barber.html" aria-label="बीरबल और नाई">
     <span class="fallback" aria-hidden="true">💈</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-barber/scene-01-cover.webp" alt="बीरबल और नाई — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10282,7 +10678,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A4%BE%E0%A4%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-barber.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और पतंग classic-birbal-and-the-kite">
+</article>
+<article class="story-card" data-search="बीरबल और पतंग classic-birbal-and-the-kite">
   <a class="card-art" href="stories/classic-birbal-and-the-kite.html" aria-label="बीरबल और पतंग">
     <span class="fallback" aria-hidden="true">🪁</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-kite/scene-01-cover.webp" alt="बीरबल और पतंग — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10294,7 +10691,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%AA%E0%A4%A4%E0%A4%82%E0%A4%97%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-kite.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और बातूनी नाई classic-birbal-and-the-talkative-barber">
+</article>
+<article class="story-card" data-search="बीरबल और बातूनी नाई classic-birbal-and-the-talkative-barber">
   <a class="card-art" href="stories/classic-birbal-and-the-talkative-barber.html" aria-label="बीरबल और बातूनी नाई">
     <span class="fallback" aria-hidden="true">💈</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-talkative-barber/scene-01-cover.webp" alt="बीरबल और बातूनी नाई — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10306,7 +10704,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BE%E0%A4%A4%E0%A5%82%E0%A4%A8%E0%A5%80%20%E0%A4%A8%E0%A4%BE%E0%A4%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-talkative-barber.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और बारिश classic-birbal-and-the-rain">
+</article>
+<article class="story-card" data-search="बीरबल और बारिश classic-birbal-and-the-rain">
   <a class="card-art" href="stories/classic-birbal-and-the-rain.html" aria-label="बीरबल और बारिश">
     <span class="fallback" aria-hidden="true">🌧️</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-rain/scene-01-cover.webp" alt="बीरबल और बारिश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10318,7 +10717,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-rain.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और बूढ़ा माली classic-birbal-and-the-gardener">
+</article>
+<article class="story-card" data-search="बीरबल और बूढ़ा माली classic-birbal-and-the-gardener">
   <a class="card-art" href="stories/classic-birbal-and-the-gardener.html" aria-label="बीरबल और बूढ़ा माली">
     <span class="fallback" aria-hidden="true">🌹</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-gardener/scene-01-cover.webp" alt="बीरबल और बूढ़ा माली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10330,7 +10730,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%82%E0%A4%A2%E0%A4%BC%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-gardener.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और बोलने वाला पेड़ classic-birbal-and-the-talking-tree">
+</article>
+<article class="story-card" data-search="बीरबल और बोलने वाला पेड़ classic-birbal-and-the-talking-tree">
   <a class="card-art" href="stories/classic-birbal-and-the-talking-tree.html" aria-label="बीरबल और बोलने वाला पेड़">
     <span class="fallback" aria-hidden="true">🌳</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-talking-tree/scene-01-cover.webp" alt="बीरबल और बोलने वाला पेड़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10342,7 +10743,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%8B%E0%A4%B2%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-talking-tree.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और रसोइया classic-birbal-and-the-cook">
+</article>
+<article class="story-card" data-search="बीरबल और रसोइया classic-birbal-and-the-cook">
   <a class="card-art" href="stories/classic-birbal-and-the-cook.html" aria-label="बीरबल और रसोइया">
     <span class="fallback" aria-hidden="true">🧑‍🍳</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-cook/scene-01-cover.webp" alt="बीरबल और रसोइया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10354,7 +10756,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%B0%E0%A4%B8%E0%A5%8B%E0%A4%87%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-cook.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और सपना classic-birbal-and-the-dream">
+</article>
+<article class="story-card" data-search="बीरबल और सपना classic-birbal-and-the-dream">
   <a class="card-art" href="stories/classic-birbal-and-the-dream.html" aria-label="बीरबल और सपना">
     <span class="fallback" aria-hidden="true">💭</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-dream/scene-01-cover.webp" alt="बीरबल और सपना — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10366,7 +10769,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-dream.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और सुनार classic-birbal-and-the-goldsmith">
+</article>
+<article class="story-card" data-search="बीरबल और सुनार classic-birbal-and-the-goldsmith">
   <a class="card-art" href="stories/classic-birbal-and-the-goldsmith.html" aria-label="बीरबल और सुनार">
     <span class="fallback" aria-hidden="true">⚖️</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-goldsmith/scene-01-cover.webp" alt="बीरबल और सुनार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10378,7 +10782,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-goldsmith.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और सोने का घड़ा classic-birbal-and-the-pot-of-gold">
+</article>
+<article class="story-card" data-search="बीरबल और सोने का घड़ा classic-birbal-and-the-pot-of-gold">
   <a class="card-art" href="stories/classic-birbal-and-the-pot-of-gold.html" aria-label="बीरबल और सोने का घड़ा">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-pot-of-gold/scene-01-cover.webp" alt="बीरबल और सोने का घड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10390,7 +10795,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A4%BE%20%E0%A4%98%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-pot-of-gold.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और हाँडी classic-birbal-and-the-cooking-pot">
+</article>
+<article class="story-card" data-search="बीरबल और हाँडी classic-birbal-and-the-cooking-pot">
   <a class="card-art" href="stories/classic-birbal-and-the-cooking-pot.html" aria-label="बीरबल और हाँडी">
     <span class="fallback" aria-hidden="true">🧑‍🍳</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-cooking-pot/scene-01-cover.webp" alt="बीरबल और हाँडी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10402,7 +10808,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%81%E0%A4%A1%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-cooking-pot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल और हाथी का वज़न classic-birbal-and-the-elephants-weight">
+</article>
+<article class="story-card" data-search="बीरबल और हाथी का वज़न classic-birbal-and-the-elephants-weight">
   <a class="card-art" href="stories/classic-birbal-and-the-elephants-weight.html" aria-label="बीरबल और हाथी का वज़न">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-birbal-and-the-elephants-weight/scene-01-cover.webp" alt="बीरबल और हाथी का वज़न — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10414,7 +10821,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%B5%E0%A4%9C%E0%A4%BC%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-and-the-elephants-weight.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल की खिचड़ी classic-akbar-and-birbal-birbals-khichdi">
+</article>
+<article class="story-card" data-search="बीरबल की खिचड़ी classic-akbar-and-birbal-birbals-khichdi">
   <a class="card-art" href="stories/classic-akbar-and-birbal-birbals-khichdi.html" aria-label="बीरबल की खिचड़ी">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-akbar-and-birbal-birbals-khichdi/scene-01-cover.webp" alt="बीरबल की खिचड़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10426,7 +10834,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%95%E0%A5%80%20%E0%A4%96%E0%A4%BF%E0%A4%9A%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-akbar-and-birbal-birbals-khichdi.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल की खिचड़ी classic-birbal-cooks-khichdi">
+</article>
+<article class="story-card" data-search="बीरबल की खिचड़ी classic-birbal-cooks-khichdi">
   <a class="card-art" href="stories/classic-birbal-cooks-khichdi.html" aria-label="बीरबल की खिचड़ी">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-birbal-cooks-khichdi/scene-01-cover.webp" alt="बीरबल की खिचड़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10438,7 +10847,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%95%E0%A5%80%20%E0%A4%96%E0%A4%BF%E0%A4%9A%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-cooks-khichdi.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल ने गिने कौवे classic-birbal-counts-the-crows">
+</article>
+<article class="story-card" data-search="बीरबल ने गिने कौवे classic-birbal-counts-the-crows">
   <a class="card-art" href="stories/classic-birbal-counts-the-crows.html" aria-label="बीरबल ने गिने कौवे">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-birbal-counts-the-crows/scene-01-cover.webp" alt="बीरबल ने गिने कौवे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10450,7 +10860,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%A8%E0%A5%87%20%E0%A4%97%E0%A4%BF%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A5%8C%E0%A4%B5%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-counts-the-crows.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल ने गिने तारे classic-birbal-counts-the-stars">
+</article>
+<article class="story-card" data-search="बीरबल ने गिने तारे classic-birbal-counts-the-stars">
   <a class="card-art" href="stories/classic-birbal-counts-the-stars.html" aria-label="बीरबल ने गिने तारे">
     <span class="fallback" aria-hidden="true">⭐</span>
     <img src="book/colorful-illustrations/classic-birbal-counts-the-stars/scene-01-cover.webp" alt="बीरबल ने गिने तारे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10462,7 +10873,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%A8%E0%A5%87%20%E0%A4%97%E0%A4%BF%E0%A4%A8%E0%A5%87%20%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-counts-the-stars.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बीरबल ने चोर पकड़ा classic-birbal-catches-a-thief">
+</article>
+<article class="story-card" data-search="बीरबल ने चोर पकड़ा classic-birbal-catches-a-thief">
   <a class="card-art" href="stories/classic-birbal-catches-a-thief.html" aria-label="बीरबल ने चोर पकड़ा">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-birbal-catches-a-thief/scene-01-cover.webp" alt="बीरबल ने चोर पकड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10474,7 +10886,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%80%E0%A4%B0%E0%A4%AC%E0%A4%B2%20%E0%A4%A8%E0%A5%87%20%E0%A4%9A%E0%A5%8B%E0%A4%B0%20%E0%A4%AA%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-birbal-catches-a-thief.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बुद्धिमान तोता classic-the-wise-parrot">
+</article>
+<article class="story-card" data-search="बुद्धिमान तोता classic-the-wise-parrot">
   <a class="card-art" href="stories/classic-the-wise-parrot.html" aria-label="बुद्धिमान तोता">
     <span class="fallback" aria-hidden="true">🦜</span>
     <img src="book/colorful-illustrations/classic-the-wise-parrot/scene-01-cover.webp" alt="बुद्धिमान तोता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10486,7 +10899,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%A8%20%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wise-parrot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बुनकर और पेड़ classic-the-weaver-and-the-tree">
+</article>
+<article class="story-card" data-search="बुनकर और पेड़ classic-the-weaver-and-the-tree">
   <a class="card-art" href="stories/classic-the-weaver-and-the-tree.html" aria-label="बुनकर और पेड़">
     <span class="fallback" aria-hidden="true">🧶</span>
     <img src="book/colorful-illustrations/classic-the-weaver-and-the-tree/scene-01-cover.webp" alt="बुनकर और पेड़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10498,7 +10912,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%81%E0%A4%A8%E0%A4%95%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-weaver-and-the-tree.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बुलबुल और जुगनू classic-the-nightingale-and-the-glow-worm">
+</article>
+<article class="story-card" data-search="बुलबुल और जुगनू classic-the-nightingale-and-the-glow-worm">
   <a class="card-art" href="stories/classic-the-nightingale-and-the-glow-worm.html" aria-label="बुलबुल और जुगनू">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-nightingale-and-the-glow-worm/scene-01-cover.webp" alt="बुलबुल और जुगनू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10510,7 +10925,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%81%E0%A4%B2%E0%A4%AC%E0%A5%81%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A5%81%E0%A4%97%E0%A4%A8%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-nightingale-and-the-glow-worm.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बूढ़ा गिद्ध और चालबाज़ बिल्ली classic-the-old-vulture-and-the-sneaky-cat">
+</article>
+<article class="story-card" data-search="बूढ़ा गिद्ध और चालबाज़ बिल्ली classic-the-old-vulture-and-the-sneaky-cat">
   <a class="card-art" href="stories/classic-the-old-vulture-and-the-sneaky-cat.html" aria-label="बूढ़ा गिद्ध और चालबाज़ बिल्ली">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-the-old-vulture-and-the-sneaky-cat/scene-01-cover.webp" alt="बूढ़ा गिद्ध और चालबाज़ बिल्ली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10522,7 +10938,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%82%E0%A4%A2%E0%A4%BC%E0%A4%BE%20%E0%A4%97%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BC%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-old-vulture-and-the-sneaky-cat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बूढ़ा गिद्ध और बिल्ली classic-the-old-vulture-and-the-cat">
+</article>
+<article class="story-card" data-search="बूढ़ा गिद्ध और बिल्ली classic-the-old-vulture-and-the-cat">
   <a class="card-art" href="stories/classic-the-old-vulture-and-the-cat.html" aria-label="बूढ़ा गिद्ध और बिल्ली">
     <span class="fallback" aria-hidden="true">🦅</span>
     <img src="book/colorful-illustrations/classic-the-old-vulture-and-the-cat/scene-01-cover.webp" alt="बूढ़ा गिद्ध और बिल्ली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10534,7 +10951,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%82%E0%A4%A2%E0%A4%BC%E0%A4%BE%20%E0%A4%97%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-old-vulture-and-the-cat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बूढ़ा सुल्तान classic-the-old-sultan">
+</article>
+<article class="story-card" data-search="बूढ़ा सुल्तान classic-the-old-sultan">
   <a class="card-art" href="stories/classic-the-old-sultan.html" aria-label="बूढ़ा सुल्तान">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-old-sultan/scene-01-cover.webp" alt="बूढ़ा सुल्तान — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10546,7 +10964,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%82%E0%A4%A2%E0%A4%BC%E0%A4%BE%20%E0%A4%B8%E0%A5%81%E0%A4%B2%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-old-sultan.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बूढ़ी अम्मा और उनका सूअर classic-the-old-woman-and-her-pig">
+</article>
+<article class="story-card" data-search="बूढ़ी अम्मा और उनका सूअर classic-the-old-woman-and-her-pig">
   <a class="card-art" href="stories/classic-the-old-woman-and-her-pig.html" aria-label="बूढ़ी अम्मा और उनका सूअर">
     <span class="fallback" aria-hidden="true">🐷</span>
     <img src="book/colorful-illustrations/classic-the-old-woman-and-her-pig/scene-01-cover.webp" alt="बूढ़ी अम्मा और उनका सूअर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10558,7 +10977,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%82%E0%A4%A2%E0%A4%BC%E0%A5%80%20%E0%A4%85%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%A8%E0%A4%95%E0%A4%BE%20%E0%A4%B8%E0%A5%82%E0%A4%85%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-old-woman-and-her-pig.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बूढ़े दादा और खिलते पेड़ classic-the-old-man-who-made-trees-bloom">
+</article>
+<article class="story-card" data-search="बूढ़े दादा और खिलते पेड़ classic-the-old-man-who-made-trees-bloom">
   <a class="card-art" href="stories/classic-the-old-man-who-made-trees-bloom.html" aria-label="बूढ़े दादा और खिलते पेड़">
     <span class="fallback" aria-hidden="true">🌸</span>
     <img src="book/colorful-illustrations/classic-the-old-man-who-made-trees-bloom/scene-01-cover.webp" alt="बूढ़े दादा और खिलते पेड़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10570,7 +10990,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%82%E0%A4%A2%E0%A4%BC%E0%A5%87%20%E0%A4%A6%E0%A4%BE%E0%A4%A6%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A4%BF%E0%A4%B2%E0%A4%A4%E0%A5%87%20%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-old-man-who-made-trees-bloom.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बेला और जानवर classic-beauty-and-the-beast">
+</article>
+<article class="story-card" data-search="बेला और जानवर classic-beauty-and-the-beast">
   <a class="card-art" href="stories/classic-beauty-and-the-beast.html" aria-label="बेला और जानवर">
     <span class="fallback" aria-hidden="true">🌹</span>
     <img src="book/colorful-illustrations/classic-beauty-and-the-beast/scene-01-cover.webp" alt="बेला और जानवर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10582,7 +11003,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%87%E0%A4%B2%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%B5%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-beauty-and-the-beast.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बोलने वाली गुफा classic-the-talking-cave">
+</article>
+<article class="story-card" data-search="बोलने वाली गुफा classic-the-talking-cave">
   <a class="card-art" href="stories/classic-the-talking-cave.html" aria-label="बोलने वाली गुफा">
     <span class="fallback" aria-hidden="true">🦁</span>
     <img src="book/colorful-illustrations/classic-the-talking-cave/scene-01-cover.webp" alt="बोलने वाली गुफा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10594,7 +11016,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8B%E0%A4%B2%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%97%E0%A5%81%E0%A4%AB%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-talking-cave.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बोलने वाली हाँडी classic-the-talking-pot">
+</article>
+<article class="story-card" data-search="बोलने वाली हाँडी classic-the-talking-pot">
   <a class="card-art" href="stories/classic-the-talking-pot.html" aria-label="बोलने वाली हाँडी">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-talking-pot/scene-01-cover.webp" alt="बोलने वाली हाँडी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10606,7 +11029,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8B%E0%A4%B2%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B9%E0%A4%BE%E0%A4%81%E0%A4%A1%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-talking-pot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="बोलने वाले अंडे classic-the-talking-eggs">
+</article>
+<article class="story-card" data-search="बोलने वाले अंडे classic-the-talking-eggs">
   <a class="card-art" href="stories/classic-the-talking-eggs.html" aria-label="बोलने वाले अंडे">
     <span class="fallback" aria-hidden="true">🥚</span>
     <img src="book/colorful-illustrations/classic-the-talking-eggs/scene-01-cover.webp" alt="बोलने वाले अंडे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10618,7 +11042,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8B%E0%A4%B2%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%87%20%E0%A4%85%E0%A4%82%E0%A4%A1%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-talking-eggs.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ब्राह्मण और आटे का बर्तन classic-the-brahmin-and-the-pot-of-flour">
+</article>
+<article class="story-card" data-search="ब्राह्मण और आटे का बर्तन classic-the-brahmin-and-the-pot-of-flour">
   <a class="card-art" href="stories/classic-the-brahmin-and-the-pot-of-flour.html" aria-label="ब्राह्मण और आटे का बर्तन">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-brahmin-and-the-pot-of-flour/scene-01-cover.webp" alt="ब्राह्मण और आटे का बर्तन — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10630,7 +11055,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%9F%E0%A5%87%20%E0%A4%95%E0%A4%BE%20%E0%A4%AC%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-brahmin-and-the-pot-of-flour.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ब्राह्मण और घड़ा classic-the-brahmin-and-the-pot">
+</article>
+<article class="story-card" data-search="ब्राह्मण और घड़ा classic-the-brahmin-and-the-pot">
   <a class="card-art" href="stories/classic-the-brahmin-and-the-pot.html" aria-label="ब्राह्मण और घड़ा">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-the-brahmin-and-the-pot/scene-01-cover.webp" alt="ब्राह्मण और घड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10642,7 +11068,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%20%E0%A4%94%E0%A4%B0%20%E0%A4%98%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-brahmin-and-the-pot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ब्राह्मण और घड़े classic-the-brahmin-and-the-pots">
+</article>
+<article class="story-card" data-search="ब्राह्मण और घड़े classic-the-brahmin-and-the-pots">
   <a class="card-art" href="stories/classic-the-brahmin-and-the-pots.html" aria-label="ब्राह्मण और घड़े">
     <span class="fallback" aria-hidden="true">🍲</span>
     <img src="book/colorful-illustrations/classic-the-brahmin-and-the-pots/scene-01-cover.webp" alt="ब्राह्मण और घड़े — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10654,7 +11081,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%20%E0%A4%94%E0%A4%B0%20%E0%A4%98%E0%A4%A1%E0%A4%BC%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-brahmin-and-the-pots.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ब्राह्मण और तीन ठग classic-the-brahmin-and-the-three-rogues">
+</article>
+<article class="story-card" data-search="ब्राह्मण और तीन ठग classic-the-brahmin-and-the-three-rogues">
   <a class="card-art" href="stories/classic-the-brahmin-and-the-three-rogues.html" aria-label="ब्राह्मण और तीन ठग">
     <span class="fallback" aria-hidden="true">🐐</span>
     <img src="book/colorful-illustrations/classic-the-brahmin-and-the-three-rogues/scene-01-cover.webp" alt="ब्राह्मण और तीन ठग — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10666,7 +11094,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%20%E0%A4%94%E0%A4%B0%20%E0%A4%A4%E0%A5%80%E0%A4%A8%20%E0%A4%A0%E0%A4%97%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-brahmin-and-the-three-rogues.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ब्राह्मण और नेवला classic-the-brahmin-and-the-mongoose">
+</article>
+<article class="story-card" data-search="ब्राह्मण और नेवला classic-the-brahmin-and-the-mongoose">
   <a class="card-art" href="stories/classic-the-brahmin-and-the-mongoose.html" aria-label="ब्राह्मण और नेवला">
     <span class="fallback" aria-hidden="true">🐾</span>
     <img src="book/colorful-illustrations/classic-the-brahmin-and-the-mongoose/scene-01-cover.webp" alt="ब्राह्मण और नेवला — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10678,7 +11107,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A5%87%E0%A4%B5%E0%A4%B2%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-brahmin-and-the-mongoose.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ब्राह्मण और बकरी classic-the-brahmin-and-the-goat">
+</article>
+<article class="story-card" data-search="ब्राह्मण और बकरी classic-the-brahmin-and-the-goat">
   <a class="card-art" href="stories/classic-the-brahmin-and-the-goat.html" aria-label="ब्राह्मण और बकरी">
     <span class="fallback" aria-hidden="true">🐐</span>
     <img src="book/colorful-illustrations/classic-the-brahmin-and-the-goat/scene-01-cover.webp" alt="ब्राह्मण और बकरी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10690,7 +11120,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%95%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-brahmin-and-the-goat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ब्राह्मण और मगरमच्छ classic-the-brahmin-and-the-crocodile">
+</article>
+<article class="story-card" data-search="ब्राह्मण और मगरमच्छ classic-the-brahmin-and-the-crocodile">
   <a class="card-art" href="stories/classic-the-brahmin-and-the-crocodile.html" aria-label="ब्राह्मण और मगरमच्छ">
     <span class="fallback" aria-hidden="true">🐊</span>
     <img src="book/colorful-illustrations/classic-the-brahmin-and-the-crocodile/scene-01-cover.webp" alt="ब्राह्मण और मगरमच्छ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10702,7 +11133,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A4%97%E0%A4%B0%E0%A4%AE%E0%A4%9A%E0%A5%8D%E0%A4%9B%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-brahmin-and-the-crocodile.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ब्राह्मण, चोर और भूत classic-the-brahmin-the-thief-and-the-ghost">
+</article>
+<article class="story-card" data-search="ब्राह्मण, चोर और भूत classic-the-brahmin-the-thief-and-the-ghost">
   <a class="card-art" href="stories/classic-the-brahmin-the-thief-and-the-ghost.html" aria-label="ब्राह्मण, चोर और भूत">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-brahmin-the-thief-and-the-ghost/scene-01-cover.webp" alt="ब्राह्मण, चोर और भूत — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10714,7 +11146,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%2C%20%E0%A4%9A%E0%A5%8B%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AD%E0%A5%82%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-brahmin-the-thief-and-the-ghost.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ब्रूनो कुत्ता और खरगोश classic-the-hound-and-the-hare">
+</article>
+<article class="story-card" data-search="ब्रूनो कुत्ता और खरगोश classic-the-hound-and-the-hare">
   <a class="card-art" href="stories/classic-the-hound-and-the-hare.html" aria-label="ब्रूनो कुत्ता और खरगोश">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-hound-and-the-hare/scene-01-cover.webp" alt="ब्रूनो कुत्ता और खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10726,7 +11159,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%82%E0%A4%A8%E0%A5%8B%20%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-hound-and-the-hare.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ब्रेमेन के संगीतकार classic-the-musicians-of-bremen">
+</article>
+<article class="story-card" data-search="ब्रेमेन के संगीतकार classic-the-musicians-of-bremen">
   <a class="card-art" href="stories/classic-the-musicians-of-bremen.html" aria-label="ब्रेमेन के संगीतकार">
     <span class="fallback" aria-hidden="true">🎵</span>
     <img src="book/colorful-illustrations/classic-the-musicians-of-bremen/scene-01-cover.webp" alt="ब्रेमेन के संगीतकार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10738,7 +11172,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE%E0%A5%87%E0%A4%A8%20%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%95%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-musicians-of-bremen.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="ब्रेमेन के संगीतकार जानवर classic-the-town-musicians-of-bremen">
+</article>
+<article class="story-card" data-search="ब्रेमेन के संगीतकार जानवर classic-the-town-musicians-of-bremen">
   <a class="card-art" href="stories/classic-the-town-musicians-of-bremen.html" aria-label="ब्रेमेन के संगीतकार जानवर">
     <span class="fallback" aria-hidden="true">🎶</span>
     <img src="book/colorful-illustrations/classic-the-town-musicians-of-bremen/scene-01-cover.webp" alt="ब्रेमेन के संगीतकार जानवर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10750,7 +11185,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE%E0%A5%87%E0%A4%A8%20%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%95%E0%A4%BE%E0%A4%B0%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%B5%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-town-musicians-of-bremen.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भालू और दो दोस्त classic-the-bear-and-the-two-travellers">
+</article>
+<article class="story-card" data-search="भालू और दो दोस्त classic-the-bear-and-the-two-travellers">
   <a class="card-art" href="stories/classic-the-bear-and-the-two-travellers.html" aria-label="भालू और दो दोस्त">
     <span class="fallback" aria-hidden="true">🐻</span>
     <img src="book/colorful-illustrations/classic-the-bear-and-the-two-travellers/scene-01-cover.webp" alt="भालू और दो दोस्त — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10762,7 +11198,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A4%BE%E0%A4%B2%E0%A5%82%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%8B%20%E0%A4%A6%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%A4%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-bear-and-the-two-travellers.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भालू और दो यात्री classic-the-bear-and-the-travellers">
+</article>
+<article class="story-card" data-search="भालू और दो यात्री classic-the-bear-and-the-travellers">
   <a class="card-art" href="stories/classic-the-bear-and-the-travellers.html" aria-label="भालू और दो यात्री">
     <span class="fallback" aria-hidden="true">🐻</span>
     <img src="book/colorful-illustrations/classic-the-bear-and-the-travellers/scene-01-cover.webp" alt="भालू और दो यात्री — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10774,7 +11211,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A4%BE%E0%A4%B2%E0%A5%82%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A5%8B%20%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-bear-and-the-travellers.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भूखा गीदड़ और ढोल classic-the-hungry-jackal-and-the-drums">
+</article>
+<article class="story-card" data-search="भूखा गीदड़ और ढोल classic-the-hungry-jackal-and-the-drums">
   <a class="card-art" href="stories/classic-the-hungry-jackal-and-the-drums.html" aria-label="भूखा गीदड़ और ढोल">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-hungry-jackal-and-the-drums/scene-01-cover.webp" alt="भूखा गीदड़ और ढोल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10786,7 +11224,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A5%82%E0%A4%96%E0%A4%BE%20%E0%A4%97%E0%A5%80%E0%A4%A6%E0%A4%A1%E0%A4%BC%20%E0%A4%94%E0%A4%B0%20%E0%A4%A2%E0%A5%8B%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-hungry-jackal-and-the-drums.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भेड़ के भेस में भेड़िया classic-the-wolf-in-sheeps-clothing">
+</article>
+<article class="story-card" data-search="भेड़ के भेस में भेड़िया classic-the-wolf-in-sheeps-clothing">
   <a class="card-art" href="stories/classic-the-wolf-in-sheeps-clothing.html" aria-label="भेड़ के भेस में भेड़िया">
     <span class="fallback" aria-hidden="true">🐺</span>
     <img src="book/colorful-illustrations/classic-the-wolf-in-sheeps-clothing/scene-01-cover.webp" alt="भेड़ के भेस में भेड़िया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10798,7 +11237,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A5%87%E0%A4%A1%E0%A4%BC%20%E0%A4%95%E0%A5%87%20%E0%A4%AD%E0%A5%87%E0%A4%B8%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AD%E0%A5%87%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wolf-in-sheeps-clothing.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भेड़िया और घर का कुत्ता classic-the-wolf-and-the-house-dog">
+</article>
+<article class="story-card" data-search="भेड़िया और घर का कुत्ता classic-the-wolf-and-the-house-dog">
   <a class="card-art" href="stories/classic-the-wolf-and-the-house-dog.html" aria-label="भेड़िया और घर का कुत्ता">
     <span class="fallback" aria-hidden="true">🐺</span>
     <img src="book/colorful-illustrations/classic-the-wolf-and-the-house-dog/scene-01-cover.webp" alt="भेड़िया और घर का कुत्ता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10810,7 +11250,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A5%87%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%98%E0%A4%B0%20%E0%A4%95%E0%A4%BE%20%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wolf-and-the-house-dog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भेड़िया और मेमना classic-the-wolf-and-the-lamb">
+</article>
+<article class="story-card" data-search="भेड़िया और मेमना classic-the-wolf-and-the-lamb">
   <a class="card-art" href="stories/classic-the-wolf-and-the-lamb.html" aria-label="भेड़िया और मेमना">
     <span class="fallback" aria-hidden="true">🐺</span>
     <img src="book/colorful-illustrations/classic-the-wolf-and-the-lamb/scene-01-cover.webp" alt="भेड़िया और मेमना — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10822,7 +11263,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A5%87%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%AE%E0%A4%A8%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wolf-and-the-lamb.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भेड़िया और लोमड़ी classic-the-wolf-and-the-fox">
+</article>
+<article class="story-card" data-search="भेड़िया और लोमड़ी classic-the-wolf-and-the-fox">
   <a class="card-art" href="stories/classic-the-wolf-and-the-fox.html" aria-label="भेड़िया और लोमड़ी">
     <span class="fallback" aria-hidden="true">🐺</span>
     <img src="book/colorful-illustrations/classic-the-wolf-and-the-fox/scene-01-cover.webp" alt="भेड़िया और लोमड़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10834,7 +11276,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A5%87%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wolf-and-the-fox.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भेड़िया और सात छोटी बकरियाँ classic-the-wolf-and-the-seven-little-goats">
+</article>
+<article class="story-card" data-search="भेड़िया और सात छोटी बकरियाँ classic-the-wolf-and-the-seven-little-goats">
   <a class="card-art" href="stories/classic-the-wolf-and-the-seven-little-goats.html" aria-label="भेड़िया और सात छोटी बकरियाँ">
     <span class="fallback" aria-hidden="true">🐺</span>
     <img src="book/colorful-illustrations/classic-the-wolf-and-the-seven-little-goats/scene-01-cover.webp" alt="भेड़िया और सात छोटी बकरियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10846,7 +11289,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A5%87%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%A4%20%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%AC%E0%A4%95%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wolf-and-the-seven-little-goats.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भेड़िया और सात बकरी के बच्चे classic-the-wolf-and-the-seven-young-goats">
+</article>
+<article class="story-card" data-search="भेड़िया और सात बकरी के बच्चे classic-the-wolf-and-the-seven-young-goats">
   <a class="card-art" href="stories/classic-the-wolf-and-the-seven-young-goats.html" aria-label="भेड़िया और सात बकरी के बच्चे">
     <span class="fallback" aria-hidden="true">🐺</span>
     <img src="book/colorful-illustrations/classic-the-wolf-and-the-seven-young-goats/scene-01-cover.webp" alt="भेड़िया और सात बकरी के बच्चे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10858,7 +11302,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A5%87%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%A4%20%E0%A4%AC%E0%A4%95%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wolf-and-the-seven-young-goats.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भेड़िया और सारस classic-the-wolf-and-the-crane">
+</article>
+<article class="story-card" data-search="भेड़िया और सारस classic-the-wolf-and-the-crane">
   <a class="card-art" href="stories/classic-the-wolf-and-the-crane.html" aria-label="भेड़िया और सारस">
     <span class="fallback" aria-hidden="true">🐺</span>
     <img src="book/colorful-illustrations/classic-the-wolf-and-the-crane/scene-01-cover.webp" alt="भेड़िया और सारस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10870,7 +11315,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A5%87%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wolf-and-the-crane.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भैंसा और बंदर classic-the-buffalo-and-the-monkey">
+</article>
+<article class="story-card" data-search="भैंसा और बंदर classic-the-buffalo-and-the-monkey">
   <a class="card-art" href="stories/classic-the-buffalo-and-the-monkey.html" aria-label="भैंसा और बंदर">
     <span class="fallback" aria-hidden="true">🐃</span>
     <img src="book/colorful-illustrations/classic-the-buffalo-and-the-monkey/scene-01-cover.webp" alt="भैंसा और बंदर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10882,7 +11328,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A5%88%E0%A4%82%E0%A4%B8%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-buffalo-and-the-monkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="भोला इवान classic-ivan-the-fool">
+</article>
+<article class="story-card" data-search="भोला इवान classic-ivan-the-fool">
   <a class="card-art" href="stories/classic-ivan-the-fool.html" aria-label="भोला इवान">
     <span class="fallback" aria-hidden="true">🐴</span>
     <img src="book/colorful-illustrations/classic-ivan-the-fool/scene-01-cover.webp" alt="भोला इवान — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10894,7 +11341,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AD%E0%A5%8B%E0%A4%B2%E0%A4%BE%20%E0%A4%87%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-ivan-the-fool.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मंदिर की घंटी और बंदर classic-the-temple-bell-and-the-monkeys">
+</article>
+<article class="story-card" data-search="मंदिर की घंटी और बंदर classic-the-temple-bell-and-the-monkeys">
   <a class="card-art" href="stories/classic-the-temple-bell-and-the-monkeys.html" aria-label="मंदिर की घंटी और बंदर">
     <span class="fallback" aria-hidden="true">🔔</span>
     <img src="book/colorful-illustrations/classic-the-temple-bell-and-the-monkeys/scene-01-cover.webp" alt="मंदिर की घंटी और बंदर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10906,7 +11354,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-temple-bell-and-the-monkeys.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मखमली खरगोश classic-the-velveteen-rabbit">
+</article>
+<article class="story-card" data-search="मखमली खरगोश classic-the-velveteen-rabbit">
   <a class="card-art" href="stories/classic-the-velveteen-rabbit.html" aria-label="मखमली खरगोश">
     <span class="fallback" aria-hidden="true">🐰</span>
     <img src="book/colorful-illustrations/classic-the-velveteen-rabbit/scene-01-cover.webp" alt="मखमली खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10918,7 +11367,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%96%E0%A4%AE%E0%A4%B2%E0%A5%80%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-velveteen-rabbit.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मच्छर और शेर classic-the-gnat-and-the-lion">
+</article>
+<article class="story-card" data-search="मच्छर और शेर classic-the-gnat-and-the-lion">
   <a class="card-art" href="stories/classic-the-gnat-and-the-lion.html" aria-label="मच्छर और शेर">
     <span class="fallback" aria-hidden="true">🪰</span>
     <img src="book/colorful-illustrations/classic-the-gnat-and-the-lion/scene-01-cover.webp" alt="मच्छर और शेर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10930,7 +11380,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-gnat-and-the-lion.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मच्छर लोगों के कानों में क्यों भिनभिनाते हैं classic-why-the-mosquitoes-buzz-in-peoples-ears">
+</article>
+<article class="story-card" data-search="मच्छर लोगों के कानों में क्यों भिनभिनाते हैं classic-why-the-mosquitoes-buzz-in-peoples-ears">
   <a class="card-art" href="stories/classic-why-the-mosquitoes-buzz-in-peoples-ears.html" aria-label="मच्छर लोगों के कानों में क्यों भिनभिनाते हैं">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-why-the-mosquitoes-buzz-in-peoples-ears/scene-01-cover.webp" alt="मच्छर लोगों के कानों में क्यों भिनभिनाते हैं — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10942,7 +11393,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%B0%20%E0%A4%B2%E0%A5%8B%E0%A4%97%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%87%20%E0%A4%95%E0%A4%BE%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%AD%E0%A4%BF%E0%A4%A8%E0%A4%AD%E0%A4%BF%E0%A4%A8%E0%A4%BE%E0%A4%A4%E0%A5%87%20%E0%A4%B9%E0%A5%88%E0%A4%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-why-the-mosquitoes-buzz-in-peoples-ears.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मछलियों का राजा classic-the-fish-king">
+</article>
+<article class="story-card" data-search="मछलियों का राजा classic-the-fish-king">
   <a class="card-art" href="stories/classic-the-fish-king.html" aria-label="मछलियों का राजा">
     <span class="fallback" aria-hidden="true">🐟</span>
     <img src="book/colorful-illustrations/classic-the-fish-king/scene-01-cover.webp" alt="मछलियों का राजा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10954,7 +11406,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%9B%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A4%BE%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fish-king.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मछुआरा और जिन्न classic-the-fisherman-and-the-genie">
+</article>
+<article class="story-card" data-search="मछुआरा और जिन्न classic-the-fisherman-and-the-genie">
   <a class="card-art" href="stories/classic-the-fisherman-and-the-genie.html" aria-label="मछुआरा और जिन्न">
     <span class="fallback" aria-hidden="true">🎣</span>
     <img src="book/colorful-illustrations/classic-the-fisherman-and-the-genie/scene-01-cover.webp" alt="मछुआरा और जिन्न — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10966,7 +11419,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%9B%E0%A5%81%E0%A4%86%E0%A4%B0%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fisherman-and-the-genie.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मछुआरा और नन्ही मछली classic-the-fisherman-and-the-little-fish">
+</article>
+<article class="story-card" data-search="मछुआरा और नन्ही मछली classic-the-fisherman-and-the-little-fish">
   <a class="card-art" href="stories/classic-the-fisherman-and-the-little-fish.html" aria-label="मछुआरा और नन्ही मछली">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-fisherman-and-the-little-fish/scene-01-cover.webp" alt="मछुआरा और नन्ही मछली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10978,7 +11432,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%9B%E0%A5%81%E0%A4%86%E0%A4%B0%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A4%A8%E0%A5%8D%E0%A4%B9%E0%A5%80%20%E0%A4%AE%E0%A4%9B%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fisherman-and-the-little-fish.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मछुआरा और मछली classic-the-fisherman-and-the-fish">
+</article>
+<article class="story-card" data-search="मछुआरा और मछली classic-the-fisherman-and-the-fish">
   <a class="card-art" href="stories/classic-the-fisherman-and-the-fish.html" aria-label="मछुआरा और मछली">
     <span class="fallback" aria-hidden="true">🐟</span>
     <img src="book/colorful-illustrations/classic-the-fisherman-and-the-fish/scene-01-cover.webp" alt="मछुआरा और मछली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -10990,7 +11445,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%9B%E0%A5%81%E0%A4%86%E0%A4%B0%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A4%9B%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fisherman-and-the-fish.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मछुआरा और सुनहरी मछली classic-the-fisherman-and-the-golden-fish">
+</article>
+<article class="story-card" data-search="मछुआरा और सुनहरी मछली classic-the-fisherman-and-the-golden-fish">
   <a class="card-art" href="stories/classic-the-fisherman-and-the-golden-fish.html" aria-label="मछुआरा और सुनहरी मछली">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-fisherman-and-the-golden-fish/scene-01-cover.webp" alt="मछुआरा और सुनहरी मछली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11002,7 +11458,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%9B%E0%A5%81%E0%A4%86%E0%A4%B0%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%80%20%E0%A4%AE%E0%A4%9B%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fisherman-and-the-golden-fish.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मज़दूर और बुलबुल classic-the-labourer-and-the-nightingale">
+</article>
+<article class="story-card" data-search="मज़दूर और बुलबुल classic-the-labourer-and-the-nightingale">
   <a class="card-art" href="stories/classic-the-labourer-and-the-nightingale.html" aria-label="मज़दूर और बुलबुल">
     <span class="fallback" aria-hidden="true">🎵</span>
     <img src="book/colorful-illustrations/classic-the-labourer-and-the-nightingale/scene-01-cover.webp" alt="मज़दूर और बुलबुल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11014,7 +11471,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%9C%E0%A4%BC%E0%A4%A6%E0%A5%82%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%81%E0%A4%B2%E0%A4%AC%E0%A5%81%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-labourer-and-the-nightingale.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मधुमक्खियाँ और ड्रोन classic-the-bees-and-the-drones">
+</article>
+<article class="story-card" data-search="मधुमक्खियाँ और ड्रोन classic-the-bees-and-the-drones">
   <a class="card-art" href="stories/classic-the-bees-and-the-drones.html" aria-label="मधुमक्खियाँ और ड्रोन">
     <span class="fallback" aria-hidden="true">🐝</span>
     <img src="book/colorful-illustrations/classic-the-bees-and-the-drones/scene-01-cover.webp" alt="मधुमक्खियाँ और ड्रोन — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11026,7 +11484,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%A7%E0%A5%81%E0%A4%AE%E0%A4%95%E0%A5%8D%E0%A4%96%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E0%A4%94%E0%A4%B0%20%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-bees-and-the-drones.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="माँ होल्ले classic-mother-holle">
+</article>
+<article class="story-card" data-search="माँ होल्ले classic-mother-holle">
   <a class="card-art" href="stories/classic-mother-holle.html" aria-label="माँ होल्ले">
     <span class="fallback" aria-hidden="true">❄️</span>
     <img src="book/colorful-illustrations/classic-mother-holle/scene-01-cover.webp" alt="माँ होल्ले — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11038,7 +11497,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%BE%E0%A4%81%20%E0%A4%B9%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-mother-holle.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मिली और बंटू classic-the-louse-and-the-bedbug">
+</article>
+<article class="story-card" data-search="मिली और बंटू classic-the-louse-and-the-bedbug">
   <a class="card-art" href="stories/classic-the-louse-and-the-bedbug.html" aria-label="मिली और बंटू">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-louse-and-the-bedbug/scene-01-cover.webp" alt="मिली और बंटू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11050,7 +11510,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%82%E0%A4%9F%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-louse-and-the-bedbug.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मीठा दलिया classic-sweet-porridge">
+</article>
+<article class="story-card" data-search="मीठा दलिया classic-sweet-porridge">
   <a class="card-art" href="stories/classic-sweet-porridge.html" aria-label="मीठा दलिया">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-sweet-porridge/scene-01-cover.webp" alt="मीठा दलिया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11062,7 +11523,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A4%BE%20%E0%A4%A6%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-sweet-porridge.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मीठी खीर classic-the-sweet-porridge">
+</article>
+<article class="story-card" data-search="मीठी खीर classic-the-sweet-porridge">
   <a class="card-art" href="stories/classic-the-sweet-porridge.html" aria-label="मीठी खीर">
     <span class="fallback" aria-hidden="true">🥣</span>
     <img src="book/colorful-illustrations/classic-the-sweet-porridge/scene-01-cover.webp" alt="मीठी खीर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11074,7 +11536,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%80%20%E0%A4%96%E0%A5%80%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-sweet-porridge.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मुफ़ारो की सुंदर बेटियाँ classic-mufaros-beautiful-daughters">
+</article>
+<article class="story-card" data-search="मुफ़ारो की सुंदर बेटियाँ classic-mufaros-beautiful-daughters">
   <a class="card-art" href="stories/classic-mufaros-beautiful-daughters.html" aria-label="मुफ़ारो की सुंदर बेटियाँ">
     <span class="fallback" aria-hidden="true">🌸</span>
     <img src="book/colorful-illustrations/classic-mufaros-beautiful-daughters/scene-01-cover.webp" alt="मुफ़ारो की सुंदर बेटियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11086,7 +11549,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A4%BE%E0%A4%B0%E0%A5%8B%20%E0%A4%95%E0%A5%80%20%E0%A4%B8%E0%A5%81%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-mufaros-beautiful-daughters.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मुर्गा और मोती classic-the-cock-and-the-pearl">
+</article>
+<article class="story-card" data-search="मुर्गा और मोती classic-the-cock-and-the-pearl">
   <a class="card-art" href="stories/classic-the-cock-and-the-pearl.html" aria-label="मुर्गा और मोती">
     <span class="fallback" aria-hidden="true">🐓</span>
     <img src="book/colorful-illustrations/classic-the-cock-and-the-pearl/scene-01-cover.webp" alt="मुर्गा और मोती — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11098,7 +11562,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A5%8B%E0%A4%A4%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-cock-and-the-pearl.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मुल्ला नसरुद्दीन और अँगूठी classic-nasruddin-and-the-ring">
+</article>
+<article class="story-card" data-search="मुल्ला नसरुद्दीन और अँगूठी classic-nasruddin-and-the-ring">
   <a class="card-art" href="stories/classic-nasruddin-and-the-ring.html" aria-label="मुल्ला नसरुद्दीन और अँगूठी">
     <span class="fallback" aria-hidden="true">💍</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-ring/scene-01-cover.webp" alt="मुल्ला नसरुद्दीन और अँगूठी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11110,7 +11575,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%81%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE%20%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%85%E0%A4%81%E0%A4%97%E0%A5%82%E0%A4%A0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-ring.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मुल्ला नसरुद्दीन और गधा classic-nasruddin-and-the-donkey">
+</article>
+<article class="story-card" data-search="मुल्ला नसरुद्दीन और गधा classic-nasruddin-and-the-donkey">
   <a class="card-art" href="stories/classic-nasruddin-and-the-donkey.html" aria-label="मुल्ला नसरुद्दीन और गधा">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-donkey/scene-01-cover.webp" alt="मुल्ला नसरुद्दीन और गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11122,7 +11588,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%81%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE%20%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-donkey.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मुल्ला नसरुद्दीन और चाबी classic-nasruddin-and-the-key">
+</article>
+<article class="story-card" data-search="मुल्ला नसरुद्दीन और चाबी classic-nasruddin-and-the-key">
   <a class="card-art" href="stories/classic-nasruddin-and-the-key.html" aria-label="मुल्ला नसरुद्दीन और चाबी">
     <span class="fallback" aria-hidden="true">🔑</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-key/scene-01-cover.webp" alt="मुल्ला नसरुद्दीन और चाबी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11134,7 +11601,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%81%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE%20%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BE%E0%A4%AC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-key.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मुल्ला नसरुद्दीन और विद्वान classic-nasruddin-and-the-scholar">
+</article>
+<article class="story-card" data-search="मुल्ला नसरुद्दीन और विद्वान classic-nasruddin-and-the-scholar">
   <a class="card-art" href="stories/classic-nasruddin-and-the-scholar.html" aria-label="मुल्ला नसरुद्दीन और विद्वान">
     <span class="fallback" aria-hidden="true">📚</span>
     <img src="book/colorful-illustrations/classic-nasruddin-and-the-scholar/scene-01-cover.webp" alt="मुल्ला नसरुद्दीन और विद्वान — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11146,7 +11614,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%81%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE%20%E0%A4%A8%E0%A4%B8%E0%A4%B0%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-nasruddin-and-the-scholar.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मेंढक और कुआँ classic-the-frogs-and-the-well">
+</article>
+<article class="story-card" data-search="मेंढक और कुआँ classic-the-frogs-and-the-well">
   <a class="card-art" href="stories/classic-the-frogs-and-the-well.html" aria-label="मेंढक और कुआँ">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-frogs-and-the-well/scene-01-cover.webp" alt="मेंढक और कुआँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11158,7 +11627,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%81%E0%A4%86%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-frogs-and-the-well.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मेंढक और बैल classic-the-frog-and-the-ox">
+</article>
+<article class="story-card" data-search="मेंढक और बैल classic-the-frog-and-the-ox">
   <a class="card-art" href="stories/classic-the-frog-and-the-ox.html" aria-label="मेंढक और बैल">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-frog-and-the-ox/scene-01-cover.webp" alt="मेंढक और बैल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11170,7 +11640,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%88%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-frog-and-the-ox.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मेंढक और बैल classic-the-frogs-and-the-ox">
+</article>
+<article class="story-card" data-search="मेंढक और बैल classic-the-frogs-and-the-ox">
   <a class="card-art" href="stories/classic-the-frogs-and-the-ox.html" aria-label="मेंढक और बैल">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-frogs-and-the-ox/scene-01-cover.webp" alt="मेंढक और बैल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11182,7 +11653,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%88%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-frogs-and-the-ox.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मेंढक और साँप classic-the-frogs-and-the-snake">
+</article>
+<article class="story-card" data-search="मेंढक और साँप classic-the-frogs-and-the-snake">
   <a class="card-art" href="stories/classic-the-frogs-and-the-snake.html" aria-label="मेंढक और साँप">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-frogs-and-the-snake/scene-01-cover.webp" alt="मेंढक और साँप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11194,7 +11666,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%81%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-frogs-and-the-snake.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मेंढक और साँप classic-the-frog-and-the-snake">
+</article>
+<article class="story-card" data-search="मेंढक और साँप classic-the-frog-and-the-snake">
   <a class="card-art" href="stories/classic-the-frog-and-the-snake.html" aria-label="मेंढक और साँप">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-frog-and-the-snake/scene-01-cover.webp" alt="मेंढक और साँप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11206,7 +11679,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%81%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-frog-and-the-snake.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मेंढक राजकुमारी classic-the-frog-princess">
+</article>
+<article class="story-card" data-search="मेंढक राजकुमारी classic-the-frog-princess">
   <a class="card-art" href="stories/classic-the-frog-princess.html" aria-label="मेंढक राजकुमारी">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-frog-princess/scene-01-cover.webp" alt="मेंढक राजकुमारी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11218,7 +11692,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-frog-princess.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मेंढकों को चाहिए था एक राजा classic-the-frogs-who-desired-a-king">
+</article>
+<article class="story-card" data-search="मेंढकों को चाहिए था एक राजा classic-the-frogs-who-desired-a-king">
   <a class="card-art" href="stories/classic-the-frogs-who-desired-a-king.html" aria-label="मेंढकों को चाहिए था एक राजा">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-frogs-who-desired-a-king/scene-01-cover.webp" alt="मेंढकों को चाहिए था एक राजा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11230,7 +11705,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%8B%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%20%E0%A4%A5%E0%A4%BE%20%E0%A4%8F%E0%A4%95%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-frogs-who-desired-a-king.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मोंटू और उसकी माँ classic-the-mole-and-his-mother">
+</article>
+<article class="story-card" data-search="मोंटू और उसकी माँ classic-the-mole-and-his-mother">
   <a class="card-art" href="stories/classic-the-mole-and-his-mother.html" aria-label="मोंटू और उसकी माँ">
     <span class="fallback" aria-hidden="true">🦔</span>
     <img src="book/colorful-illustrations/classic-the-mole-and-his-mother/scene-01-cover.webp" alt="मोंटू और उसकी माँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11242,7 +11718,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%8B%E0%A4%82%E0%A4%9F%E0%A5%82%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mole-and-his-mother.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मोची और नन्हे एल्फ़ classic-the-shoemaker-and-the-elves">
+</article>
+<article class="story-card" data-search="मोची और नन्हे एल्फ़ classic-the-shoemaker-and-the-elves">
   <a class="card-art" href="stories/classic-the-shoemaker-and-the-elves.html" aria-label="मोची और नन्हे एल्फ़">
     <span class="fallback" aria-hidden="true">👞</span>
     <img src="book/colorful-illustrations/classic-the-shoemaker-and-the-elves/scene-01-cover.webp" alt="मोची और नन्हे एल्फ़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11254,7 +11731,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%8B%E0%A4%9A%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A4%A8%E0%A5%8D%E0%A4%B9%E0%A5%87%20%E0%A4%8F%E0%A4%B2%E0%A5%8D%E0%A4%AB%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-shoemaker-and-the-elves.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मोती और उसकी हड्डी classic-the-dog-and-his-bone">
+</article>
+<article class="story-card" data-search="मोती और उसकी हड्डी classic-the-dog-and-his-bone">
   <a class="card-art" href="stories/classic-the-dog-and-his-bone.html" aria-label="मोती और उसकी हड्डी">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-dog-and-his-bone/scene-01-cover.webp" alt="मोती और उसकी हड्डी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11266,7 +11744,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%8B%E0%A4%A4%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%80%20%E0%A4%B9%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dog-and-his-bone.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मोमोतारो, आड़ू वाला बच्चा classic-momotaro-the-peach-boy">
+</article>
+<article class="story-card" data-search="मोमोतारो, आड़ू वाला बच्चा classic-momotaro-the-peach-boy">
   <a class="card-art" href="stories/classic-momotaro-the-peach-boy.html" aria-label="मोमोतारो, आड़ू वाला बच्चा">
     <span class="fallback" aria-hidden="true">🍑</span>
     <img src="book/colorful-illustrations/classic-momotaro-the-peach-boy/scene-01-cover.webp" alt="मोमोतारो, आड़ू वाला बच्चा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11278,7 +11757,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%8B%E0%A4%AE%E0%A5%8B%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8B%2C%20%E0%A4%86%E0%A4%A1%E0%A4%BC%E0%A5%82%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%AC%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-momotaro-the-peach-boy.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मोमोतारो, आड़ू वाला लड़का classic-momotaro">
+</article>
+<article class="story-card" data-search="मोमोतारो, आड़ू वाला लड़का classic-momotaro">
   <a class="card-art" href="stories/classic-momotaro.html" aria-label="मोमोतारो, आड़ू वाला लड़का">
     <span class="fallback" aria-hidden="true">🍑</span>
     <img src="book/colorful-illustrations/classic-momotaro/scene-01-cover.webp" alt="मोमोतारो, आड़ू वाला लड़का — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11290,7 +11770,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%8B%E0%A4%AE%E0%A5%8B%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8B%2C%20%E0%A4%86%E0%A4%A1%E0%A4%BC%E0%A5%82%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-momotaro.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मोर और कौआ classic-the-peacock-and-the-crow">
+</article>
+<article class="story-card" data-search="मोर और कौआ classic-the-peacock-and-the-crow">
   <a class="card-art" href="stories/classic-the-peacock-and-the-crow.html" aria-label="मोर और कौआ">
     <span class="fallback" aria-hidden="true">🐓</span>
     <img src="book/colorful-illustrations/classic-the-peacock-and-the-crow/scene-01-cover.webp" alt="मोर और कौआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11302,7 +11783,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%8B%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8C%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-peacock-and-the-crow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मोर और जूनो classic-the-peacock-and-juno">
+</article>
+<article class="story-card" data-search="मोर और जूनो classic-the-peacock-and-juno">
   <a class="card-art" href="stories/classic-the-peacock-and-juno.html" aria-label="मोर और जूनो">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-peacock-and-juno/scene-01-cover.webp" alt="मोर और जूनो — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11314,7 +11796,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%8B%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A5%82%E0%A4%A8%E0%A5%8B%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-peacock-and-juno.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मोर और सारस classic-the-peacock-and-the-crane">
+</article>
+<article class="story-card" data-search="मोर और सारस classic-the-peacock-and-the-crane">
   <a class="card-art" href="stories/classic-the-peacock-and-the-crane.html" aria-label="मोर और सारस">
     <span class="fallback" aria-hidden="true">🦚</span>
     <img src="book/colorful-illustrations/classic-the-peacock-and-the-crane/scene-01-cover.webp" alt="मोर और सारस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11326,7 +11809,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%8B%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-peacock-and-the-crane.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="मोर के पंखों वाली चिड़िया classic-the-jay-in-peacock-feathers">
+</article>
+<article class="story-card" data-search="मोर के पंखों वाली चिड़िया classic-the-jay-in-peacock-feathers">
   <a class="card-art" href="stories/classic-the-jay-in-peacock-feathers.html" aria-label="मोर के पंखों वाली चिड़िया">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-jay-in-peacock-feathers/scene-01-cover.webp" alt="मोर के पंखों वाली चिड़िया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11338,7 +11822,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AE%E0%A5%8B%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AA%E0%A4%82%E0%A4%96%E0%A5%8B%E0%A4%82%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%9A%E0%A4%BF%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-jay-in-peacock-feathers.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="यात्री और भालू classic-the-traveller-and-the-bear">
+</article>
+<article class="story-card" data-search="यात्री और भालू classic-the-traveller-and-the-bear">
   <a class="card-art" href="stories/classic-the-traveller-and-the-bear.html" aria-label="यात्री और भालू">
     <span class="fallback" aria-hidden="true">🐻</span>
     <img src="book/colorful-illustrations/classic-the-traveller-and-the-bear/scene-01-cover.webp" alt="यात्री और भालू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11350,7 +11835,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%AD%E0%A4%BE%E0%A4%B2%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-traveller-and-the-bear.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="रफ़ू वाली सुई classic-the-darning-needle">
+</article>
+<article class="story-card" data-search="रफ़ू वाली सुई classic-the-darning-needle">
   <a class="card-art" href="stories/classic-the-darning-needle.html" aria-label="रफ़ू वाली सुई">
     <span class="fallback" aria-hidden="true">🪡</span>
     <img src="book/colorful-illustrations/classic-the-darning-needle/scene-01-cover.webp" alt="रफ़ू वाली सुई — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11362,7 +11848,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B0%E0%A4%AB%E0%A4%BC%E0%A5%82%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B8%E0%A5%81%E0%A4%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-darning-needle.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="रम्पेलस्टिल्टस्किन classic-rumpelstiltskin">
+</article>
+<article class="story-card" data-search="रम्पेलस्टिल्टस्किन classic-rumpelstiltskin">
   <a class="card-art" href="stories/classic-rumpelstiltskin.html" aria-label="रम्पेलस्टिल्टस्किन">
     <span class="fallback" aria-hidden="true">🧵</span>
     <img src="book/colorful-illustrations/classic-rumpelstiltskin/scene-01-cover.webp" alt="रम्पेलस्टिल्टस्किन — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11374,7 +11861,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B0%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A5%87%E0%A4%B2%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BF%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-rumpelstiltskin.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="राजकुमारी और मटर classic-the-princess-and-the-pea">
+</article>
+<article class="story-card" data-search="राजकुमारी और मटर classic-the-princess-and-the-pea">
   <a class="card-art" href="stories/classic-the-princess-and-the-pea.html" aria-label="राजकुमारी और मटर">
     <span class="fallback" aria-hidden="true">👸</span>
     <img src="book/colorful-illustrations/classic-the-princess-and-the-pea/scene-01-cover.webp" alt="राजकुमारी और मटर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11386,7 +11874,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A4%9F%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-princess-and-the-pea.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="राजकुमारी और मेंढक classic-the-princess-and-the-frog">
+</article>
+<article class="story-card" data-search="राजकुमारी और मेंढक classic-the-princess-and-the-frog">
   <a class="card-art" href="stories/classic-the-princess-and-the-frog.html" aria-label="राजकुमारी और मेंढक">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-princess-and-the-frog/scene-01-cover.webp" alt="राजकुमारी और मेंढक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11398,7 +11887,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-princess-and-the-frog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="राजा और बाज़ classic-the-king-and-the-falcon">
+</article>
+<article class="story-card" data-search="राजा और बाज़ classic-the-king-and-the-falcon">
   <a class="card-art" href="stories/classic-the-king-and-the-falcon.html" aria-label="राजा और बाज़">
     <span class="fallback" aria-hidden="true">🕊️</span>
     <img src="book/colorful-illustrations/classic-the-king-and-the-falcon/scene-01-cover.webp" alt="राजा और बाज़ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11410,7 +11900,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-king-and-the-falcon.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="राजा थ्रशबीयर्ड classic-king-thrushbeard">
+</article>
+<article class="story-card" data-search="राजा थ्रशबीयर्ड classic-king-thrushbeard">
   <a class="card-art" href="stories/classic-king-thrushbeard.html" aria-label="राजा थ्रशबीयर्ड">
     <span class="fallback" aria-hidden="true">👑</span>
     <img src="book/colorful-illustrations/classic-king-thrushbeard/scene-01-cover.webp" alt="राजा थ्रशबीयर्ड — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11422,7 +11913,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E0%A4%A5%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%AC%E0%A5%80%E0%A4%AF%E0%A4%B0%E0%A5%8D%E0%A4%A1%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-king-thrushbeard.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="राजा माँगने वाले मेंढक classic-the-frogs-asking-for-a-king">
+</article>
+<article class="story-card" data-search="राजा माँगने वाले मेंढक classic-the-frogs-asking-for-a-king">
   <a class="card-art" href="stories/classic-the-frogs-asking-for-a-king.html" aria-label="राजा माँगने वाले मेंढक">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-frogs-asking-for-a-king/scene-01-cover.webp" alt="राजा माँगने वाले मेंढक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11434,7 +11926,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%97%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-frogs-asking-for-a-king.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="रानी मधुमक्खी classic-the-queen-bee">
+</article>
+<article class="story-card" data-search="रानी मधुमक्खी classic-the-queen-bee">
   <a class="card-art" href="stories/classic-the-queen-bee.html" aria-label="रानी मधुमक्खी">
     <span class="fallback" aria-hidden="true">🐝</span>
     <img src="book/colorful-illustrations/classic-the-queen-bee/scene-01-cover.webp" alt="रानी मधुमक्खी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11446,7 +11939,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A5%80%20%E0%A4%AE%E0%A4%A7%E0%A5%81%E0%A4%AE%E0%A4%95%E0%A5%8D%E0%A4%96%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-queen-bee.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="रापुन्ज़ेल classic-rapunzel">
+</article>
+<article class="story-card" data-search="रापुन्ज़ेल classic-rapunzel">
   <a class="card-art" href="stories/classic-rapunzel.html" aria-label="रापुन्ज़ेल">
     <span class="fallback" aria-hidden="true">🏰</span>
     <img src="book/colorful-illustrations/classic-rapunzel/scene-01-cover.webp" alt="रापुन्ज़ेल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11458,7 +11952,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B0%E0%A4%BE%E0%A4%AA%E0%A5%81%E0%A4%A8%E0%A5%8D%E0%A4%9C%E0%A4%BC%E0%A5%87%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-rapunzel.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लकड़ियों का गट्ठर classic-the-bundle-of-sticks">
+</article>
+<article class="story-card" data-search="लकड़ियों का गट्ठर classic-the-bundle-of-sticks">
   <a class="card-art" href="stories/classic-the-bundle-of-sticks.html" aria-label="लकड़ियों का गट्ठर">
     <span class="fallback" aria-hidden="true">🪵</span>
     <img src="book/colorful-illustrations/classic-the-bundle-of-sticks/scene-01-cover.webp" alt="लकड़ियों का गट्ठर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11470,7 +11965,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A4%BE%20%E0%A4%97%E0%A4%9F%E0%A5%8D%E0%A4%A0%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-bundle-of-sticks.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लड़का और उत्तरी हवा classic-the-lad-and-the-north-wind">
+</article>
+<article class="story-card" data-search="लड़का और उत्तरी हवा classic-the-lad-and-the-north-wind">
   <a class="card-art" href="stories/classic-the-lad-and-the-north-wind.html" aria-label="लड़का और उत्तरी हवा">
     <span class="fallback" aria-hidden="true">🍃</span>
     <img src="book/colorful-illustrations/classic-the-lad-and-the-north-wind/scene-01-cover.webp" alt="लड़का और उत्तरी हवा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11651,7 +12147,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AA%E0%A4%B9%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%AC%E0%A4%BE%E0%A4%A6%E0%A4%BE%E0%A4%AE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-boy-and-the-filberts.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लड़का और मेंढक classic-the-boy-and-the-frogs">
+</article>
+<article class="story-card" data-search="लड़का और मेंढक classic-the-boy-and-the-frogs">
   <a class="card-art" href="stories/classic-the-boy-and-the-frogs.html" aria-label="लड़का और मेंढक">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-boy-and-the-frogs/scene-01-cover.webp" alt="लड़का और मेंढक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11663,7 +12160,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-boy-and-the-frogs.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लड़ाकू बटेर classic-the-quarrelsome-quails">
+</article>
+<article class="story-card" data-search="लड़ाकू बटेर classic-the-quarrelsome-quails">
   <a class="card-art" href="stories/classic-the-quarrelsome-quails.html" aria-label="लड़ाकू बटेर">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-quarrelsome-quails/scene-01-cover.webp" alt="लड़ाकू बटेर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11675,7 +12173,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%BE%E0%A4%95%E0%A5%82%20%E0%A4%AC%E0%A4%9F%E0%A5%87%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-quarrelsome-quails.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लवा और किसान classic-the-lark-and-the-farmer">
+</article>
+<article class="story-card" data-search="लवा और किसान classic-the-lark-and-the-farmer">
   <a class="card-art" href="stories/classic-the-lark-and-the-farmer.html" aria-label="लवा और किसान">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-lark-and-the-farmer/scene-01-cover.webp" alt="लवा और किसान — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11687,7 +12186,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A4%B5%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%BF%E0%A4%B8%E0%A4%BE%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-lark-and-the-farmer.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लाल ऊनी दस्ताना classic-the-mitten">
+</article>
+<article class="story-card" data-search="लाल ऊनी दस्ताना classic-the-mitten">
   <a class="card-art" href="stories/classic-the-mitten.html" aria-label="लाल ऊनी दस्ताना">
     <span class="fallback" aria-hidden="true">🧤</span>
     <img src="book/colorful-illustrations/classic-the-mitten/scene-01-cover.webp" alt="लाल ऊनी दस्ताना — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11699,7 +12199,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A4%BE%E0%A4%B2%20%E0%A4%8A%E0%A4%A8%E0%A5%80%20%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mitten.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लालची कौआ classic-the-greedy-crow">
+</article>
+<article class="story-card" data-search="लालची कौआ classic-the-greedy-crow">
   <a class="card-art" href="stories/classic-the-greedy-crow.html" aria-label="लालची कौआ">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-greedy-crow/scene-01-cover.webp" alt="लालची कौआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11711,7 +12212,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A4%BE%E0%A4%B2%E0%A4%9A%E0%A5%80%20%E0%A4%95%E0%A5%8C%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-greedy-crow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लुढ़कता चावल का गोला classic-the-rolling-rice-ball">
+</article>
+<article class="story-card" data-search="लुढ़कता चावल का गोला classic-the-rolling-rice-ball">
   <a class="card-art" href="stories/classic-the-rolling-rice-ball.html" aria-label="लुढ़कता चावल का गोला">
     <span class="fallback" aria-hidden="true">🍙</span>
     <img src="book/colorful-illustrations/classic-the-rolling-rice-ball/scene-01-cover.webp" alt="लुढ़कता चावल का गोला — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11723,7 +12225,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%81%E0%A4%A2%E0%A4%BC%E0%A4%95%E0%A4%A4%E0%A4%BE%20%E0%A4%9A%E0%A4%BE%E0%A4%B5%E0%A4%B2%20%E0%A4%95%E0%A4%BE%20%E0%A4%97%E0%A5%8B%E0%A4%B2%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rolling-rice-ball.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोमड़ी और अंगूर classic-the-fox-and-the-grapes">
+</article>
+<article class="story-card" data-search="लोमड़ी और अंगूर classic-the-fox-and-the-grapes">
   <a class="card-art" href="stories/classic-the-fox-and-the-grapes.html" aria-label="लोमड़ी और अंगूर">
     <span class="fallback" aria-hidden="true">🍇</span>
     <img src="book/colorful-illustrations/classic-the-fox-and-the-grapes/scene-01-cover.webp" alt="लोमड़ी और अंगूर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11735,7 +12238,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%82%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fox-and-the-grapes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोमड़ी और घोड़ा classic-the-fox-and-the-horse">
+</article>
+<article class="story-card" data-search="लोमड़ी और घोड़ा classic-the-fox-and-the-horse">
   <a class="card-art" href="stories/classic-the-fox-and-the-horse.html" aria-label="लोमड़ी और घोड़ा">
     <span class="fallback" aria-hidden="true">🦊</span>
     <img src="book/colorful-illustrations/classic-the-fox-and-the-horse/scene-01-cover.webp" alt="लोमड़ी और घोड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11747,7 +12251,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%98%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fox-and-the-horse.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोमड़ी और तेंदुआ classic-the-fox-and-the-leopard">
+</article>
+<article class="story-card" data-search="लोमड़ी और तेंदुआ classic-the-fox-and-the-leopard">
   <a class="card-art" href="stories/classic-the-fox-and-the-leopard.html" aria-label="लोमड़ी और तेंदुआ">
     <span class="fallback" aria-hidden="true">🐆</span>
     <img src="book/colorful-illustrations/classic-the-fox-and-the-leopard/scene-01-cover.webp" alt="लोमड़ी और तेंदुआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11759,7 +12264,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%A4%E0%A5%87%E0%A4%82%E0%A4%A6%E0%A5%81%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fox-and-the-leopard.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोमड़ी और बकरी classic-the-fox-and-the-goat">
+</article>
+<article class="story-card" data-search="लोमड़ी और बकरी classic-the-fox-and-the-goat">
   <a class="card-art" href="stories/classic-the-fox-and-the-goat.html" aria-label="लोमड़ी और बकरी">
     <span class="fallback" aria-hidden="true">🦊</span>
     <img src="book/colorful-illustrations/classic-the-fox-and-the-goat/scene-01-cover.webp" alt="लोमड़ी और बकरी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11771,7 +12277,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%95%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fox-and-the-goat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोमड़ी और बिल्ली classic-the-fox-and-the-cat">
+</article>
+<article class="story-card" data-search="लोमड़ी और बिल्ली classic-the-fox-and-the-cat">
   <a class="card-art" href="stories/classic-the-fox-and-the-cat.html" aria-label="लोमड़ी और बिल्ली">
     <span class="fallback" aria-hidden="true">🦊</span>
     <img src="book/colorful-illustrations/classic-the-fox-and-the-cat/scene-01-cover.webp" alt="लोमड़ी और बिल्ली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11783,7 +12290,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fox-and-the-cat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोमड़ी और लकड़हारा classic-the-fox-and-the-woodcutter">
+</article>
+<article class="story-card" data-search="लोमड़ी और लकड़हारा classic-the-fox-and-the-woodcutter">
   <a class="card-art" href="stories/classic-the-fox-and-the-woodcutter.html" aria-label="लोमड़ी और लकड़हारा">
     <span class="fallback" aria-hidden="true">🪓</span>
     <img src="book/colorful-illustrations/classic-the-fox-and-the-woodcutter/scene-01-cover.webp" alt="लोमड़ी और लकड़हारा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11795,7 +12303,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fox-and-the-woodcutter.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोमड़ी और सारस classic-the-fox-and-the-stork">
+</article>
+<article class="story-card" data-search="लोमड़ी और सारस classic-the-fox-and-the-stork">
   <a class="card-art" href="stories/classic-the-fox-and-the-stork.html" aria-label="लोमड़ी और सारस">
     <span class="fallback" aria-hidden="true">🦊</span>
     <img src="book/colorful-illustrations/classic-the-fox-and-the-stork/scene-01-cover.webp" alt="लोमड़ी और सारस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11807,7 +12316,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fox-and-the-stork.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोमड़ी और सारस classic-the-fox-and-the-crane">
+</article>
+<article class="story-card" data-search="लोमड़ी और सारस classic-the-fox-and-the-crane">
   <a class="card-art" href="stories/classic-the-fox-and-the-crane.html" aria-label="लोमड़ी और सारस">
     <span class="fallback" aria-hidden="true">🦊</span>
     <img src="book/colorful-illustrations/classic-the-fox-and-the-crane/scene-01-cover.webp" alt="लोमड़ी और सारस — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11819,7 +12329,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fox-and-the-crane.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोमड़ी और साही classic-the-fox-and-the-hedgehog">
+</article>
+<article class="story-card" data-search="लोमड़ी और साही classic-the-fox-and-the-hedgehog">
   <a class="card-art" href="stories/classic-the-fox-and-the-hedgehog.html" aria-label="लोमड़ी और साही">
     <span class="fallback" aria-hidden="true">🦊</span>
     <img src="book/colorful-illustrations/classic-the-fox-and-the-hedgehog/scene-01-cover.webp" alt="लोमड़ी और साही — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11831,7 +12342,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-fox-and-the-hedgehog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोहे को खा जाने वाले चूहे classic-the-mice-that-ate-iron">
+</article>
+<article class="story-card" data-search="लोहे को खा जाने वाले चूहे classic-the-mice-that-ate-iron">
   <a class="card-art" href="stories/classic-the-mice-that-ate-iron.html" aria-label="लोहे को खा जाने वाले चूहे">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-mice-that-ate-iron/scene-01-cover.webp" alt="लोहे को खा जाने वाले चूहे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11843,7 +12355,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%B9%E0%A5%87%20%E0%A4%95%E0%A5%8B%20%E0%A4%96%E0%A4%BE%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%87%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mice-that-ate-iron.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोहे को खाने वाला चूहा classic-the-rat-that-ate-iron">
+</article>
+<article class="story-card" data-search="लोहे को खाने वाला चूहा classic-the-rat-that-ate-iron">
   <a class="card-art" href="stories/classic-the-rat-that-ate-iron.html" aria-label="लोहे को खाने वाला चूहा">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-rat-that-ate-iron/scene-01-cover.webp" alt="लोहे को खाने वाला चूहा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11855,7 +12368,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%B9%E0%A5%87%20%E0%A4%95%E0%A5%8B%20%E0%A4%96%E0%A4%BE%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-rat-that-ate-iron.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="लोहे को खाने वाले चूहे classic-the-iron-eating-mice">
+</article>
+<article class="story-card" data-search="लोहे को खाने वाले चूहे classic-the-iron-eating-mice">
   <a class="card-art" href="stories/classic-the-iron-eating-mice.html" aria-label="लोहे को खाने वाले चूहे">
     <span class="fallback" aria-hidden="true">🐭</span>
     <img src="book/colorful-illustrations/classic-the-iron-eating-mice/scene-01-cover.webp" alt="लोहे को खाने वाले चूहे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11867,7 +12381,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B2%E0%A5%8B%E0%A4%B9%E0%A5%87%20%E0%A4%95%E0%A5%8B%20%E0%A4%96%E0%A4%BE%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%87%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-iron-eating-mice.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="वफ़ादार तोता classic-the-faithful-parrot">
+</article>
+<article class="story-card" data-search="वफ़ादार तोता classic-the-faithful-parrot">
   <a class="card-art" href="stories/classic-the-faithful-parrot.html" aria-label="वफ़ादार तोता">
     <span class="fallback" aria-hidden="true">🦜</span>
     <img src="book/colorful-illustrations/classic-the-faithful-parrot/scene-01-cover.webp" alt="वफ़ादार तोता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11879,7 +12394,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B5%E0%A4%AB%E0%A4%BC%E0%A4%BE%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-faithful-parrot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="वफ़ादार तोता classic-the-loyal-parrot">
+</article>
+<article class="story-card" data-search="वफ़ादार तोता classic-the-loyal-parrot">
   <a class="card-art" href="stories/classic-the-loyal-parrot.html" aria-label="वफ़ादार तोता">
     <span class="fallback" aria-hidden="true">🦜</span>
     <img src="book/colorful-illustrations/classic-the-loyal-parrot/scene-01-cover.webp" alt="वफ़ादार तोता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11891,7 +12407,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B5%E0%A4%AB%E0%A4%BC%E0%A4%BE%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-loyal-parrot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="वह बिल्ला जो अपनी मर्ज़ी से घूमता था classic-the-cat-that-walked-by-himself">
+</article>
+<article class="story-card" data-search="वह बिल्ला जो अपनी मर्ज़ी से घूमता था classic-the-cat-that-walked-by-himself">
   <a class="card-art" href="stories/classic-the-cat-that-walked-by-himself.html" aria-label="वह बिल्ला जो अपनी मर्ज़ी से घूमता था">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-the-cat-that-walked-by-himself/scene-01-cover.webp" alt="वह बिल्ला जो अपनी मर्ज़ी से घूमता था — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11903,7 +12420,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B5%E0%A4%B9%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE%20%E0%A4%9C%E0%A5%8B%20%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%80%20%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BC%E0%A5%80%20%E0%A4%B8%E0%A5%87%20%E0%A4%98%E0%A5%82%E0%A4%AE%E0%A4%A4%E0%A4%BE%20%E0%A4%A5%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-cat-that-walked-by-himself.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="वह बैल जिसने शर्त जीती classic-the-bull-who-won-the-bet">
+</article>
+<article class="story-card" data-search="वह बैल जिसने शर्त जीती classic-the-bull-who-won-the-bet">
   <a class="card-art" href="stories/classic-the-bull-who-won-the-bet.html" aria-label="वह बैल जिसने शर्त जीती">
     <span class="fallback" aria-hidden="true">🐂</span>
     <img src="book/colorful-illustrations/classic-the-bull-who-won-the-bet/scene-01-cover.webp" alt="वह बैल जिसने शर्त जीती — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11915,7 +12433,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B5%E0%A4%B9%20%E0%A4%AC%E0%A5%88%E0%A4%B2%20%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A4%A8%E0%A5%87%20%E0%A4%B6%E0%A4%B0%E0%A5%8D%E0%A4%A4%20%E0%A4%9C%E0%A5%80%E0%A4%A4%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-bull-who-won-the-bet.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="वह राजकुमारी जो कभी नहीं मुस्कुराई classic-the-princess-who-never-smiled">
+</article>
+<article class="story-card" data-search="वह राजकुमारी जो कभी नहीं मुस्कुराई classic-the-princess-who-never-smiled">
   <a class="card-art" href="stories/classic-the-princess-who-never-smiled.html" aria-label="वह राजकुमारी जो कभी नहीं मुस्कुराई">
     <span class="fallback" aria-hidden="true">👸</span>
     <img src="book/colorful-illustrations/classic-the-princess-who-never-smiled/scene-01-cover.webp" alt="वह राजकुमारी जो कभी नहीं मुस्कुराई — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11927,7 +12446,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B5%E0%A4%B9%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%8B%20%E0%A4%95%E0%A4%AD%E0%A5%80%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%20%E0%A4%AE%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-princess-who-never-smiled.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="विदेश गया कुत्ता classic-the-dog-who-went-abroad">
+</article>
+<article class="story-card" data-search="विदेश गया कुत्ता classic-the-dog-who-went-abroad">
   <a class="card-art" href="stories/classic-the-dog-who-went-abroad.html" aria-label="विदेश गया कुत्ता">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-dog-who-went-abroad/scene-01-cover.webp" alt="विदेश गया कुत्ता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11939,7 +12459,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%87%E0%A4%B6%20%E0%A4%97%E0%A4%AF%E0%A4%BE%20%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-dog-who-went-abroad.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="विशाल शलजम classic-the-giant-turnip">
+</article>
+<article class="story-card" data-search="विशाल शलजम classic-the-giant-turnip">
   <a class="card-art" href="stories/classic-the-giant-turnip.html" aria-label="विशाल शलजम">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-giant-turnip/scene-01-cover.webp" alt="विशाल शलजम — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11951,7 +12472,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A4%BE%E0%A4%B2%20%E0%A4%B6%E0%A4%B2%E0%A4%9C%E0%A4%AE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-giant-turnip.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="व्यापारी और लोहे का तराज़ू classic-the-merchant-and-the-iron-balance">
+</article>
+<article class="story-card" data-search="व्यापारी और लोहे का तराज़ू classic-the-merchant-and-the-iron-balance">
   <a class="card-art" href="stories/classic-the-merchant-and-the-iron-balance.html" aria-label="व्यापारी और लोहे का तराज़ू">
     <span class="fallback" aria-hidden="true">⚖️</span>
     <img src="book/colorful-illustrations/classic-the-merchant-and-the-iron-balance/scene-01-cover.webp" alt="व्यापारी और लोहे का तराज़ू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11963,7 +12485,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A5%8B%E0%A4%B9%E0%A5%87%20%E0%A4%95%E0%A4%BE%20%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BC%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-merchant-and-the-iron-balance.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="व्यापारी और लोहे के तराज़ू classic-the-merchant-and-the-iron-scales">
+</article>
+<article class="story-card" data-search="व्यापारी और लोहे के तराज़ू classic-the-merchant-and-the-iron-scales">
   <a class="card-art" href="stories/classic-the-merchant-and-the-iron-scales.html" aria-label="व्यापारी और लोहे के तराज़ू">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-merchant-and-the-iron-scales/scene-01-cover.webp" alt="व्यापारी और लोहे के तराज़ू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11975,7 +12498,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A5%8B%E0%A4%B9%E0%A5%87%20%E0%A4%95%E0%A5%87%20%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BC%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-merchant-and-the-iron-scales.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="व्हेल का गला कैसे छोटा हुआ classic-how-the-whale-got-his-throat">
+</article>
+<article class="story-card" data-search="व्हेल का गला कैसे छोटा हुआ classic-how-the-whale-got-his-throat">
   <a class="card-art" href="stories/classic-how-the-whale-got-his-throat.html" aria-label="व्हेल का गला कैसे छोटा हुआ">
     <span class="fallback" aria-hidden="true">🐳</span>
     <img src="book/colorful-illustrations/classic-how-the-whale-got-his-throat/scene-01-cover.webp" alt="व्हेल का गला कैसे छोटा हुआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11987,7 +12511,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A5%87%E0%A4%B2%20%E0%A4%95%E0%A4%BE%20%E0%A4%97%E0%A4%B2%E0%A4%BE%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A4%BE%20%E0%A4%B9%E0%A5%81%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-how-the-whale-got-his-throat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शरारती कुत्ता classic-the-mischievous-dog">
+</article>
+<article class="story-card" data-search="शरारती कुत्ता classic-the-mischievous-dog">
   <a class="card-art" href="stories/classic-the-mischievous-dog.html" aria-label="शरारती कुत्ता">
     <span class="fallback" aria-hidden="true">🐶</span>
     <img src="book/colorful-illustrations/classic-the-mischievous-dog/scene-01-cover.webp" alt="शरारती कुत्ता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -11999,7 +12524,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%20%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mischievous-dog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शहर का चूहा और गाँव का चूहा classic-the-town-mouse-and-the-country-mouse">
+</article>
+<article class="story-card" data-search="शहर का चूहा और गाँव का चूहा classic-the-town-mouse-and-the-country-mouse">
   <a class="card-art" href="stories/classic-the-town-mouse-and-the-country-mouse.html" aria-label="शहर का चूहा और गाँव का चूहा">
     <span class="fallback" aria-hidden="true">🐭</span>
     <img src="book/colorful-illustrations/classic-the-town-mouse-and-the-country-mouse/scene-01-cover.webp" alt="शहर का चूहा और गाँव का चूहा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12011,7 +12537,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A4%B9%E0%A4%B0%20%E0%A4%95%E0%A4%BE%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A4%BE%E0%A4%81%E0%A4%B5%20%E0%A4%95%E0%A4%BE%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-town-mouse-and-the-country-mouse.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शिकारी और कबूतर classic-the-hunter-and-the-dove">
+</article>
+<article class="story-card" data-search="शिकारी और कबूतर classic-the-hunter-and-the-dove">
   <a class="card-art" href="stories/classic-the-hunter-and-the-dove.html" aria-label="शिकारी और कबूतर">
     <span class="fallback" aria-hidden="true">🕊️</span>
     <img src="book/colorful-illustrations/classic-the-hunter-and-the-dove/scene-01-cover.webp" alt="शिकारी और कबूतर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12023,7 +12550,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A4%AC%E0%A5%82%E0%A4%A4%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-hunter-and-the-dove.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शुक्रिया मानने वाला तोता classic-the-grateful-parrot">
+</article>
+<article class="story-card" data-search="शुक्रिया मानने वाला तोता classic-the-grateful-parrot">
   <a class="card-art" href="stories/classic-the-grateful-parrot.html" aria-label="शुक्रिया मानने वाला तोता">
     <span class="fallback" aria-hidden="true">🦜</span>
     <img src="book/colorful-illustrations/classic-the-grateful-parrot/scene-01-cover.webp" alt="शुक्रिया मानने वाला तोता — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12035,7 +12563,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-grateful-parrot.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शेर और ऊँट classic-the-lion-and-the-camel">
+</article>
+<article class="story-card" data-search="शेर और ऊँट classic-the-lion-and-the-camel">
   <a class="card-art" href="stories/classic-the-lion-and-the-camel.html" aria-label="शेर और ऊँट">
     <span class="fallback" aria-hidden="true">🦁</span>
     <img src="book/colorful-illustrations/classic-the-lion-and-the-camel/scene-01-cover.webp" alt="शेर और ऊँट — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12047,7 +12576,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%8A%E0%A4%81%E0%A4%9F%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-lion-and-the-camel.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शेर और कठफोड़वी classic-the-lion-and-the-woodpecker">
+</article>
+<article class="story-card" data-search="शेर और कठफोड़वी classic-the-lion-and-the-woodpecker">
   <a class="card-art" href="stories/classic-the-lion-and-the-woodpecker.html" aria-label="शेर और कठफोड़वी">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-lion-and-the-woodpecker/scene-01-cover.webp" alt="शेर और कठफोड़वी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12099,7 +12629,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-lion-and-the-hare.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शेर और चतुर खरगोश classic-the-lion-and-the-clever-rabbit">
+</article>
+<article class="story-card" data-search="शेर और चतुर खरगोश classic-the-lion-and-the-clever-rabbit">
   <a class="card-art" href="stories/classic-the-lion-and-the-clever-rabbit.html" aria-label="शेर और चतुर खरगोश">
     <span class="fallback" aria-hidden="true">🐰</span>
     <img src="book/colorful-illustrations/classic-the-lion-and-the-clever-rabbit/scene-01-cover.webp" alt="शेर और चतुर खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12111,7 +12642,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-lion-and-the-clever-rabbit.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शेर और जंगली सूअर classic-the-lion-and-the-boar">
+</article>
+<article class="story-card" data-search="शेर और जंगली सूअर classic-the-lion-and-the-boar">
   <a class="card-art" href="stories/classic-the-lion-and-the-boar.html" aria-label="शेर और जंगली सूअर">
     <span class="fallback" aria-hidden="true">🐗</span>
     <img src="book/colorful-illustrations/classic-the-lion-and-the-boar/scene-01-cover.webp" alt="शेर और जंगली सूअर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12123,7 +12655,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%9C%E0%A4%82%E0%A4%97%E0%A4%B2%E0%A5%80%20%E0%A4%B8%E0%A5%82%E0%A4%85%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-lion-and-the-boar.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शेर और डॉल्फिन classic-the-lion-and-the-dolphin">
+</article>
+<article class="story-card" data-search="शेर और डॉल्फिन classic-the-lion-and-the-dolphin">
   <a class="card-art" href="stories/classic-the-lion-and-the-dolphin.html" aria-label="शेर और डॉल्फिन">
     <span class="fallback" aria-hidden="true">🐬</span>
     <img src="book/colorful-illustrations/classic-the-lion-and-the-dolphin/scene-01-cover.webp" alt="शेर और डॉल्फिन — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12135,7 +12668,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%A1%E0%A5%89%E0%A4%B2%E0%A5%8D%E0%A4%AB%E0%A4%BF%E0%A4%A8%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-lion-and-the-dolphin.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शेर और बैल classic-the-lion-and-the-bull">
+</article>
+<article class="story-card" data-search="शेर और बैल classic-the-lion-and-the-bull">
   <a class="card-art" href="stories/classic-the-lion-and-the-bull.html" aria-label="शेर और बैल">
     <span class="fallback" aria-hidden="true">🦁</span>
     <img src="book/colorful-illustrations/classic-the-lion-and-the-bull/scene-01-cover.webp" alt="शेर और बैल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12147,7 +12681,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A5%88%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-lion-and-the-bull.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शेर और सियार classic-the-lion-and-the-jackal">
+</article>
+<article class="story-card" data-search="शेर और सियार classic-the-lion-and-the-jackal">
   <a class="card-art" href="stories/classic-the-lion-and-the-jackal.html" aria-label="शेर और सियार">
     <span class="fallback" aria-hidden="true">🦁</span>
     <img src="book/colorful-illustrations/classic-the-lion-and-the-jackal/scene-01-cover.webp" alt="शेर और सियार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12159,7 +12694,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-lion-and-the-jackal.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शेर की खाल में गधा classic-the-donkey-in-the-lions-skin">
+</article>
+<article class="story-card" data-search="शेर की खाल में गधा classic-the-donkey-in-the-lions-skin">
   <a class="card-art" href="stories/classic-the-donkey-in-the-lions-skin.html" aria-label="शेर की खाल में गधा">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-the-donkey-in-the-lions-skin/scene-01-cover.webp" alt="शेर की खाल में गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12171,7 +12707,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%96%E0%A4%BE%E0%A4%B2%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-donkey-in-the-lions-skin.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शेर की खाल में गधा classic-the-ass-in-the-lion-skin">
+</article>
+<article class="story-card" data-search="शेर की खाल में गधा classic-the-ass-in-the-lion-skin">
   <a class="card-art" href="stories/classic-the-ass-in-the-lion-skin.html" aria-label="शेर की खाल में गधा">
     <span class="fallback" aria-hidden="true">🫏</span>
     <img src="book/colorful-illustrations/classic-the-ass-in-the-lion-skin/scene-01-cover.webp" alt="शेर की खाल में गधा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12183,7 +12720,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%96%E0%A4%BE%E0%A4%B2%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%97%E0%A4%A7%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-ass-in-the-lion-skin.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="शेर की मूँछ classic-the-lions-whisker">
+</article>
+<article class="story-card" data-search="शेर की मूँछ classic-the-lions-whisker">
   <a class="card-art" href="stories/classic-the-lions-whisker.html" aria-label="शेर की मूँछ">
     <span class="fallback" aria-hidden="true">🦁</span>
     <img src="book/colorful-illustrations/classic-the-lions-whisker/scene-01-cover.webp" alt="शेर की मूँछ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12195,7 +12733,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%AE%E0%A5%82%E0%A4%81%E0%A4%9B%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-lions-whisker.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सफ़ेद बिल्ली classic-the-white-cat">
+</article>
+<article class="story-card" data-search="सफ़ेद बिल्ली classic-the-white-cat">
   <a class="card-art" href="stories/classic-the-white-cat.html" aria-label="सफ़ेद बिल्ली">
     <span class="fallback" aria-hidden="true">🐱</span>
     <img src="book/colorful-illustrations/classic-the-white-cat/scene-01-cover.webp" alt="सफ़ेद बिल्ली — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12207,7 +12746,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%AB%E0%A4%BC%E0%A5%87%E0%A4%A6%20%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-white-cat.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सफ़ेद साँप classic-the-white-snake">
+</article>
+<article class="story-card" data-search="सफ़ेद साँप classic-the-white-snake">
   <a class="card-art" href="stories/classic-the-white-snake.html" aria-label="सफ़ेद साँप">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-white-snake/scene-01-cover.webp" alt="सफ़ेद साँप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12219,7 +12759,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%AB%E0%A4%BC%E0%A5%87%E0%A4%A6%20%E0%A4%B8%E0%A4%BE%E0%A4%81%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-white-snake.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सब जानने वाला डॉक्टर classic-doctor-know-all">
+</article>
+<article class="story-card" data-search="सब जानने वाला डॉक्टर classic-doctor-know-all">
   <a class="card-art" href="stories/classic-doctor-know-all.html" aria-label="सब जानने वाला डॉक्टर">
     <span class="fallback" aria-hidden="true">📚</span>
     <img src="book/colorful-illustrations/classic-doctor-know-all/scene-01-cover.webp" alt="सब जानने वाला डॉक्टर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12231,7 +12772,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%AC%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%A1%E0%A5%89%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-doctor-know-all.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="समंदर नमकीन क्यों है classic-why-the-sea-is-salt">
+</article>
+<article class="story-card" data-search="समंदर नमकीन क्यों है classic-why-the-sea-is-salt">
   <a class="card-art" href="stories/classic-why-the-sea-is-salt.html" aria-label="समंदर नमकीन क्यों है">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-why-the-sea-is-salt/scene-01-cover.webp" alt="समंदर नमकीन क्यों है — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12243,7 +12785,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%A8%E0%A4%AE%E0%A4%95%E0%A5%80%E0%A4%A8%20%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%B9%E0%A5%88%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-why-the-sea-is-salt.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="समझदार खरगोश classic-the-wise-hare">
+</article>
+<article class="story-card" data-search="समझदार खरगोश classic-the-wise-hare">
   <a class="card-art" href="stories/classic-the-wise-hare.html" aria-label="समझदार खरगोश">
     <span class="fallback" aria-hidden="true">🐇</span>
     <img src="book/colorful-illustrations/classic-the-wise-hare/scene-01-cover.webp" alt="समझदार खरगोश — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12255,7 +12798,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%AE%E0%A4%9D%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E0%A4%96%E0%A4%B0%E0%A4%97%E0%A5%8B%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wise-hare.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="समझदार बकरा और शेर classic-the-wise-goat-and-the-lion">
+</article>
+<article class="story-card" data-search="समझदार बकरा और शेर classic-the-wise-goat-and-the-lion">
   <a class="card-art" href="stories/classic-the-wise-goat-and-the-lion.html" aria-label="समझदार बकरा और शेर">
     <span class="fallback" aria-hidden="true">🐐</span>
     <img src="book/colorful-illustrations/classic-the-wise-goat-and-the-lion/scene-01-cover.webp" alt="समझदार बकरा और शेर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12267,7 +12811,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%AE%E0%A4%9D%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E0%A4%AC%E0%A4%95%E0%A4%B0%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wise-goat-and-the-lion.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="समझदार हाथी classic-the-wise-elephant">
+</article>
+<article class="story-card" data-search="समझदार हाथी classic-the-wise-elephant">
   <a class="card-art" href="stories/classic-the-wise-elephant.html" aria-label="समझदार हाथी">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-wise-elephant/scene-01-cover.webp" alt="समझदार हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12279,7 +12824,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%AE%E0%A4%9D%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wise-elephant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="समझदार हिरण classic-the-wise-stag">
+</article>
+<article class="story-card" data-search="समझदार हिरण classic-the-wise-stag">
   <a class="card-art" href="stories/classic-the-wise-stag.html" aria-label="समझदार हिरण">
     <span class="fallback" aria-hidden="true">🦌</span>
     <img src="book/colorful-illustrations/classic-the-wise-stag/scene-01-cover.webp" alt="समझदार हिरण — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12291,7 +12837,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%AE%E0%A4%9D%E0%A4%A6%E0%A4%BE%E0%A4%B0%20%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A3%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-wise-stag.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सम्राट के नए कपड़े classic-the-emperors-new-clothes">
+</article>
+<article class="story-card" data-search="सम्राट के नए कपड़े classic-the-emperors-new-clothes">
   <a class="card-art" href="stories/classic-the-emperors-new-clothes.html" aria-label="सम्राट के नए कपड़े">
     <span class="fallback" aria-hidden="true">👑</span>
     <img src="book/colorful-illustrations/classic-the-emperors-new-clothes/scene-01-cover.webp" alt="सम्राट के नए कपड़े — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12303,7 +12850,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%9F%20%E0%A4%95%E0%A5%87%20%E0%A4%A8%E0%A4%8F%20%E0%A4%95%E0%A4%AA%E0%A4%A1%E0%A4%BC%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-emperors-new-clothes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="साँप और चींटियाँ classic-the-snake-and-the-ants">
+</article>
+<article class="story-card" data-search="साँप और चींटियाँ classic-the-snake-and-the-ants">
   <a class="card-art" href="stories/classic-the-snake-and-the-ants.html" aria-label="साँप और चींटियाँ">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-snake-and-the-ants/scene-01-cover.webp" alt="साँप और चींटियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12315,7 +12863,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BE%E0%A4%81%E0%A4%AA%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%80%E0%A4%82%E0%A4%9F%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-snake-and-the-ants.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="साँप और मेंढक classic-the-snake-and-the-frogs">
+</article>
+<article class="story-card" data-search="साँप और मेंढक classic-the-snake-and-the-frogs">
   <a class="card-art" href="stories/classic-the-snake-and-the-frogs.html" aria-label="साँप और मेंढक">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-the-snake-and-the-frogs/scene-01-cover.webp" alt="साँप और मेंढक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12327,7 +12876,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BE%E0%A4%81%E0%A4%AA%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-snake-and-the-frogs.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सात कौवे classic-the-seven-ravens">
+</article>
+<article class="story-card" data-search="सात कौवे classic-the-seven-ravens">
   <a class="card-art" href="stories/classic-the-seven-ravens.html" aria-label="सात कौवे">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-seven-ravens/scene-01-cover.webp" alt="सात कौवे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12339,7 +12889,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BE%E0%A4%A4%20%E0%A4%95%E0%A5%8C%E0%A4%B5%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-seven-ravens.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="साधु और चूहिया classic-the-hermit-and-the-mouse">
+</article>
+<article class="story-card" data-search="साधु और चूहिया classic-the-hermit-and-the-mouse">
   <a class="card-art" href="stories/classic-the-hermit-and-the-mouse.html" aria-label="साधु और चूहिया">
     <span class="fallback" aria-hidden="true">🐭</span>
     <img src="book/colorful-illustrations/classic-the-hermit-and-the-mouse/scene-01-cover.webp" alt="साधु और चूहिया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12351,7 +12902,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BE%E0%A4%A7%E0%A5%81%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-hermit-and-the-mouse.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सारस और नेवला classic-the-crane-and-the-mongoose">
+</article>
+<article class="story-card" data-search="सारस और नेवला classic-the-crane-and-the-mongoose">
   <a class="card-art" href="stories/classic-the-crane-and-the-mongoose.html" aria-label="सारस और नेवला">
     <span class="fallback" aria-hidden="true">🦢</span>
     <img src="book/colorful-illustrations/classic-the-crane-and-the-mongoose/scene-01-cover.webp" alt="सारस और नेवला — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12363,7 +12915,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A5%87%E0%A4%B5%E0%A4%B2%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-crane-and-the-mongoose.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सारस की पत्नी classic-the-crane-wife">
+</article>
+<article class="story-card" data-search="सारस की पत्नी classic-the-crane-wife">
   <a class="card-art" href="stories/classic-the-crane-wife.html" aria-label="सारस की पत्नी">
     <span class="fallback" aria-hidden="true">🕊️</span>
     <img src="book/colorful-illustrations/classic-the-crane-wife/scene-01-cover.webp" alt="सारस की पत्नी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12375,7 +12928,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%20%E0%A4%95%E0%A5%80%20%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-crane-wife.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="साही और साँप classic-the-porcupine-and-the-snakes">
+</article>
+<article class="story-card" data-search="साही और साँप classic-the-porcupine-and-the-snakes">
   <a class="card-art" href="stories/classic-the-porcupine-and-the-snakes.html" aria-label="साही और साँप">
     <span class="fallback" aria-hidden="true">🦔</span>
     <img src="book/colorful-illustrations/classic-the-porcupine-and-the-snakes/scene-01-cover.webp" alt="साही और साँप — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12387,7 +12941,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%81%E0%A4%AA%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-porcupine-and-the-snakes.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सितारों को देखने वाला बूढ़ा classic-the-astronomer">
+</article>
+<article class="story-card" data-search="सितारों को देखने वाला बूढ़ा classic-the-astronomer">
   <a class="card-art" href="stories/classic-the-astronomer.html" aria-label="सितारों को देखने वाला बूढ़ा">
     <span class="fallback" aria-hidden="true">🔭</span>
     <img src="book/colorful-illustrations/classic-the-astronomer/scene-01-cover.webp" alt="सितारों को देखने वाला बूढ़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12399,7 +12954,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BF%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%8B%20%E0%A4%A6%E0%A5%87%E0%A4%96%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%AC%E0%A5%82%E0%A4%A2%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-astronomer.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सियार और ढोल classic-the-jackal-and-the-drum">
+</article>
+<article class="story-card" data-search="सियार और ढोल classic-the-jackal-and-the-drum">
   <a class="card-art" href="stories/classic-the-jackal-and-the-drum.html" aria-label="सियार और ढोल">
     <span class="fallback" aria-hidden="true">🥁</span>
     <img src="book/colorful-illustrations/classic-the-jackal-and-the-drum/scene-01-cover.webp" alt="सियार और ढोल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12411,7 +12967,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%A2%E0%A5%8B%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-jackal-and-the-drum.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सियार और बड़ा ढोल classic-the-jackal-and-the-war-drum">
+</article>
+<article class="story-card" data-search="सियार और बड़ा ढोल classic-the-jackal-and-the-war-drum">
   <a class="card-art" href="stories/classic-the-jackal-and-the-war-drum.html" aria-label="सियार और बड़ा ढोल">
     <span class="fallback" aria-hidden="true">🥁</span>
     <img src="book/colorful-illustrations/classic-the-jackal-and-the-war-drum/scene-01-cover.webp" alt="सियार और बड़ा ढोल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12423,7 +12980,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E0%A4%A2%E0%A5%8B%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-jackal-and-the-war-drum.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सियार और शेर की गुफा classic-the-jackal-and-the-lions-cave">
+</article>
+<article class="story-card" data-search="सियार और शेर की गुफा classic-the-jackal-and-the-lions-cave">
   <a class="card-art" href="stories/classic-the-jackal-and-the-lions-cave.html" aria-label="सियार और शेर की गुफा">
     <span class="fallback" aria-hidden="true">🦁</span>
     <img src="book/colorful-illustrations/classic-the-jackal-and-the-lions-cave/scene-01-cover.webp" alt="सियार और शेर की गुफा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12435,7 +12993,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%97%E0%A5%81%E0%A4%AB%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-jackal-and-the-lions-cave.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सियार और हाथी classic-the-jackal-and-the-elephant">
+</article>
+<article class="story-card" data-search="सियार और हाथी classic-the-jackal-and-the-elephant">
   <a class="card-art" href="stories/classic-the-jackal-and-the-elephant.html" aria-label="सियार और हाथी">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-the-jackal-and-the-elephant/scene-01-cover.webp" alt="सियार और हाथी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12447,7 +13006,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-jackal-and-the-elephant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सुनहरा केकड़ा classic-the-golden-crab">
+</article>
+<article class="story-card" data-search="सुनहरा केकड़ा classic-the-golden-crab">
   <a class="card-art" href="stories/classic-the-golden-crab.html" aria-label="सुनहरा केकड़ा">
     <span class="fallback" aria-hidden="true">🦀</span>
     <img src="book/colorful-illustrations/classic-the-golden-crab/scene-01-cover.webp" alt="सुनहरा केकड़ा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12459,7 +13019,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A4%BE%20%E0%A4%95%E0%A5%87%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-golden-crab.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सुनहरा मोर classic-the-golden-peacock">
+</article>
+<article class="story-card" data-search="सुनहरा मोर classic-the-golden-peacock">
   <a class="card-art" href="stories/classic-the-golden-peacock.html" aria-label="सुनहरा मोर">
     <span class="fallback" aria-hidden="true">🦚</span>
     <img src="book/colorful-illustrations/classic-the-golden-peacock/scene-01-cover.webp" alt="सुनहरा मोर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12471,7 +13032,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A4%BE%20%E0%A4%AE%E0%A5%8B%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-golden-peacock.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सुनहरा स्पर्श classic-the-golden-touch">
+</article>
+<article class="story-card" data-search="सुनहरा स्पर्श classic-the-golden-touch">
   <a class="card-art" href="stories/classic-the-golden-touch.html" aria-label="सुनहरा स्पर्श">
     <span class="fallback" aria-hidden="true">✨</span>
     <img src="book/colorful-illustrations/classic-the-golden-touch/scene-01-cover.webp" alt="सुनहरा स्पर्श — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12483,7 +13045,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A4%BE%20%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B6%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-golden-touch.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सुनहरा हंस और लालची परिवार classic-the-golden-goose-and-the-greedy-family">
+</article>
+<article class="story-card" data-search="सुनहरा हंस और लालची परिवार classic-the-golden-goose-and-the-greedy-family">
   <a class="card-art" href="stories/classic-the-golden-goose-and-the-greedy-family.html" aria-label="सुनहरा हंस और लालची परिवार">
     <span class="fallback" aria-hidden="true">🪿</span>
     <img src="book/colorful-illustrations/classic-the-golden-goose-and-the-greedy-family/scene-01-cover.webp" alt="सुनहरा हंस और लालची परिवार — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12495,7 +13058,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A4%BE%20%E0%A4%B9%E0%A4%82%E0%A4%B8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A4%BE%E0%A4%B2%E0%A4%9A%E0%A5%80%20%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-golden-goose-and-the-greedy-family.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सुनहरा हिरण classic-the-golden-deer">
+</article>
+<article class="story-card" data-search="सुनहरा हिरण classic-the-golden-deer">
   <a class="card-art" href="stories/classic-the-golden-deer.html" aria-label="सुनहरा हिरण">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-golden-deer/scene-01-cover.webp" alt="सुनहरा हिरण — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12507,7 +13071,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A4%BE%20%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A3%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-golden-deer.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सुनहरी चाबी classic-the-golden-key">
+</article>
+<article class="story-card" data-search="सुनहरी चाबी classic-the-golden-key">
   <a class="card-art" href="stories/classic-the-golden-key.html" aria-label="सुनहरी चाबी">
     <span class="fallback" aria-hidden="true">🔑</span>
     <img src="book/colorful-illustrations/classic-the-golden-key/scene-01-cover.webp" alt="सुनहरी चाबी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12519,7 +13084,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%AC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-golden-key.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सुनहरी बत्तख classic-the-golden-mallard">
+</article>
+<article class="story-card" data-search="सुनहरी बत्तख classic-the-golden-mallard">
   <a class="card-art" href="stories/classic-the-golden-mallard.html" aria-label="सुनहरी बत्तख">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-the-golden-mallard/scene-01-cover.webp" alt="सुनहरी बत्तख — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12531,7 +13097,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%80%20%E0%A4%AC%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%96%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-golden-mallard.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सुनहरे अंडे देने वाली हंसिनी classic-the-goose-with-the-golden-eggs">
+</article>
+<article class="story-card" data-search="सुनहरे अंडे देने वाली हंसिनी classic-the-goose-with-the-golden-eggs">
   <a class="card-art" href="stories/classic-the-goose-with-the-golden-eggs.html" aria-label="सुनहरे अंडे देने वाली हंसिनी">
     <span class="fallback" aria-hidden="true">🦢</span>
     <img src="book/colorful-illustrations/classic-the-goose-with-the-golden-eggs/scene-01-cover.webp" alt="सुनहरे अंडे देने वाली हंसिनी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12543,7 +13110,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%87%20%E0%A4%85%E0%A4%82%E0%A4%A1%E0%A5%87%20%E0%A4%A6%E0%A5%87%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B9%E0%A4%82%E0%A4%B8%E0%A4%BF%E0%A4%A8%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-goose-with-the-golden-eggs.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सुनहरे सेब classic-the-golden-apples">
+</article>
+<article class="story-card" data-search="सुनहरे सेब classic-the-golden-apples">
   <a class="card-art" href="stories/classic-the-golden-apples.html" aria-label="सुनहरे सेब">
     <span class="fallback" aria-hidden="true">🍎</span>
     <img src="book/colorful-illustrations/classic-the-golden-apples/scene-01-cover.webp" alt="सुनहरे सेब — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12555,7 +13123,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%87%20%E0%A4%B8%E0%A5%87%E0%A4%AC%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-golden-apples.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सूअर और शेर classic-the-pig-and-the-lion">
+</article>
+<article class="story-card" data-search="सूअर और शेर classic-the-pig-and-the-lion">
   <a class="card-art" href="stories/classic-the-pig-and-the-lion.html" aria-label="सूअर और शेर">
     <span class="fallback" aria-hidden="true">🦁</span>
     <img src="book/colorful-illustrations/classic-the-pig-and-the-lion/scene-01-cover.webp" alt="सूअर और शेर — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12567,7 +13136,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%82%E0%A4%85%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B6%E0%A5%87%E0%A4%B0%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-pig-and-the-lion.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सूरज और चाँद आसमान में क्यों रहते हैं classic-why-the-sun-and-moon-live-in-the-sky">
+</article>
+<article class="story-card" data-search="सूरज और चाँद आसमान में क्यों रहते हैं classic-why-the-sun-and-moon-live-in-the-sky">
   <a class="card-art" href="stories/classic-why-the-sun-and-moon-live-in-the-sky.html" aria-label="सूरज और चाँद आसमान में क्यों रहते हैं">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-why-the-sun-and-moon-live-in-the-sky/scene-01-cover.webp" alt="सूरज और चाँद आसमान में क्यों रहते हैं — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12579,7 +13149,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A4%9C%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%20%E0%A4%86%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A8%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%B0%E0%A4%B9%E0%A4%A4%E0%A5%87%20%E0%A4%B9%E0%A5%88%E0%A4%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-why-the-sun-and-moon-live-in-the-sky.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सूरज और हवा classic-the-sun-and-the-wind">
+</article>
+<article class="story-card" data-search="सूरज और हवा classic-the-sun-and-the-wind">
   <a class="card-art" href="stories/classic-the-sun-and-the-wind.html" aria-label="सूरज और हवा">
     <span class="fallback" aria-hidden="true">☀️</span>
     <img src="book/colorful-illustrations/classic-the-sun-and-the-wind/scene-01-cover.webp" alt="सूरज और हवा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12591,7 +13162,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A4%9C%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%B5%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-sun-and-the-wind.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सोती हुई राजकुमारी classic-sleeping-beauty">
+</article>
+<article class="story-card" data-search="सोती हुई राजकुमारी classic-sleeping-beauty">
   <a class="card-art" href="stories/classic-sleeping-beauty.html" aria-label="सोती हुई राजकुमारी">
     <span class="fallback" aria-hidden="true">😴</span>
     <img src="book/colorful-illustrations/classic-sleeping-beauty/scene-01-cover.webp" alt="सोती हुई राजकुमारी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12603,7 +13175,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%8B%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A5%81%E0%A4%88%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-sleeping-beauty.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सोना देने वाला नाग classic-the-gold-giving-cobra">
+</article>
+<article class="story-card" data-search="सोना देने वाला नाग classic-the-gold-giving-cobra">
   <a class="card-art" href="stories/classic-the-gold-giving-cobra.html" aria-label="सोना देने वाला नाग">
     <span class="fallback" aria-hidden="true">🐍</span>
     <img src="book/colorful-illustrations/classic-the-gold-giving-cobra/scene-01-cover.webp" alt="सोना देने वाला नाग — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12615,7 +13188,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A4%BE%20%E0%A4%A6%E0%A5%87%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE%20%E0%A4%A8%E0%A4%BE%E0%A4%97%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-gold-giving-cobra.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सोने की चिड़िया classic-the-golden-bird">
+</article>
+<article class="story-card" data-search="सोने की चिड़िया classic-the-golden-bird">
   <a class="card-art" href="stories/classic-the-golden-bird.html" aria-label="सोने की चिड़िया">
     <span class="fallback" aria-hidden="true">🐦</span>
     <img src="book/colorful-illustrations/classic-the-golden-bird/scene-01-cover.webp" alt="सोने की चिड़िया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12627,7 +13201,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A5%80%20%E0%A4%9A%E0%A4%BF%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-golden-bird.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="सोने की थालियाँ classic-the-golden-plates">
+</article>
+<article class="story-card" data-search="सोने की थालियाँ classic-the-golden-plates">
   <a class="card-art" href="stories/classic-the-golden-plates.html" aria-label="सोने की थालियाँ">
     <span class="fallback" aria-hidden="true">✨</span>
     <img src="book/colorful-illustrations/classic-the-golden-plates/scene-01-cover.webp" alt="सोने की थालियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12639,7 +13214,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A5%80%20%E0%A4%A5%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-golden-plates.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="स्नो व्हाइट और सात बौने classic-snow-white-and-the-seven-dwarfs">
+</article>
+<article class="story-card" data-search="स्नो व्हाइट और सात बौने classic-snow-white-and-the-seven-dwarfs">
   <a class="card-art" href="stories/classic-snow-white-and-the-seven-dwarfs.html" aria-label="स्नो व्हाइट और सात बौने">
     <span class="fallback" aria-hidden="true">🍎</span>
     <img src="book/colorful-illustrations/classic-snow-white-and-the-seven-dwarfs/scene-01-cover.webp" alt="स्नो व्हाइट और सात बौने — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12651,7 +13227,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A5%8B%20%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BE%E0%A4%87%E0%A4%9F%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%A4%20%E0%A4%AC%E0%A5%8C%E0%A4%A8%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-snow-white-and-the-seven-dwarfs.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="स्वार्थी दानव classic-the-selfish-giant">
+</article>
+<article class="story-card" data-search="स्वार्थी दानव classic-the-selfish-giant">
   <a class="card-art" href="stories/classic-the-selfish-giant.html" aria-label="स्वार्थी दानव">
     <span class="fallback" aria-hidden="true">🌳</span>
     <img src="book/colorful-illustrations/classic-the-selfish-giant/scene-01-cover.webp" alt="स्वार्थी दानव — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12663,7 +13240,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A5%80%20%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%B5%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-selfish-giant.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हंस और कौआ classic-the-swan-and-the-crow">
+</article>
+<article class="story-card" data-search="हंस और कौआ classic-the-swan-and-the-crow">
   <a class="card-art" href="stories/classic-the-swan-and-the-crow.html" aria-label="हंस और कौआ">
     <span class="fallback" aria-hidden="true">🦢</span>
     <img src="book/colorful-illustrations/classic-the-swan-and-the-crow/scene-01-cover.webp" alt="हंस और कौआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12675,7 +13253,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%82%E0%A4%B8%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8C%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-swan-and-the-crow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हंस मेरा हेजहॉग classic-hans-my-hedgehog">
+</article>
+<article class="story-card" data-search="हंस मेरा हेजहॉग classic-hans-my-hedgehog">
   <a class="card-art" href="stories/classic-hans-my-hedgehog.html" aria-label="हंस मेरा हेजहॉग">
     <span class="fallback" aria-hidden="true">🦔</span>
     <img src="book/colorful-illustrations/classic-hans-my-hedgehog/scene-01-cover.webp" alt="हंस मेरा हेजहॉग — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12687,7 +13266,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%82%E0%A4%B8%20%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BE%20%E0%A4%B9%E0%A5%87%E0%A4%9C%E0%A4%B9%E0%A5%89%E0%A4%97%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-hans-my-hedgehog.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हंसनी और उल्लू classic-the-swan-and-the-owl">
+</article>
+<article class="story-card" data-search="हंसनी और उल्लू classic-the-swan-and-the-owl">
   <a class="card-art" href="stories/classic-the-swan-and-the-owl.html" aria-label="हंसनी और उल्लू">
     <span class="fallback" aria-hidden="true">🦉</span>
     <img src="book/colorful-illustrations/classic-the-swan-and-the-owl/scene-01-cover.webp" alt="हंसनी और उल्लू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12699,7 +13279,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%82%E0%A4%B8%E0%A4%A8%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-swan-and-the-owl.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हाथी और उसकी अंधी माँ classic-the-elephant-and-his-blind-mother">
+</article>
+<article class="story-card" data-search="हाथी और उसकी अंधी माँ classic-the-elephant-and-his-blind-mother">
   <a class="card-art" href="stories/classic-the-elephant-and-his-blind-mother.html" aria-label="हाथी और उसकी अंधी माँ">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-the-elephant-and-his-blind-mother/scene-01-cover.webp" alt="हाथी और उसकी अंधी माँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12711,7 +13292,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%80%20%E0%A4%85%E0%A4%82%E0%A4%A7%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elephant-and-his-blind-mother.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हाथी और गौरैया classic-the-elephant-and-the-sparrow">
+</article>
+<article class="story-card" data-search="हाथी और गौरैया classic-the-elephant-and-the-sparrow">
   <a class="card-art" href="stories/classic-the-elephant-and-the-sparrow.html" aria-label="हाथी और गौरैया">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-elephant-and-the-sparrow/scene-01-cover.webp" alt="हाथी और गौरैया — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12723,7 +13305,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A5%8C%E0%A4%B0%E0%A5%88%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elephant-and-the-sparrow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हाथी और गौरैयाँ classic-the-elephant-and-the-sparrows">
+</article>
+<article class="story-card" data-search="हाथी और गौरैयाँ classic-the-elephant-and-the-sparrows">
   <a class="card-art" href="stories/classic-the-elephant-and-the-sparrows.html" aria-label="हाथी और गौरैयाँ">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-the-elephant-and-the-sparrows/scene-01-cover.webp" alt="हाथी और गौरैयाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12735,7 +13318,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A5%8C%E0%A4%B0%E0%A5%88%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elephant-and-the-sparrows.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हाथी और चींटियाँ classic-the-elephant-and-the-ants">
+</article>
+<article class="story-card" data-search="हाथी और चींटियाँ classic-the-elephant-and-the-ants">
   <a class="card-art" href="stories/classic-the-elephant-and-the-ants.html" aria-label="हाथी और चींटियाँ">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-the-elephant-and-the-ants/scene-01-cover.webp" alt="हाथी और चींटियाँ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12747,7 +13331,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%80%E0%A4%82%E0%A4%9F%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elephant-and-the-ants.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हाथी और चूहा classic-the-elephant-and-the-mouse">
+</article>
+<article class="story-card" data-search="हाथी और चूहा classic-the-elephant-and-the-mouse">
   <a class="card-art" href="stories/classic-the-elephant-and-the-mouse.html" aria-label="हाथी और चूहा">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-the-elephant-and-the-mouse/scene-01-cover.webp" alt="हाथी और चूहा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12759,7 +13344,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elephant-and-the-mouse.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हाथी और चूहे classic-the-elephants-and-the-mice">
+</article>
+<article class="story-card" data-search="हाथी और चूहे classic-the-elephants-and-the-mice">
   <a class="card-art" href="stories/classic-the-elephants-and-the-mice.html" aria-label="हाथी और चूहे">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-elephants-and-the-mice/scene-01-cover.webp" alt="हाथी और चूहे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12771,7 +13357,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elephants-and-the-mice.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हाथी और चूहे classic-the-elephant-and-the-mice">
+</article>
+<article class="story-card" data-search="हाथी और चूहे classic-the-elephant-and-the-mice">
   <a class="card-art" href="stories/classic-the-elephant-and-the-mice.html" aria-label="हाथी और चूहे">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-the-elephant-and-the-mice/scene-01-cover.webp" alt="हाथी और चूहे — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12783,7 +13370,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elephant-and-the-mice.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हाथी और दर्ज़ी classic-the-elephant-and-the-tailor">
+</article>
+<article class="story-card" data-search="हाथी और दर्ज़ी classic-the-elephant-and-the-tailor">
   <a class="card-art" href="stories/classic-the-elephant-and-the-tailor.html" aria-label="हाथी और दर्ज़ी">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-the-elephant-and-the-tailor/scene-01-cover.webp" alt="हाथी और दर्ज़ी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12795,7 +13383,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elephant-and-the-tailor.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हाथी और लकड़हारा classic-the-elephant-and-the-forester">
+</article>
+<article class="story-card" data-search="हाथी और लकड़हारा classic-the-elephant-and-the-forester">
   <a class="card-art" href="stories/classic-the-elephant-and-the-forester.html" aria-label="हाथी और लकड़हारा">
     <span class="fallback" aria-hidden="true">🐜</span>
     <img src="book/colorful-illustrations/classic-the-elephant-and-the-forester/scene-01-cover.webp" alt="हाथी और लकड़हारा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12807,7 +13396,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%B2%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elephant-and-the-forester.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हाथी का बच्चा बाबू classic-the-elephants-child">
+</article>
+<article class="story-card" data-search="हाथी का बच्चा बाबू classic-the-elephants-child">
   <a class="card-art" href="stories/classic-the-elephants-child.html" aria-label="हाथी का बच्चा बाबू">
     <span class="fallback" aria-hidden="true">🐘</span>
     <img src="book/colorful-illustrations/classic-the-elephants-child/scene-01-cover.webp" alt="हाथी का बच्चा बाबू — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -12819,7 +13409,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%AC%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A4%BE%20%E0%A4%AC%E0%A4%BE%E0%A4%AC%E0%A5%82%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-elephants-child.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हाथी की सूँड़ कहाँ से आई classic-how-the-elephant-got-its-trunk">
+</article>
+<article class="story-card" data-search="हाथी की सूँड़ कहाँ से आई classic-how-the-elephant-got-its-trunk">
   <a class="card-art" href="stories/classic-how-the-elephant-got-its-trunk.html" aria-label="हाथी की सूँड़ कहाँ से आई">
     <span class="fallback" aria-hidden="true">🌙</span>
     <img src="book/colorful-illustrations/classic-how-the-elephant-got-its-trunk/scene-01-cover.webp" alt="हाथी की सूँड़ कहाँ से आई — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -13383,7 +13974,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%8B%20%E0%A4%86%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%A6%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%87%20%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A5%87%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-mice-that-set-elephants-free.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हिमकन्या classic-the-snow-maiden">
+</article>
+<article class="story-card" data-search="हिमकन्या classic-the-snow-maiden">
   <a class="card-art" href="stories/classic-the-snow-maiden.html" aria-label="हिमकन्या">
     <span class="fallback" aria-hidden="true">❄️</span>
     <img src="book/colorful-illustrations/classic-the-snow-maiden/scene-01-cover.webp" alt="हिमकन्या — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -13395,7 +13987,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BF%E0%A4%AE%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-snow-maiden.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हिमानी और गुलाबी classic-snow-white-and-rose-red">
+</article>
+<article class="story-card" data-search="हिमानी और गुलाबी classic-snow-white-and-rose-red">
   <a class="card-art" href="stories/classic-snow-white-and-rose-red.html" aria-label="हिमानी और गुलाबी">
     <span class="fallback" aria-hidden="true">❄️</span>
     <img src="book/colorful-illustrations/classic-snow-white-and-rose-red/scene-01-cover.webp" alt="हिमानी और गुलाबी — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -13407,7 +14000,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%AC%E0%A5%80%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-snow-white-and-rose-red.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हिरण और कौआ classic-the-deer-and-the-crow">
+</article>
+<article class="story-card" data-search="हिरण और कौआ classic-the-deer-and-the-crow">
   <a class="card-art" href="stories/classic-the-deer-and-the-crow.html" aria-label="हिरण और कौआ">
     <span class="fallback" aria-hidden="true">🦌</span>
     <img src="book/colorful-illustrations/classic-the-deer-and-the-crow/scene-01-cover.webp" alt="हिरण और कौआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -13419,7 +14013,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A3%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8C%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-deer-and-the-crow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हिरणों का राजा classic-the-deer-king">
+</article>
+<article class="story-card" data-search="हिरणों का राजा classic-the-deer-king">
   <a class="card-art" href="stories/classic-the-deer-king.html" aria-label="हिरणों का राजा">
     <span class="fallback" aria-hidden="true">🦌</span>
     <img src="book/colorful-illustrations/classic-the-deer-king/scene-01-cover.webp" alt="हिरणों का राजा — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -13431,7 +14026,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A3%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A4%BE%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-deer-king.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हिरन, सियार और कौआ classic-the-deer-the-jackal-and-the-crow">
+</article>
+<article class="story-card" data-search="हिरन, सियार और कौआ classic-the-deer-the-jackal-and-the-crow">
   <a class="card-art" href="stories/classic-the-deer-the-jackal-and-the-crow.html" aria-label="हिरन, सियार और कौआ">
     <span class="fallback" aria-hidden="true">🦌</span>
     <img src="book/colorful-illustrations/classic-the-deer-the-jackal-and-the-crow/scene-01-cover.webp" alt="हिरन, सियार और कौआ — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -13443,7 +14039,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A8%2C%20%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%8C%E0%A4%86%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-deer-the-jackal-and-the-crow.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हीरे और मेंढक classic-diamonds-and-toads">
+</article>
+<article class="story-card" data-search="हीरे और मेंढक classic-diamonds-and-toads">
   <a class="card-art" href="stories/classic-diamonds-and-toads.html" aria-label="हीरे और मेंढक">
     <span class="fallback" aria-hidden="true">🐸</span>
     <img src="book/colorful-illustrations/classic-diamonds-and-toads/scene-01-cover.webp" alt="हीरे और मेंढक — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -13455,7 +14052,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A5%80%E0%A4%B0%E0%A5%87%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-diamonds-and-toads.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हेंसेल और ग्रेटेल classic-hansel-and-gretel">
+</article>
+<article class="story-card" data-search="हेंसेल और ग्रेटेल classic-hansel-and-gretel">
   <a class="card-art" href="stories/classic-hansel-and-gretel.html" aria-label="हेंसेल और ग्रेटेल">
     <span class="fallback" aria-hidden="true">🍪</span>
     <img src="book/colorful-illustrations/classic-hansel-and-gretel/scene-01-cover.webp" alt="हेंसेल और ग्रेटेल — cover art" loading="lazy" onerror="this.style.display='none'">
@@ -13467,7 +14065,8 @@ title: मीठे सपनों की कहानियाँ
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%B9%E0%A5%87%E0%A4%82%E0%A4%B8%E0%A5%87%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9F%E0%A5%87%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-hansel-and-gretel.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
     </div>
   </div>
-</article><article class="story-card" data-search="हैमलिन का बाँसुरी वाला classic-the-pied-piper-of-hamelin">
+</article>
+<article class="story-card" data-search="हैमलिन का बाँसुरी वाला classic-the-pied-piper-of-hamelin">
   <a class="card-art" href="stories/classic-the-pied-piper-of-hamelin.html" aria-label="हैमलिन का बाँसुरी वाला">
     <span class="fallback" aria-hidden="true">🎶</span>
     <img src="book/colorful-illustrations/classic-the-pied-piper-of-hamelin/scene-01-cover.webp" alt="हैमलिन का बाँसुरी वाला — cover art" loading="lazy" onerror="this.style.display='none'">
