@@ -77,13 +77,13 @@ title: मीठे सपनों की कहानियाँ
     </div>
   </div>
 </article>
-<article class="story-card" data-search="बकरी और अंगूर की बेल classic-the-goat-and-the-vineyard">
-  <a class="card-art" href="stories/classic-the-goat-and-the-vineyard.html" aria-label="बकरी और अंगूर की बेल">
+<article class="story-card" data-search="बकरा और अंगूर की बेल classic-the-goat-and-the-vineyard">
+  <a class="card-art" href="stories/classic-the-goat-and-the-vineyard.html" aria-label="बकरा और अंगूर की बेल">
     <span class="fallback" aria-hidden="true">🐐</span>
-    <img src="book/colorful-illustrations/classic-the-goat-and-the-vineyard/scene-01-cover.webp" alt="बकरी और अंगूर की बेल — cover art" loading="lazy" onerror="this.style.display='none'">
+    <img src="book/colorful-illustrations/classic-the-goat-and-the-vineyard/scene-01-cover.webp" alt="बकरा और अंगूर की बेल — cover art" loading="lazy" onerror="this.style.display='none'">
   </a>
   <div class="card-body">
-    <h3><a href="stories/classic-the-goat-and-the-vineyard.html">बकरी और अंगूर की बेल</a></h3>
+    <h3><a href="stories/classic-the-goat-and-the-vineyard.html">बकरा और अंगूर की बेल</a></h3>
     <div class="card-actions">
       <a class="btn btn-read" href="stories/classic-the-goat-and-the-vineyard.html">📖 पढ़ें</a>
       <a class="btn btn-share" href="https://wa.me/?text=%E0%A4%AC%E0%A4%95%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%82%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%AC%E0%A5%87%E0%A4%B2%20%E2%80%94%20%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%87%20%E0%A4%B8%E0%A4%AA%E0%A4%A8%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81%0Ahttps%3A%2F%2Fniteshlhsnda-droid.github.io%2Fkids-book-videos-hindi%2Fstories%2Fclassic-the-goat-and-the-vineyard.html" target="_blank" rel="noopener" title="WhatsApp पर भेजें" aria-label="WhatsApp पर भेजें">📲</a>
